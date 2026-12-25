@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "upgrade/up.ca_phe_2359",
+  "note": "Đồ nguyền: cốc cà phê nhìn chếch từ trên, bọt thành mặt đồng hồ sắp chập kim.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","sk":"c.scene.metal:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","wk":"c.scene.t5_wood:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","b0":"c.prop.fold:0"},
+  "shapes": [
+    {"t":"poly","c":"b0","p":[3,3,21,3,21,18,19,22,17,18,14,22,12,19,9,22,7,18,5,21,3,17]},
+    {"t":"poly","c":"r1","p":[14,3,21,3,21,10]},
+    {"t":"rect","c":"r2","x":17,"y":3,"w":4,"h":1},
+    {"t":"ellipse","c":"sk","x":19.5,"y":13,"rx":3,"ry":3,"line":2},
+    {"t":"poly","c":"s1","p":[4,10,18,10,16,19,6,19]},
+    {"t":"poly","c":"s2","p":[4,10,8,10,8,19,6,19]},
+    {"t":"ellipse","c":"s2","x":11,"y":10,"rx":7.6,"ry":5},
+    {"t":"ellipse","c":"wk","x":11,"y":10,"rx":6.4,"ry":4},
+    {"t":"ellipse","c":"w1","x":11,"y":10,"rx":5.4,"ry":3.2},
+    {"t":"ellipse","c":"w2","x":11,"y":10,"rx":4,"ry":2.2},
+    {"t":"line","c":"ink","p":[11,10,11,7]},
+    {"t":"line","c":"ink","p":[11,10,9,7]},
+    {"t":"rect","c":"r1","x":11,"y":10,"w":1,"h":1}
+  ]
+}

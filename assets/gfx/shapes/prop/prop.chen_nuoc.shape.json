@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "prop/prop.chen_nuoc",
+  "note": "Chén trà nóng trên đĩa lót, hai sợi hơi.",
+  "render": "strip",
+  "size": [38,34],
+  "anchor": [19,26],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","s2":"c.scene.metal:2","s0":"c.scene.glass:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","b1":"c.minh:0"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":8,"y":24,"w":22,"h":2},
+    {"t":"rect","c":"s2","x":8,"y":23,"w":22,"h":2},
+    {"t":"poly","c":"s0","p":[10,14,28,14,25,24,13,24]},
+    {"t":"poly","c":"s2","p":[10,14,24,14,22,24,13,24]},
+    {"t":"poly","c":"pw","p":[11,15,15,15,16,22,14,22]},
+    {"t":"rect","c":"w0","x":11,"y":14,"w":16,"h":2},
+    {"t":"rect","c":"w2","x":12,"y":14,"w":9,"h":1},
+    {"t":"rect","c":"b1","x":13,"y":19,"w":10,"h":1},
+    {"t":"rect","c":"s2","x":14,"y":9,"w":2,"h":3},
+    {"t":"rect","c":"s2","x":15,"y":5,"w":2,"h":4},
+    {"t":"rect","c":"s2","x":22,"y":9,"w":2,"h":3},
+    {"t":"rect","c":"s2","x":23,"y":5,"w":2,"h":4}
+  ]
+}

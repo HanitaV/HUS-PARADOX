@@ -1,0 +1,19 @@
+{
+  "_note": "Chỉ mục quái của khu rộng (docs/design/bestiary.md), trích từ content/combat/enemies_bestiary.json. Sim và app chưa đọc tệp này. Khu xuất hiện: tra content/zones.",
+  "enemies": [
+    {"enemyId": "enemy.tiem_can", "nameKey": "enemy.tiem_can.name", "descKey": "enemy.tiem_can.desc", "subject": "gt", "mini": false},
+    {"enemyId": "enemy.cuon_chieu", "nameKey": "enemy.cuon_chieu.name", "descKey": "enemy.cuon_chieu.desc", "subject": "gt", "mini": false},
+    {"enemyId": "enemy.hoi_tu", "nameKey": "enemy.hoi_tu.name", "descKey": "enemy.hoi_tu.desc", "subject": "gt", "mini": false},
+    {"enemyId": "enemy.gian_doan", "nameKey": "enemy.gian_doan.name", "descKey": "enemy.gian_doan.desc", "subject": "gt", "mini": false},
+    {"enemyId": "enemy.chuyen_vi", "nameKey": "enemy.chuyen_vi.name", "descKey": "enemy.chuyen_vi.desc", "subject": "ds", "mini": false},
+    {"enemyId": "enemy.oc_vach", "nameKey": "enemy.oc_vach.name", "descKey": "enemy.oc_vach.desc", "subject": "ds", "mini": false},
+    {"enemyId": "enemy.nam_san", "nameKey": "enemy.nam_san.name", "descKey": "enemy.nam_san.desc", "subject": "ds", "mini": false},
+    {"enemyId": "enemy.te_te", "nameKey": "enemy.te_te.name", "descKey": "enemy.te_te.desc", "subject": "xs", "mini": false},
+    {"enemyId": "enemy.ngoai_lai", "nameKey": "enemy.ngoai_lai.name", "descKey": "enemy.ngoai_lai.desc", "subject": "xs", "mini": false},
+    {"enemyId": "enemy.sua_chuong", "nameKey": "enemy.sua_chuong.name", "descKey": "enemy.sua_chuong.desc", "subject": "xs", "mini": false},
+    {"enemyId": "enemy.phan_bao", "nameKey": "enemy.phan_bao.name", "descKey": "enemy.phan_bao.desc", "subject": "sinh", "mini": false},
+    {"enemyId": "enemy.day_chuyen", "nameKey": "enemy.day_chuyen.name", "descKey": "enemy.day_chuyen.desc", "subject": "hoa", "mini": false},
+    {"enemyId": "mini.rua_tong", "nameKey": "enemy.rua_tong.name", "descKey": "enemy.rua_tong.desc", "subject": "gt", "mini": true},
+    {"enemyId": "mini.xich_ba", "nameKey": "enemy.xich_ba.name", "descKey": "enemy.xich_ba.desc", "subject": "xs", "mini": true}
+  ]
+}

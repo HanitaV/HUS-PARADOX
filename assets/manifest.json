@@ -1,0 +1,2236 @@
+{
+  "version": 1,
+  "view": {
+    "w": 480,
+    "h": 270
+  },
+  "tickHz": 60,
+  "direction": "huong_1",
+  "textInTextures": false,
+  "statusValues": [
+    "concept",
+    "usable_placeholder",
+    "prompt_pending"
+  ],
+  "assets": [
+    {
+      "id": "spr.an",
+      "file": "assets/sprites/an_sheet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "note": "giữa-đáy khung, trùng (giữa x, đáy y) của AABB"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 64,
+        "frameH": 48,
+        "cols": 4,
+        "rows": 5,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "run": {
+            "row": 1,
+            "col": 0,
+            "frames": 4,
+            "ticksPerFrame": 4
+          },
+          "attack": {
+            "row": 2,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ],
+            "timing": "theo EntityView.state, không theo FPS"
+          },
+          "jump": {
+            "row": 3,
+            "col": 0,
+            "frames": 1
+          },
+          "fall": {
+            "row": 3,
+            "col": 1,
+            "frames": 1
+          },
+          "dodge": {
+            "row": 3,
+            "col": 2,
+            "frames": 1
+          },
+          "guard": {
+            "row": 3,
+            "col": 3,
+            "frames": 1
+          },
+          "hitstun": {
+            "row": 4,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 4,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5,
+        "run": 15
+      },
+      "safeArea": {
+        "x": 25,
+        "y": 18,
+        "w": 14,
+        "h": 30,
+        "note": "AABB sim trong khung; vũ khí được vượt ra ngoài"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 256,
+      "height": 240,
+      "defId": "an",
+      "colorKey": "c.an",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.quang",
+      "file": "assets/sprites/quang_sheet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "note": "giữa-đáy khung, trùng (giữa x, đáy y) của AABB"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 64,
+        "frameH": 48,
+        "cols": 4,
+        "rows": 5,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "run": {
+            "row": 1,
+            "col": 0,
+            "frames": 4,
+            "ticksPerFrame": 4
+          },
+          "attack": {
+            "row": 2,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ],
+            "timing": "theo EntityView.state, không theo FPS"
+          },
+          "jump": {
+            "row": 3,
+            "col": 0,
+            "frames": 1
+          },
+          "fall": {
+            "row": 3,
+            "col": 1,
+            "frames": 1
+          },
+          "dodge": {
+            "row": 3,
+            "col": 2,
+            "frames": 1
+          },
+          "guard": {
+            "row": 3,
+            "col": 3,
+            "frames": 1
+          },
+          "hitstun": {
+            "row": 4,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 4,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5,
+        "run": 15
+      },
+      "safeArea": {
+        "x": 24.5,
+        "y": 17,
+        "w": 15,
+        "h": 31,
+        "note": "AABB sim trong khung; vũ khí được vượt ra ngoài"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 256,
+      "height": 240,
+      "defId": "quang",
+      "colorKey": "c.quang",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.linh",
+      "file": "assets/sprites/linh_sheet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "note": "giữa-đáy khung, trùng (giữa x, đáy y) của AABB"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 64,
+        "frameH": 48,
+        "cols": 4,
+        "rows": 5,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "run": {
+            "row": 1,
+            "col": 0,
+            "frames": 4,
+            "ticksPerFrame": 4
+          },
+          "attack": {
+            "row": 2,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ],
+            "timing": "theo EntityView.state, không theo FPS"
+          },
+          "jump": {
+            "row": 3,
+            "col": 0,
+            "frames": 1
+          },
+          "fall": {
+            "row": 3,
+            "col": 1,
+            "frames": 1
+          },
+          "dodge": {
+            "row": 3,
+            "col": 2,
+            "frames": 1
+          },
+          "guard": {
+            "row": 3,
+            "col": 3,
+            "frames": 1
+          },
+          "hitstun": {
+            "row": 4,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 4,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5,
+        "run": 15
+      },
+      "safeArea": {
+        "x": 25,
+        "y": 19,
+        "w": 14,
+        "h": 29,
+        "note": "AABB sim trong khung; vũ khí được vượt ra ngoài"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 256,
+      "height": 240,
+      "defId": "linh",
+      "colorKey": "c.linh",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.son",
+      "file": "assets/sprites/son_sheet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "note": "giữa-đáy khung, trùng (giữa x, đáy y) của AABB"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 64,
+        "frameH": 48,
+        "cols": 4,
+        "rows": 5,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "run": {
+            "row": 1,
+            "col": 0,
+            "frames": 4,
+            "ticksPerFrame": 5
+          },
+          "attack": {
+            "row": 2,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ],
+            "timing": "theo EntityView.state, không theo FPS"
+          },
+          "jump": {
+            "row": 3,
+            "col": 0,
+            "frames": 1
+          },
+          "fall": {
+            "row": 3,
+            "col": 1,
+            "frames": 1
+          },
+          "dodge": {
+            "row": 3,
+            "col": 2,
+            "frames": 1
+          },
+          "guard": {
+            "row": 3,
+            "col": 3,
+            "frames": 1
+          },
+          "hitstun": {
+            "row": 4,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 4,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5,
+        "run": 12
+      },
+      "safeArea": {
+        "x": 23,
+        "y": 16,
+        "w": 18,
+        "h": 32,
+        "note": "AABB sim trong khung; vũ khí được vượt ra ngoài"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 256,
+      "height": 240,
+      "defId": "son",
+      "colorKey": "c.son",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.enemy.ban_nhap",
+      "file": "assets/sprites/enemy_ban_nhap.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 24,
+        "y": 40,
+        "note": "giữa-đáy"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 48,
+        "frameH": 40,
+        "cols": 4,
+        "rows": 4,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "run": {
+            "row": 1,
+            "col": 0,
+            "frames": 4,
+            "ticksPerFrame": 8
+          },
+          "attack": {
+            "row": 2,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ]
+          },
+          "hitstun": {
+            "row": 3,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 3,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5,
+        "run": 7.5
+      },
+      "safeArea": {
+        "x": 16,
+        "y": 12,
+        "w": 16,
+        "h": 28
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 192,
+      "height": 160,
+      "defId": "enemy.ban_nhap",
+      "colorKey": "c.enemy.ban_nhap",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.enemy.tia_quet",
+      "file": "assets/sprites/enemy_tia_quet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 16,
+        "y": 16,
+        "note": "tâm thân: đặt vào TÂM AABB (quái bay)"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 32,
+        "frameH": 32,
+        "cols": 3,
+        "rows": 3,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "attack": {
+            "row": 1,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ]
+          },
+          "hitstun": {
+            "row": 2,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 2,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5
+      },
+      "safeArea": {
+        "x": 6,
+        "y": 7,
+        "w": 20,
+        "h": 18
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 96,
+      "height": 96,
+      "defId": "enemy.tia_quet",
+      "colorKey": "c.enemy.tia_quet",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.enemy.vi_phan",
+      "file": "assets/sprites/enemy_vi_phan.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 16,
+        "y": 16,
+        "note": "tâm thân: đặt vào TÂM AABB (quái bay)"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 32,
+        "frameH": 32,
+        "cols": 3,
+        "rows": 3,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 24
+          },
+          "attack": {
+            "row": 1,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ]
+          },
+          "split": {
+            "row": 2,
+            "col": 0,
+            "frames": 1
+          },
+          "ko": {
+            "row": 2,
+            "col": 1,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2.5
+      },
+      "safeArea": {
+        "x": 8,
+        "y": 8,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 96,
+      "height": 96,
+      "defId": "enemy.vi_phan",
+      "colorKey": "c.enemy.vi_phan",
+      "mirrorable": true
+    },
+    {
+      "id": "spr.boss.gt",
+      "file": "assets/sprites/boss_gt_sheet.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 64,
+        "y": 80,
+        "note": "giữa-đáy"
+      },
+      "facing": "right",
+      "grid": {
+        "frameW": 128,
+        "frameH": 80,
+        "cols": 3,
+        "rows": 3,
+        "spacing": 0,
+        "animations": {
+          "idle": {
+            "row": 0,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 30
+          },
+          "attack": {
+            "row": 1,
+            "col": 0,
+            "frames": 3,
+            "phases": [
+              "startup",
+              "active",
+              "recovery"
+            ]
+          },
+          "phase2": {
+            "row": 2,
+            "col": 0,
+            "frames": 2,
+            "ticksPerFrame": 20
+          },
+          "hitstun": {
+            "row": 2,
+            "col": 2,
+            "frames": 1
+          }
+        }
+      },
+      "fps": {
+        "idle": 2,
+        "phase2": 3
+      },
+      "safeArea": {
+        "x": 47,
+        "y": 28,
+        "w": 34,
+        "h": 52,
+        "note": "AABB 34×52; đường cong, chấm giới hạn và tiếp tuyến nằm ngoài AABB"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 384,
+      "height": 240,
+      "defId": "boss.gt",
+      "colorKey": "c.boss.gt",
+      "mirrorable": true
+    },
+    {
+      "id": "bg.t1_hanh_lang",
+      "file": "assets/bg/t1_hanh_lang.png",
+      "alpha": "none",
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 48,
+        "w": 480,
+        "h": 176,
+        "note": "vùng chơi: dưới HUD, trên sàn"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "tileX": true,
+      "floorY": 224
+    },
+    {
+      "id": "bg.t1_hanh_lang_1995",
+      "file": "assets/bg/t1_hanh_lang_1995.png",
+      "alpha": "none",
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 48,
+        "w": 480,
+        "h": 176,
+        "note": "vùng chơi: dưới HUD, trên sàn"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "tileX": true,
+      "floorY": 224,
+      "note": "không gian hư cấu, không phải chứng cứ lịch sử"
+    },
+    {
+      "id": "bg.hamic",
+      "file": "assets/bg/hamic.png",
+      "alpha": "none",
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 48,
+        "w": 480,
+        "h": 176,
+        "note": "vùng chơi: dưới HUD, trên sàn"
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "tileX": false,
+      "floorY": 224
+    },
+    {
+      "id": "ui.hud_frame",
+      "file": "assets/ui/hud_frame.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 48
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 48,
+      "slots": {
+        "team0.active": {
+          "x": 32,
+          "y": 8,
+          "w": 144,
+          "h": 9
+        },
+        "team1.active": {
+          "x": 304,
+          "y": 8,
+          "w": 144,
+          "h": 9
+        },
+        "team0.reserve": {
+          "x": 32,
+          "y": 21,
+          "w": 104,
+          "h": 6
+        },
+        "team1.reserve": {
+          "x": 344,
+          "y": 21,
+          "w": 104,
+          "h": 6
+        },
+        "team0.energy": {
+          "x": 32,
+          "y": 31,
+          "w": 80,
+          "h": 4
+        },
+        "team1.energy": {
+          "x": 368,
+          "y": 31,
+          "w": 80,
+          "h": 4
+        },
+        "team0.portrait": {
+          "x": 6,
+          "y": 6,
+          "w": 22,
+          "h": 22
+        },
+        "team1.portrait": {
+          "x": 452,
+          "y": 6,
+          "w": 22,
+          "h": 22
+        },
+        "team0.tag": {
+          "x": 142,
+          "y": 21,
+          "w": 12,
+          "h": 12
+        },
+        "team1.tag": {
+          "x": 326,
+          "y": 21,
+          "w": 12,
+          "h": 12
+        },
+        "team0.assist": {
+          "x": 158,
+          "y": 21,
+          "w": 12,
+          "h": 12
+        },
+        "team1.assist": {
+          "x": 310,
+          "y": 21,
+          "w": 12,
+          "h": 12
+        },
+        "team0.name": {
+          "x": 32,
+          "y": 38,
+          "w": 144,
+          "h": 10
+        },
+        "team1.name": {
+          "x": 304,
+          "y": 38,
+          "w": 144,
+          "h": 10
+        },
+        "timer": {
+          "x": 212,
+          "y": 4,
+          "w": 56,
+          "h": 24
+        }
+      },
+      "note": "Lòng ô trong suốt: engine vẽ máu bên dưới khung. slot *.name dành cho chữ DOM. Đội 1 rút máu từ trái sang phải (soi gương). Story chỉ vẽ nửa trái."
+    },
+    {
+      "id": "sig.strike",
+      "file": "assets/signals/sig_strike.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.unblockable",
+      "file": "assets/signals/sig_unblockable.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.parryable",
+      "file": "assets/signals/sig_parryable.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.zone",
+      "file": "assets/signals/sig_zone.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.certain",
+      "file": "assets/signals/sig_certain.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.probable",
+      "file": "assets/signals/sig_probable.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.safe",
+      "file": "assets/signals/sig_safe.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "sig.objective",
+      "file": "assets/signals/sig_objective.png",
+      "alpha": "cứng 0/255",
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "status": "usable_placeholder",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "mock.huong_1",
+      "file": "assets/mockups/huong_1.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "mock.huong_2",
+      "file": "assets/mockups/huong_2.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "mock.huong_3",
+      "file": "assets/mockups/huong_3.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "mock.huong_chon_gray",
+      "file": "assets/mockups/huong_chon_gray.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "cùng hình học với huong_1.svg, chỉ đổi màu sang xám theo độ chói WCAG"
+    },
+    {
+      "id": "mock.ui_tieu_de",
+      "file": "assets/mockups/ui_tieu_de.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Màn tiêu đề. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_menu",
+      "file": "assets/mockups/ui_menu.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Menu chính ba mục. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_chon_doi",
+      "file": "assets/mockups/ui_chon_doi.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Chọn đội (dùng cho Đối kháng và rủ đồng đội). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_hud",
+      "file": "assets/mockups/ui_hud.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "HUD bốn thanh máu (Đối kháng), khung thật từ assets/ui/hud_frame. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_map",
+      "file": "assets/mockups/ui_map.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Bản đồ tuyến. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_kho_do",
+      "file": "assets/mockups/ui_kho_do.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kho đồ: vật phẩm và chứng cứ. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_nang_cap",
+      "file": "assets/mockups/ui_nang_cap.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Chọn một trong ba nâng cấp. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thoai_speech",
+      "file": "assets/mockups/ui_thoai_speech.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Khung thoại: speech (nói trực tiếp). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thoai_message",
+      "file": "assets/mockups/ui_thoai_message.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Khung thoại: message (tin nhắn). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thoai_tape",
+      "file": "assets/mockups/ui_thoai_tape.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Khung thoại: tape (băng thu). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thoai_pencil",
+      "file": "assets/mockups/ui_thoai_pencil.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Khung thoại: pencil (suy diễn của bản dựng). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thoai_ink",
+      "file": "assets/mockups/ui_thoai_ink.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Khung thoại: ink (chứng cứ). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_gioi_thieu_boss",
+      "file": "assets/mockups/ui_gioi_thieu_boss.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Giới thiệu trùm. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thang",
+      "file": "assets/mockups/ui_thang.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Thắng / kết trận. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_thua",
+      "file": "assets/mockups/ui_thua.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Thua: bản dựng khởi động lại. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_cai_dat",
+      "file": "assets/mockups/ui_cai_dat.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Cài đặt. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_a1",
+      "file": "assets/mockups/ui_ket_a1.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết A1: đặt chiếc ghế cuối. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_a2",
+      "file": "assets/mockups/ui_ket_a2.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết A2: đóng dấu đính chính. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_b1",
+      "file": "assets/mockups/ui_ket_b1.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết B1: gỡ biển sân khấu cùng Khôi. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_b2",
+      "file": "assets/mockups/ui_ket_b2.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết B2: dán lịch gặp riêng. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_c1",
+      "file": "assets/mockups/ui_ket_c1.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết C1: chuyển phấn. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.ui_ket_c2",
+      "file": "assets/mockups/ui_ket_c2.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Kết C2: tắt đèn. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_334",
+      "file": "assets/mockups/khoi_334.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "334 Nguyễn Trãi (khối tưởng tượng). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_giang_duong",
+      "file": "assets/mockups/khoi_giang_duong.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Giảng đường. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_lop_1993",
+      "file": "assets/mockups/khoi_lop_1993.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Lớp tháng 12/1993 (hư cấu). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_chia_tay_1995",
+      "file": "assets/mockups/khoi_chia_tay_1995.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Buổi chia tay 9/1995 (hư cấu). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_gt",
+      "file": "assets/mockups/khoi_gt.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Thế giới Giải tích: dải giấy chia đôi. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_ds",
+      "file": "assets/mockups/khoi_ds.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Thế giới Đại số tuyến tính: phòng chiếu. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.khoi_xs",
+      "file": "assets/mockups/khoi_xs.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Thế giới Xác suất thống kê: ghế trống sau mỗi lượt lấy mẫu. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_twin_basis",
+      "file": "assets/mockups/dau_truong_twin_basis.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.a1.twin_basis: hai phòng chiếu lên nhau (ĐS cuối, A1). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_roller_partition",
+      "file": "assets/mockups/dau_truong_roller_partition.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.a2.roller_partition: con lăn (GT cuối, A2). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_dependent_sources",
+      "file": "assets/mockups/dau_truong_dependent_sources.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.b1.dependent_sources: sân anten (XS cuối, B1). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_false_projection",
+      "file": "assets/mockups/dau_truong_false_projection.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.b2.false_projection: mạng chuyển mạch (ĐS cuối, B2). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_limit_bridge",
+      "file": "assets/mockups/dau_truong_limit_bridge.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.c1.limit_bridge: cầu giới hạn (GT cuối, C1). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.dau_truong_absent_sample",
+      "file": "assets/mockups/dau_truong_absent_sample.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "g.c2.absent_sample: vị trí vắng mặt (XS cuối, C2). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.hanh_lang_2026",
+      "file": "assets/mockups/hanh_lang_2026.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Hành lang T1, hiện tại 23:59. Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.hanh_lang_1995",
+      "file": "assets/mockups/hanh_lang_1995.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270,
+      "note": "Hành lang trong bản dựng 9/1995 (hư cấu). Lớp so_vung là số chú thích kỹ thuật, tắt đi khi dùng"
+    },
+    {
+      "id": "mock.storyboard_mep_giay",
+      "file": "assets/mockups/storyboard_mep_giay.svg",
+      "alpha": "none",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "concept",
+      "author": "Claude, dựng bằng mã",
+      "source": "docs/art/gen/build.mjs",
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "final.an",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Sprite phát hành đủ frame, thay placeholder"
+    },
+    {
+      "id": "final.quang",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Sprite phát hành đủ frame, thay placeholder"
+    },
+    {
+      "id": "final.linh",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Sprite phát hành đủ frame, thay placeholder"
+    },
+    {
+      "id": "final.son",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Sprite phát hành đủ frame, thay placeholder"
+    },
+    {
+      "id": "final.boss.gt",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Trùm Giải tích đủ hai pha"
+    },
+    {
+      "id": "final.bg.t1",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Hành lang T1 nhiều lớp cuộn"
+    },
+    {
+      "id": "spr.minh",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.vy",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.duong",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.lam",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.phong",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.thu",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.kien",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.ngu",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.tin",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.yen",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.duy",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.mai",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.chi",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.nhi",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.khoi",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.moc",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.loc",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.npc.mien",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Xem docs/art/02"
+    },
+    {
+      "id": "spr.enemy.hang_phu",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.enemy.mau_lap",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.mini.tiep_tuyen",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.mini.khu_gauss",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.mini.thien_lech",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.boss.ds",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "spr.boss.xs",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Chưa dựng"
+    },
+    {
+      "id": "prop.ha_seat",
+      "file": null,
+      "alpha": "cứng 0/255",
+      "pivot": null,
+      "facing": null,
+      "grid": null,
+      "fps": null,
+      "safeArea": null,
+      "status": "prompt_pending",
+      "author": null,
+      "source": null,
+      "license": "nội bộ dự án, chưa quyết giấy phép phát hành",
+      "note": "Ghế trống và dây mic của Hà. Không có sprite người"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_note": "Chiêu và vật của Huân (Nhà Khép). Tem có 2 máu, mỗi đòn KHÁC đòn trước bong một nấc. Số cân bằng bằng AI vs AI, chưa đo với người chơi thật.",
+  "moves": {
+    "move.huan.attack": { "kind": "normal", "startup": 6, "active": 3, "recovery": 11, "next": "move.huan.attack2", "motion": [{ "at": 5, "vx": 1.6 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 9, 29, 15], "damage": 35, "hitstun": 18, "kb": [1, 0], "hitstop": 3, "poise": 9, "energy": 4 }] },
+    "move.huan.attack2": { "kind": "normal", "startup": 6, "active": 3, "recovery": 12, "next": "move.huan.attack3", "motion": [{ "at": 5, "vx": 1.8 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 7, 31, 17], "damage": 38, "hitstun": 21, "kb": [1, 0], "hitstop": 3, "poise": 9, "energy": 4 }] },
+    "move.huan.attack3": { "kind": "normal", "startup": 10, "active": 4, "recovery": 18, "motion": [{ "at": 8, "vx": 2.4 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 4, 36, 27], "damage": 60, "hitstun": 27, "kb": [1.4, 2.6], "hitstop": 5, "poise": 18, "energy": 7 }] },
+    "move.huan.air": { "kind": "air", "startup": 7, "active": 4, "recovery": 10, "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [-4, -7, 30, 24], "damage": 40, "hitstun": 18, "kb": [1.4, 0.6], "hitstop": 3, "energy": 4 }] },
+    "move.huan.skill1": { "kind": "skill", "startup": 9, "active": 2, "recovery": 14, "cooldown": 260, "groundOnly": true, "special": "huan.stamp", "params": { "dist": 46 }, "cue": "cue.sim.zone_place", "hits": [],
+      "cancel": [{ "into": "tag", "from": "active", "on": "always" }, { "into": "normal", "from": "recovery", "on": "always" }, { "into": "dodge", "from": "recovery", "on": "always" }] },
+    "move.huan.column": { "kind": "skill", "startup": 12, "active": 300, "recovery": 1, "special": "huan.column", "params": { "dwell": 34 }, "hits": [], "cancel": [] },
+    "move.huan.skill2": { "kind": "skill", "startup": 14, "active": 4, "recovery": 24, "cooldown": 200, "groundOnly": true, "special": "huan.collect", "motion": [{ "at": 10, "vx": 3.2 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [-2, 0, 48, 36], "damage": 62, "hitstun": 28, "kb": [3.2, 3.6], "hitstop": 8, "poise": 26, "energy": 6 }] },
+    "move.huan.ultimate": { "kind": "ultimate", "startup": 20, "active": 34, "recovery": 24, "inv": [0, 22], "special": "huan.ultimate", "cue": "cue.sim.ultimate",
+      "hits": [
+        { "at": 0, "len": 4, "box": [-10, 0, 60, 60], "damage": 45, "hitstun": 30, "kb": [2.2, 2], "energy": 0, "chip": 0.2 },
+        { "at": 12, "len": 4, "box": [-10, 0, 100, 60], "damage": 45, "hitstun": 30, "kb": [1.6, 2], "energy": 0, "chip": 0.2 },
+        { "at": 26, "len": 6, "box": [-10, 0, 140, 70], "damage": 90, "hitstun": 32, "kb": [3, 5], "hitstop": 9, "poise": 36, "energy": 0, "chip": 0.2 }] },
+    "move.huan.assist": { "kind": "assist", "startup": 9, "active": 3, "recovery": 16, "special": "huan.assist", "params": { "ahead": 12 }, "cue": "cue.sim.zone_place",
+      "hits": [{ "box": [0, 0, 40, 34], "damage": 46, "hitstun": 32, "kb": [0.6, 2], "hitstop": 4, "poise": 14, "energy": 10 }] }
+  },
+  "objects": {
+    "obj.huan_stamp": { "kind": "prop", "colorKey": "c.huan", "w": 40, "h": 44, "life": -1, "hp": 2, "ghost": true, "tags": [], "signal": "sig.zone", "maxPerTeam": 2,
+      "hit": { "damage": 40, "hitstun": 20, "kb": [1, 1.6], "hitstop": 4, "poise": 14, "energy": 6, "status": { "id": "sealed", "ticks": 120 } } }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "unlocks": [
+    {
+      "id": "unlock.flask_1",
+      "nameKey": "unlock.flask_1.name",
+      "descKey": "unlock.flask_1.desc",
+      "cost": 15,
+      "effect": {
+        "type": "flask",
+        "charges": 1
+      }
+    },
+    {
+      "id": "unlock.keep_40",
+      "nameKey": "unlock.keep_40.name",
+      "descKey": "unlock.keep_40.desc",
+      "cost": 20,
+      "effect": {
+        "type": "keep_currency",
+        "percent": 40
+      }
+    },
+    {
+      "id": "unlock.map_shop",
+      "nameKey": "unlock.map_shop.name",
+      "descKey": "unlock.map_shop.desc",
+      "cost": 20,
+      "effect": {
+        "type": "map_reveal",
+        "role": "shop"
+      }
+    },
+    {
+      "id": "unlock.tool_phich_nuoc",
+      "nameKey": "unlock.tool_phich_nuoc.name",
+      "descKey": "unlock.tool_phich_nuoc.desc",
+      "cost": 25,
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.phich_nuoc"
+      }
+    },
+    {
+      "id": "unlock.pool_tra_da",
+      "nameKey": "unlock.pool_tra_da.name",
+      "descKey": "unlock.pool_tra_da.desc",
+      "cost": 25,
+      "effect": {
+        "type": "upgrade_pool",
+        "upgradeId": "up.tra_da"
+      }
+    },
+    {
+      "id": "unlock.tool_thuoc_cuon",
+      "nameKey": "unlock.tool_thuoc_cuon.name",
+      "descKey": "unlock.tool_thuoc_cuon.desc",
+      "cost": 30,
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.thuoc_cuon"
+      }
+    },
+    {
+      "id": "unlock.start_thuoc_dai",
+      "nameKey": "unlock.start_thuoc_dai.name",
+      "descKey": "unlock.start_thuoc_dai.desc",
+      "cost": 35,
+      "effect": {
+        "type": "start_tool",
+        "toolId": "tool.thuoc_dai"
+      }
+    },
+    {
+      "id": "unlock.tool_but_bam",
+      "nameKey": "unlock.tool_but_bam.name",
+      "descKey": "unlock.tool_but_bam.desc",
+      "cost": 35,
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.but_bam"
+      }
+    },
+    {
+      "id": "unlock.shortcut_pro",
+      "nameKey": "unlock.shortcut_pro.name",
+      "descKey": "unlock.shortcut_pro.desc",
+      "cost": 40,
+      "effect": {
+        "type": "shortcut",
+        "zoneId": "zone.pro.t1",
+        "nodeId": "shortcut"
+      }
+    },
+    {
+      "id": "unlock.tool_kep_buom",
+      "nameKey": "unlock.tool_kep_buom.name",
+      "descKey": "unlock.tool_kep_buom.desc",
+      "cost": 40,
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.kep_buom"
+      }
+    },
+    {
+      "id": "unlock.map_secret",
+      "nameKey": "unlock.map_secret.name",
+      "descKey": "unlock.map_secret.desc",
+      "cost": 45,
+      "requires": [
+        "unlock.map_shop"
+      ],
+      "effect": {
+        "type": "map_reveal",
+        "role": "secret"
+      }
+    },
+    {
+      "id": "unlock.pool_ve_xe_42",
+      "nameKey": "unlock.pool_ve_xe_42.name",
+      "descKey": "unlock.pool_ve_xe_42.desc",
+      "cost": 45,
+      "effect": {
+        "type": "upgrade_pool",
+        "upgradeId": "up.ve_xe_42"
+      }
+    },
+    {
+      "id": "unlock.flask_2",
+      "nameKey": "unlock.flask_2.name",
+      "descKey": "unlock.flask_2.desc",
+      "cost": 50,
+      "requires": [
+        "unlock.flask_1"
+      ],
+      "effect": {
+        "type": "flask",
+        "charges": 2
+      }
+    },
+    {
+      "id": "unlock.tool_com_pa",
+      "nameKey": "unlock.tool_com_pa.name",
+      "descKey": "unlock.tool_com_pa.desc",
+      "cost": 50,
+      "requires": [
+        "unlock.tool_thuoc_cuon"
+      ],
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.com_pa"
+      }
+    },
+    {
+      "id": "unlock.start_gie_lau",
+      "nameKey": "unlock.start_gie_lau.name",
+      "descKey": "unlock.start_gie_lau.desc",
+      "cost": 55,
+      "requires": [
+        "unlock.start_thuoc_dai"
+      ],
+      "effect": {
+        "type": "start_tool",
+        "toolId": "tool.gie_lau"
+      }
+    },
+    {
+      "id": "unlock.keep_55",
+      "nameKey": "unlock.keep_55.name",
+      "descKey": "unlock.keep_55.desc",
+      "cost": 60,
+      "requires": [
+        "unlock.keep_40"
+      ],
+      "effect": {
+        "type": "keep_currency",
+        "percent": 55
+      }
+    },
+    {
+      "id": "unlock.tool_ghe_nhua",
+      "nameKey": "unlock.tool_ghe_nhua.name",
+      "descKey": "unlock.tool_ghe_nhua.desc",
+      "cost": 65,
+      "requires": [
+        "unlock.tool_kep_buom"
+      ],
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.ghe_nhua"
+      }
+    },
+    {
+      "id": "unlock.shortcut_a",
+      "nameKey": "unlock.shortcut_a.name",
+      "descKey": "unlock.shortcut_a.desc",
+      "cost": 70,
+      "requires": [
+        "unlock.shortcut_pro"
+      ],
+      "effect": {
+        "type": "shortcut",
+        "zoneId": "zone.a.luu_tru",
+        "nodeId": "shortcut"
+      }
+    },
+    {
+      "id": "unlock.tool_bang_trong",
+      "nameKey": "unlock.tool_bang_trong.name",
+      "descKey": "unlock.tool_bang_trong.desc",
+      "cost": 75,
+      "requires": [
+        "unlock.tool_but_bam"
+      ],
+      "effect": {
+        "type": "tool",
+        "toolId": "tool.bang_trong"
+      }
+    },
+    {
+      "id": "unlock.pool_ca_phe",
+      "nameKey": "unlock.pool_ca_phe.name",
+      "descKey": "unlock.pool_ca_phe.desc",
+      "cost": 80,
+      "requires": [
+        "unlock.pool_tra_da"
+      ],
+      "effect": {
+        "type": "upgrade_pool",
+        "upgradeId": "up.ca_phe_2359"
+      }
+    },
+    {
+      "id": "unlock.shortcut_b",
+      "nameKey": "unlock.shortcut_b.name",
+      "descKey": "unlock.shortcut_b.desc",
+      "cost": 85,
+      "requires": [
+        "unlock.shortcut_pro"
+      ],
+      "effect": {
+        "type": "shortcut",
+        "zoneId": "zone.b.duong_truyen",
+        "nodeId": "shortcut"
+      }
+    },
+    {
+      "id": "unlock.map_shortcut",
+      "nameKey": "unlock.map_shortcut.name",
+      "descKey": "unlock.map_shortcut.desc",
+      "cost": 90,
+      "requires": [
+        "unlock.map_secret"
+      ],
+      "effect": {
+        "type": "map_reveal",
+        "role": "shortcut"
+      }
+    },
+    {
+      "id": "unlock.pool_lam_het",
+      "nameKey": "unlock.pool_lam_het.name",
+      "descKey": "unlock.pool_lam_het.desc",
+      "cost": 100,
+      "requires": [
+        "unlock.pool_ve_xe_42"
+      ],
+      "effect": {
+        "type": "upgrade_pool",
+        "upgradeId": "up.lam_het"
+      }
+    },
+    {
+      "id": "unlock.start_den_pin",
+      "nameKey": "unlock.start_den_pin.name",
+      "descKey": "unlock.start_den_pin.desc",
+      "cost": 110,
+      "requires": [
+        "unlock.start_gie_lau"
+      ],
+      "effect": {
+        "type": "start_tool",
+        "toolId": "tool.den_pin"
+      }
+    },
+    {
+      "id": "unlock.flask_3",
+      "nameKey": "unlock.flask_3.name",
+      "descKey": "unlock.flask_3.desc",
+      "cost": 120,
+      "requires": [
+        "unlock.flask_2"
+      ],
+      "effect": {
+        "type": "flask",
+        "charges": 3
+      }
+    },
+    {
+      "id": "unlock.pool_tcc",
+      "nameKey": "unlock.pool_tcc.name",
+      "descKey": "unlock.pool_tcc.desc",
+      "cost": 130,
+      "requires": [
+        "unlock.pool_ca_phe"
+      ],
+      "effect": {
+        "type": "upgrade_pool",
+        "upgradeId": "up.toan_cao_cap_vnu"
+      }
+    },
+    {
+      "id": "unlock.keep_70",
+      "nameKey": "unlock.keep_70.name",
+      "descKey": "unlock.keep_70.desc",
+      "cost": 140,
+      "requires": [
+        "unlock.keep_55"
+      ],
+      "effect": {
+        "type": "keep_currency",
+        "percent": 70
+      }
+    }
+  ]
+}

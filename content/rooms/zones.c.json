@@ -1,0 +1,9 @@
+{
+  "rooms": [
+    {"id":"room.c.zone_lop_hoc","titleKey":"zone.c.lop_hoc.title","template":"corridor","theme":"class1993","objective":{"type":"none"},"outcomes":["door.nen_dau","door.giu_nen","door.lop_1993","door.hanh_lang_thu","door.ba_hang_den","exit.d2","door.shop","door.che_re","door.hien_xe","door.chau_cay"],"zone":"zone.c.lop_hoc"},
+    {"id":"room.c1.zone_bac_cau","titleKey":"zone.c1.bac_cau.title","template":"corridor","theme":"class1993","objective":{"type":"none"},"outcomes":["door.thao_bang","exit.trum","door.giu_dong","door.shop","door.hien_day"],"zone":"zone.c1.bac_cau"},
+    {"id":"room.c1.zone_nguoc_dong","titleKey":"zone.c1.nguoc_dong.title","template":"corridor","theme":"farewell1995","objective":{"type":"none"},"outcomes":["door.hanh_lang_co","door.cau_thang","door.giay_nhap","exit.trum","door.shop","door.cuoi_hang"],"zone":"zone.c1.nguoc_dong"},
+    {"id":"room.c2.zone_ba_lop","titleKey":"zone.c2.ba_lop.title","template":"corridor","theme":"class1993","objective":{"type":"none"},"outcomes":["door.lich_truc","door.vang_giu_cua","door.vang_chep_bang","door.vang_nguoi_hoi","exit.trum","door.shop","door.hien_day"],"zone":"zone.c2.ba_lop"},
+    {"id":"room.c2.zone_phieu_trang","titleKey":"zone.c2.phieu_trang.title","template":"corridor","theme":"farewell1995","objective":{"type":"none"},"outcomes":["door.hom_phieu","door.nhat_phieu","door.giang_duong","exit.trum","door.shop","door.giu_cho","door.hang_ba"],"zone":"zone.c2.phieu_trang"}
+  ]
+}

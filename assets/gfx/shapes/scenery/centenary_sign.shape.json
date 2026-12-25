@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "scenery/centenary_sign",
+  "note": "Biển kỷ niệm trăm năm để trống chữ: mặt men kem, viền đồng, một ô mười nhân mười chấm.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"cr":"c.scene.t5_cream:0","crd":"c.scene.t5_cream:1","lip":"c.scene.t5_cream:2","rfd":"c.scene.t5_roof:1","lt":"c.scene.t5_light:0","ltd":"c.scene.t5_light:1","ltl":"c.scene.t5_light:2"},
+  "shapes": [
+    {"t":"rect","c":"ltd","x":3,"y":7,"w":58,"h":35},
+    {"t":"rect","c":"lt","x":3,"y":7,"w":58,"h":1},
+    {"t":"rect","c":"rfd","x":5,"y":9,"w":54,"h":31},
+    {"t":"rect","c":"cr","x":32,"y":12,"w":24,"h":25},
+    {"t":"rect","c":"lip","x":32,"y":12,"w":24,"h":1},
+    {"t":"rect","c":"crd","x":32,"y":36,"w":24,"h":1},
+    {"t":"repeat","nx":10,"ny":10,"dx":2,"dy":2,"shapes":[{"t":"rect","c":"lt","x":9,"y":15,"w":1,"h":1}]},
+    {"t":"rect","c":"ltl","x":4,"y":8,"w":1,"h":1},
+    {"t":"rect","c":"ltl","x":59,"y":8,"w":1,"h":1},
+    {"t":"rect","c":"ltl","x":4,"y":41,"w":1,"h":1},
+    {"t":"rect","c":"ltl","x":59,"y":41,"w":1,"h":1}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "prop/hazard.class1993.vung_toi/dark.on",
+  "note": "Mảng tối giữa hai mép rèm, rìa rắc chấm, vẫn thấy vạch sàn; một mắt nhắm khắc trên thanh treo.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"s0":"c.scene.glass:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","D":"c.prop.ds.node:1","a":"c.hazard.class1993.vung_toi:1","A":"c.hazard.class1993.vung_toi:0"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":2,"y":4,"w":28,"h":3},
+    {"t":"rect","c":"w2","x":2,"y":4,"w":28,"h":1},
+    {"t":"rect","c":"D","x":5,"y":7,"w":22,"h":22},
+    {"t":"poly","c":"a","p":[3,7,8,7,6,20,4,30,3,30]},
+    {"t":"poly","c":"a","p":[29,7,24,7,26,20,28,30,29,30]},
+    {"t":"line","c":"A","p":[4,7,4,28]},
+    {"t":"line","c":"A","p":[27,7,27,28]},
+    {"t":"repeat","nx":11,"ny":1,"dx":2,"dy":0,"shapes":[{"t":"rect","c":"D","x":5,"y":29,"w":1,"h":1},{"t":"rect","c":"D","x":6,"y":30,"w":1,"h":1}]},
+    {"t":"line","c":"A","p":[10,16,13,18,18,18,21,16],"w":2},
+    {"t":"line","c":"A","p":[11,19,10,21]},
+    {"t":"line","c":"A","p":[16,20,16,22]},
+    {"t":"line","c":"A","p":[20,19,21,21]},
+    {"t":"rect","c":"s0","x":3,"y":31,"w":26,"h":1}
+  ]
+}

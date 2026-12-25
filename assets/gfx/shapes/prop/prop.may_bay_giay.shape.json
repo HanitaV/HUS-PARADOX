@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "key": "prop/prop.may_bay_giay",
+  "note": "Máy bay giấy gấp nếp, mũi chúc về phải.",
+  "render": "strip",
+  "size": [44,32],
+  "anchor": [22,24],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[36,16,16,15,19,24]},
+    {"t":"poly","c":"pd","p":[36,16,16,15,10,20]},
+    {"t":"poly","c":"pw","p":[36,15,8,8,15,16]},
+    {"t":"poly","c":"pa","p":[36,16,12,12,15,16]},
+    {"t":"line","c":"pk","p":[34,16,15,15]},
+    {"t":"line","c":"pw","p":[9,8,18,11]}
+  ]
+}

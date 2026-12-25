@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "locale": "vi",
+  "entryShape": { "fields": ["voiceId", "key", "file", "startMs", "endMs"], "unrecorded": { "file": null } },
+  "voices": []
+}

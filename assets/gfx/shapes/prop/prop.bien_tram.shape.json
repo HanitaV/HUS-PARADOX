@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "key": "prop/prop.bien_tram",
+  "note": "Biển đồng trăm năm để trống, bốn đinh ốc; hai lỗ khoan cũ lệch bên cạnh.",
+  "render": "strip",
+  "size": [56,42],
+  "anchor": [28,34],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","y2":"c.scene.t5_light:2","y0":"c.prop.bien_tram:1","yk":"c.scene.brass:1","br":"c.prop.bien_tram:0"},
+  "shapes": [
+    {"t":"rect","c":"y0","x":10,"y":8,"w":36,"h":25},
+    {"t":"rect","c":"br","x":10,"y":8,"w":35,"h":23},
+    {"t":"rect","c":"y2","x":10,"y":8,"w":35,"h":1},
+    {"t":"rect","c":"y2","x":10,"y":8,"w":1,"h":22},
+    {"t":"rect","c":"yk","x":14,"y":12,"w":28,"h":16},
+    {"t":"rect","c":"y0","x":15,"y":13,"w":27,"h":15},
+    {"t":"rect","c":"br","x":15,"y":13,"w":26,"h":14},
+    {"t":"poly","c":"y2","p":[20,27,27,13,31,13,24,27]},
+    {"t":"poly","c":"y2","p":[28,27,35,13,36,13,29,27]},
+    {"t":"rect","c":"yk","x":11,"y":9,"w":2,"h":2},
+    {"t":"rect","c":"y2","x":11,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"yk","x":42,"y":9,"w":2,"h":2},
+    {"t":"rect","c":"y2","x":42,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"yk","x":11,"y":28,"w":2,"h":2},
+    {"t":"rect","c":"y2","x":11,"y":28,"w":1,"h":1},
+    {"t":"rect","c":"yk","x":42,"y":28,"w":2,"h":2},
+    {"t":"rect","c":"y2","x":42,"y":28,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":10,"w":2,"h":2},
+    {"t":"rect","c":"ink","x":49,"y":29,"w":2,"h":2}
+  ]
+}

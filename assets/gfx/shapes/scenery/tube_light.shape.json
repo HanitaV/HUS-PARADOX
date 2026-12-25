@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "scenery/tube_light",
+  "note": "Máng đèn tuýp treo hai dây, bóng đang sáng.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"cr":"c.scene.t5_cream:0","crd":"c.scene.t5_cream:1","lip":"c.scene.t5_cream:2","ltl":"c.scene.t5_light:2","st":"c.scene.metal:0","sd":"c.scene.metal:1"},
+  "shapes": [
+    {"t":"rect","c":"st","x":14,"y":2,"w":1,"h":9},
+    {"t":"rect","c":"st","x":49,"y":2,"w":1,"h":9},
+    {"t":"rect","c":"crd","x":3,"y":11,"w":58,"h":4},
+    {"t":"rect","c":"cr","x":3,"y":11,"w":58,"h":1},
+    {"t":"rect","c":"st","x":4,"y":15,"w":3,"h":5},
+    {"t":"rect","c":"st","x":57,"y":15,"w":3,"h":5},
+    {"t":"rect","c":"ltl","x":7,"y":16,"w":50,"h":3},
+    {"t":"rect","c":"lip","x":7,"y":18,"w":50,"h":1},
+    {"t":"rect","c":"sd","x":7,"y":16,"w":1,"h":3},
+    {"t":"rect","c":"sd","x":56,"y":16,"w":1,"h":3}
+  ]
+}

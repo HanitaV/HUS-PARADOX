@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "tool/tool.ghim_bam",
+  "note": "Dập ghim há miệng, đế thép, cần bọc xanh, một ghim đang rơi.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","b2":"c.scene.paper:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"poly","c":"b0","p":[3,12,5,8,20,2,22,5,9,13]},
+    {"t":"poly","c":"b1","p":[4,10,6,7,19,2,21,4,8,10]},
+    {"t":"line","c":"b2","p":[6,7,18,3]},
+    {"t":"poly","c":"s1","p":[4,14,8,12,20,8,21,10,8,16]},
+    {"t":"line","c":"s2","p":[7,13,20,8]},
+    {"t":"rect","c":"sk","x":3,"y":18,"w":18,"h":3},
+    {"t":"rect","c":"s1","x":3,"y":18,"w":18,"h":1},
+    {"t":"rect","c":"s0","x":3,"y":11,"w":4,"h":8},
+    {"t":"rect","c":"s1","x":3,"y":11,"w":1,"h":8},
+    {"t":"rect","c":"s2","x":17,"y":13,"w":4,"h":1},
+    {"t":"rect","c":"s2","x":17,"y":13,"w":1,"h":3},
+    {"t":"rect","c":"s2","x":20,"y":13,"w":1,"h":3}
+  ]
+}

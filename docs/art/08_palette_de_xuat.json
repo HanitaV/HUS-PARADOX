@@ -1,0 +1,428 @@
+{
+  "_note": "ĐỀ XUẤT, sim/app/renderer không đọc tệp này. tone = [chính, tối, nhấn] đúng thứ tự content/art/palette.json. second/extra là hai màu bổ sung, palette hiện tại chưa có chỗ chứa. Tương phản tính theo WCAG 2.x với nền tối #151b3a và nền giấy #f3ead7. unitColors là màu đo hoặc đọc được, nguồn ở docs/research/07_nhan_dien_don_vi.md.",
+  "backgrounds": { "dark": "#151b3a", "paper": "#f3ead7" },
+  "colors": {
+    "c.an": {
+      "unit": "CLB Toán tin HAMIC",
+      "tone": ["#c9304d", "#861a34", "#f7a03a"],
+      "second": "#34407e",
+      "extra": "#f3ead7",
+      "old": ["#e8d9a8", "#8a6f3c", "#d8492f"],
+      "unitColors": ["#972837", "#671425", "#ed1c24", "#1a3360", "#f7941e"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.21, "paper": 4.38 },
+        "darkTone": { "dark": 1.77, "paper": 7.94 },
+        "accent": { "dark": 8.04, "paper": 1.75 },
+        "second": { "dark": 1.74, "paper": 8.05 },
+        "extra": { "dark": 14.05, "paper": 1.0 }
+      }
+    },
+    "c.quang": {
+      "unit": "HUS · Khoa Vật lý",
+      "tone": ["#36aee8", "#14649a", "#ffe14a"],
+      "second": "#ffe14a",
+      "extra": "#c93a3f",
+      "old": ["#f0843c", "#8f3f1c", "#ffe08a"],
+      "unitColors": ["#0393da", "#fbf508"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 6.7, "paper": 2.1 },
+        "darkTone": { "dark": 2.66, "paper": 5.29 },
+        "accent": { "dark": 12.9, "paper": 1.09 },
+        "second": { "dark": 12.9, "paper": 1.09 },
+        "extra": { "dark": 3.33, "paper": 4.22 }
+      }
+    },
+    "c.linh": {
+      "unit": "HUS · Khoa Hóa học",
+      "tone": ["#f5df45", "#a8891c", "#6a6ea6"],
+      "second": "#f4f6f2",
+      "extra": "#6a6ea6",
+      "old": ["#e6f0ee", "#6f9c9a", "#46c7a6"],
+      "unitColors": ["#fff44d", "#67678a"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 12.42, "paper": 1.13 },
+        "darkTone": { "dark": 5.01, "paper": 2.81 },
+        "accent": { "dark": 3.52, "paper": 4.0 },
+        "second": { "dark": 15.45, "paper": 1.1 },
+        "extra": { "dark": 3.52, "paper": 4.0 }
+      }
+    },
+    "c.son": {
+      "unit": "HUS · Khoa Địa chất",
+      "tone": ["#22a062", "#0f5c3a", "#e8564f"],
+      "second": "#8a6242",
+      "extra": "#bfe06a",
+      "old": ["#a9815a", "#5b4130", "#f2c14e"],
+      "unitColors": ["#04894d", "#e73237", "#a9cf45", "#152b52"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 5.02, "paper": 2.8 },
+        "darkTone": { "dark": 2.09, "paper": 6.72 },
+        "accent": { "dark": 4.7, "paper": 2.99 },
+        "second": { "dark": 3.13, "paper": 4.5 },
+        "extra": { "dark": 11.27, "paper": 1.25 }
+      }
+    },
+    "c.minh": {
+      "unit": "HUS · Khoa Toán – Cơ – Tin học",
+      "tone": ["#3a7fd6", "#1f4a86", "#cfe6f7"],
+      "second": "#f7f4ea",
+      "extra": "#262d4d",
+      "old": ["#7f93d6", "#3e4a86", "#f3f0e2"],
+      "unitColors": ["#007dc5"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 4.15, "paper": 3.39 },
+        "darkTone": { "dark": 1.91, "paper": 7.37 },
+        "accent": { "dark": 13.05, "paper": 1.08 },
+        "second": { "dark": 15.27, "paper": 1.09 },
+        "extra": { "dark": 1.25, "paper": 11.22 }
+      }
+    },
+    "c.vy": {
+      "unit": "HUS · Khoa Sinh học",
+      "tone": ["#2fb98a", "#12544e", "#f3b6c4"],
+      "second": "#12544e",
+      "extra": "#e9f0d8",
+      "old": ["#8fc76b", "#466f3a", "#f3b6c4"],
+      "unitColors": ["#12544e", "#27b481"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 6.74, "paper": 2.08 },
+        "darkTone": { "dark": 1.92, "paper": 7.31 },
+        "accent": { "dark": 9.84, "paper": 1.43 },
+        "second": { "dark": 1.92, "paper": 7.31 },
+        "extra": { "dark": 14.34, "paper": 1.02 }
+      }
+    },
+    "c.duong": {
+      "unit": "HUS · Khoa Địa lý",
+      "tone": ["#3f76a8", "#234a70", "#8fd0f4"],
+      "second": "#c9a566",
+      "extra": "#6b5030",
+      "old": ["#d9b36a", "#7f6030", "#5cb8c4"],
+      "unitColors": ["#2c689e", "#81c9f1"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.5, "paper": 4.02 },
+        "darkTone": { "dark": 1.83, "paper": 7.69 },
+        "accent": { "dark": 10.0, "paper": 1.41 },
+        "second": { "dark": 7.25, "paper": 1.94 },
+        "extra": { "dark": 2.25, "paper": 6.24 }
+      }
+    },
+    "c.lam": {
+      "unit": "HUS · Khoa Môi trường",
+      "tone": ["#6a6cd4", "#3a3f96", "#58c08a"],
+      "second": "#1f7a4a",
+      "extra": "#d8505a",
+      "old": ["#5fa88f", "#2d5f55", "#c9e28c"],
+      "unitColors": ["#2e3192", "#c4161c", "#008c44"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.77, "paper": 3.73 },
+        "darkTone": { "dark": 1.87, "paper": 7.53 },
+        "accent": { "dark": 7.46, "paper": 1.88 },
+        "second": { "dark": 3.15, "paper": 4.46 },
+        "extra": { "dark": 4.17, "paper": 3.37 }
+      }
+    },
+    "c.phong": {
+      "unit": "HUS · Khoa Khí tượng Thủy văn và Hải dương học",
+      "tone": ["#ee8420", "#9a4c0a", "#ffffff"],
+      "second": "#8fd0f4",
+      "extra": "#1f4f8a",
+      "old": ["#9fc8e8", "#4d7598", "#ffffff"],
+      "unitColors": ["#fe8a01", "#05386f", "#76c5f1"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 6.37, "paper": 2.21 },
+        "darkTone": { "dark": 2.73, "paper": 5.15 },
+        "accent": { "dark": 16.8, "paper": 1.2 },
+        "second": { "dark": 10.0, "paper": 1.41 },
+        "extra": { "dark": 2.04, "paper": 6.9 }
+      }
+    },
+    "c.thu": {
+      "unit": "USSH",
+      "tone": ["#cc5f5c", "#8a2a2e", "#f3e3c2"],
+      "second": "#f3e3c2",
+      "extra": "#4a3a3c",
+      "old": ["#d98aa0", "#86465c", "#f3e3c2"],
+      "unitColors": ["#b11c22", "#b33336"],
+      "unitColorsStatus": "official_cmyk_hex_from_swatch",
+      "contrast": {
+        "main": { "dark": 4.29, "paper": 3.28 },
+        "darkTone": { "dark": 1.96, "paper": 7.16 },
+        "accent": { "dark": 13.26, "paper": 1.06 },
+        "second": { "dark": 13.26, "paper": 1.06 },
+        "extra": { "dark": 1.57, "paper": 8.95 }
+      }
+    },
+    "c.kien": {
+      "unit": "UET",
+      "tone": ["#3f78ea", "#1c439c", "#dce8ff"],
+      "second": "#39405e",
+      "extra": "#8ea0c4",
+      "old": ["#7fb0c9", "#3e6478", "#f08a5d"],
+      "unitColors": ["#004780", "#154dae"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 4.07, "paper": 3.45 },
+        "darkTone": { "dark": 1.87, "paper": 7.53 },
+        "accent": { "dark": 13.63, "paper": 1.03 },
+        "second": { "dark": 1.66, "paper": 8.49 },
+        "extra": { "dark": 6.38, "paper": 2.2 }
+      }
+    },
+    "c.ngu": {
+      "unit": "ULIS",
+      "tone": ["#5570b4", "#213c77", "#ffffff"],
+      "second": "#213c77",
+      "extra": "#213c77",
+      "old": ["#92b2d3", "#3b5c7d", "#edc1b6"],
+      "unitColors": ["#223c77"],
+      "unitColorsStatus": "official_table",
+      "contrast": {
+        "main": { "dark": 3.49, "paper": 4.03 },
+        "darkTone": { "dark": 1.58, "paper": 8.88 },
+        "accent": { "dark": 16.8, "paper": 1.2 },
+        "second": { "dark": 1.58, "paper": 8.88 },
+        "extra": { "dark": 1.58, "paper": 8.88 }
+      }
+    },
+    "c.tin": {
+      "unit": "UEB",
+      "tone": ["#b8405a", "#7a1226", "#f7f4ea"],
+      "second": "#e9bd4a",
+      "extra": "#3a3f52",
+      "old": ["#d392a0", "#7d3b48", "#b6edd1"],
+      "unitColors": ["#930f1c"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.14, "paper": 4.48 },
+        "darkTone": { "dark": 1.55, "paper": 9.04 },
+        "accent": { "dark": 15.27, "paper": 1.09 },
+        "second": { "dark": 9.48, "paper": 1.48 },
+        "extra": { "dark": 1.61, "paper": 8.73 }
+      }
+    },
+    "c.yen": {
+      "unit": "UEd",
+      "tone": ["#8a5cc8", "#441975", "#e8def4"],
+      "second": "#10975d",
+      "extra": "#441975",
+      "old": ["#92d398", "#3b7d40", "#e1b6ed"],
+      "unitColors": ["#441975", "#10975d", "#070302"],
+      "unitColorsStatus": "official_table",
+      "contrast": {
+        "main": { "dark": 3.56, "paper": 3.95 },
+        "darkTone": { "dark": 1.31, "paper": 10.7 },
+        "accent": { "dark": 12.95, "paper": 1.08 },
+        "second": { "dark": 4.49, "paper": 3.13 },
+        "extra": { "dark": 1.31, "paper": 10.7 }
+      }
+    },
+    "c.duy": {
+      "unit": "UMP",
+      "tone": ["#1f9a63", "#0d5a3a", "#f4f7f4"],
+      "second": "#f4f7f4",
+      "extra": "#2b3a7a",
+      "old": ["#ab92d3", "#543b7d", "#e8edb6"],
+      "unitColors": ["#006d2c", "#007f48", "#1e2446"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 4.69, "paper": 3.0 },
+        "darkTone": { "dark": 2.03, "paper": 6.91 },
+        "accent": { "dark": 15.57, "paper": 1.11 },
+        "second": { "dark": 15.57, "paper": 1.11 },
+        "extra": { "dark": 1.59, "paper": 8.83 }
+      }
+    },
+    "c.mai": {
+      "unit": "VJU",
+      "tone": ["#d24a45", "#8c1a1c", "#fff1ee"],
+      "second": "#2b7048",
+      "extra": "#fff1ee",
+      "old": ["#d3bd92", "#7d673b", "#b6d8ed"],
+      "unitColors": ["#ac2024", "#a70400", "#155b31"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.85, "paper": 3.65 },
+        "darkTone": { "dark": 1.82, "paper": 7.7 },
+        "accent": { "dark": 15.26, "paper": 1.09 },
+        "second": { "dark": 2.81, "paper": 5.0 },
+        "extra": { "dark": 15.26, "paper": 1.09 }
+      }
+    },
+    "c.chi": {
+      "unit": "UL",
+      "tone": ["#b5433a", "#6e1512", "#efe6da"],
+      "second": "#2e2a33",
+      "extra": "#efe6da",
+      "old": ["#92d3d0", "#3b7d7a", "#edb6c8"],
+      "unitColors": ["#9b1916"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.06, "paper": 4.59 },
+        "darkTone": { "dark": 1.42, "paper": 9.87 },
+        "accent": { "dark": 13.6, "paper": 1.03 },
+        "second": { "dark": 1.2, "paper": 11.75 },
+        "extra": { "dark": 13.6, "paper": 1.03 }
+      }
+    },
+    "c.nhi": {
+      "unit": "VNU-IS",
+      "tone": ["#5673a3", "#22406b", "#f0c437"],
+      "second": "#f0c437",
+      "extra": "#b9bec7",
+      "old": ["#d392c2", "#7d3b6c", "#b8edb6"],
+      "unitColors": ["#0f2a4e", "#e7b91f", "#97999c"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.5, "paper": 4.01 },
+        "darkTone": { "dark": 1.61, "paper": 8.72 },
+        "accent": { "dark": 10.13, "paper": 1.39 },
+        "second": { "dark": 10.13, "paper": 1.39 },
+        "extra": { "dark": 9.0, "paper": 1.56 }
+      }
+    },
+    "c.khoi": {
+      "unit": "HSB",
+      "tone": ["#4c7fc0", "#2d5d9d", "#f4f6fa"],
+      "second": "#f4f6fa",
+      "extra": "#2a3350",
+      "old": ["#b0d392", "#597d3b", "#c3b6ed"],
+      "unitColors": ["#2d5d9d"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 4.08, "paper": 3.44 },
+        "darkTone": { "dark": 2.53, "paper": 5.55 },
+        "accent": { "dark": 15.53, "paper": 1.11 },
+        "second": { "dark": 15.53, "paper": 1.11 },
+        "extra": { "dark": 1.35, "paper": 10.4 }
+      }
+    },
+    "c.moc": {
+      "unit": "SIS",
+      "tone": ["#5570c4", "#264186", "#f0c070"],
+      "second": "#e28f27",
+      "extra": "#e9e2d2",
+      "old": ["#929dd3", "#3b467d", "#edd3b6"],
+      "unitColors": ["#264186", "#e28f27"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 3.6, "paper": 3.9 },
+        "darkTone": { "dark": 1.75, "paper": 8.05 },
+        "accent": { "dark": 9.99, "paper": 1.41 },
+        "second": { "dark": 6.55, "paper": 2.14 },
+        "extra": { "dark": 13.02, "paper": 1.08 }
+      }
+    },
+    "c.ha": {
+      "unit": "CLB Toán tin HAMIC (chỉ dùng cho nhãn tên/tin nhắn, không vẽ người)",
+      "tone": ["#f0a04a", "#8a5316", "#f3ead7"],
+      "second": "#34407e",
+      "extra": "#f3ead7",
+      "old": ["#c9a2d8", "#6d4a80", "#f5e9c8"],
+      "unitColors": ["#f7941e", "#1a3360"],
+      "unitColorsStatus": "estimated_from_image",
+      "contrast": {
+        "main": { "dark": 7.87, "paper": 1.79 },
+        "darkTone": { "dark": 2.66, "paper": 5.27 },
+        "accent": { "dark": 14.05, "paper": 1.0 },
+        "second": { "dark": 1.74, "paper": 8.05 },
+        "extra": { "dark": 14.05, "paper": 1.0 }
+      }
+    }
+  },
+  "pairsNeedSilhouette": [
+    {
+      "pair": ["an", "chi"],
+      "where": ["A"],
+      "deltaE00_main": { "normal": 8.8, "deutan": 3.7, "protan": 8.5 },
+      "deltaE00_second": { "normal": 19.3, "deutan": 18.3, "protan": 18.3 }
+    },
+    {
+      "pair": ["an", "vy"],
+      "where": ["dau_si", "C"],
+      "deltaE00_main": { "normal": 72.8, "deutan": 16.7, "protan": 32.7 },
+      "deltaE00_second": { "normal": 28.2, "deutan": 17.3, "protan": 21.2 }
+    },
+    {
+      "pair": ["duong", "lam"],
+      "where": ["dau_si", "A"],
+      "deltaE00_main": { "normal": 12.0, "deutan": 6.8, "protan": 7.8 },
+      "deltaE00_second": { "normal": 36.5, "deutan": 26.6, "protan": 19.5 }
+    },
+    {
+      "pair": ["duy", "phong"],
+      "where": ["B"],
+      "deltaE00_main": { "normal": 50.1, "deutan": 21.3, "protan": 12.5 },
+      "deltaE00_second": { "normal": 20.9, "deutan": 21.4, "protan": 18.5 }
+    },
+    {
+      "pair": ["kien", "ngu"],
+      "where": ["B"],
+      "deltaE00_main": { "normal": 7.4, "deutan": 7.2, "protan": 8.6 },
+      "deltaE00_second": { "normal": 8.1, "deutan": 8.0, "protan": 7.2 }
+    },
+    {
+      "pair": ["lam", "yen"],
+      "where": ["B"],
+      "deltaE00_main": { "normal": 9.3, "deutan": 1.8, "protan": 3.5 },
+      "deltaE00_second": { "normal": 10.4, "deutan": 9.5, "protan": 10.4 }
+    },
+    {
+      "pair": ["linh", "phong"],
+      "where": ["dau_si"],
+      "deltaE00_main": { "normal": 31.2, "deutan": 14.3, "protan": 20.2 },
+      "deltaE00_second": { "normal": 21.4, "deutan": 21.9, "protan": 18.9 }
+    },
+    {
+      "pair": ["mai", "vy"],
+      "where": ["C"],
+      "deltaE00_main": { "normal": 66.2, "deutan": 16.2, "protan": 24.8 },
+      "deltaE00_second": { "normal": 14.9, "deutan": 17.3, "protan": 16.1 }
+    },
+    {
+      "pair": ["moc", "duong"],
+      "where": ["A"],
+      "deltaE00_main": { "normal": 7.3, "deutan": 4.7, "protan": 5.5 },
+      "deltaE00_second": { "normal": 12.0, "deutan": 8.0, "protan": 9.3 }
+    },
+    {
+      "pair": ["moc", "lam"],
+      "where": ["A"],
+      "deltaE00_main": { "normal": 5.4, "deutan": 2.3, "protan": 2.4 },
+      "deltaE00_second": { "normal": 46.1, "deutan": 29.0, "protan": 19.4 }
+    },
+    {
+      "pair": ["quang", "duong"],
+      "where": ["dau_si"],
+      "deltaE00_main": { "normal": 19.3, "deutan": 17.4, "protan": 17.8 },
+      "deltaE00_second": { "normal": 18.8, "deutan": 16.8, "protan": 18.3 }
+    },
+    {
+      "pair": ["son", "vy"],
+      "where": ["dau_si"],
+      "deltaE00_main": { "normal": 8.9, "deutan": 9.5, "protan": 9.0 },
+      "deltaE00_second": { "normal": 34.4, "deutan": 25.2, "protan": 16.5 }
+    },
+    {
+      "pair": ["thu", "duy"],
+      "where": ["B", "C"],
+      "deltaE00_main": { "normal": 60.6, "deutan": 5.8, "protan": 12.1 },
+      "deltaE00_second": { "normal": 12.9, "deutan": 12.8, "protan": 12.5 }
+    },
+    {
+      "pair": ["thu", "tin"],
+      "where": ["A"],
+      "deltaE00_main": { "normal": 11.6, "deutan": 9.7, "protan": 13.4 },
+      "deltaE00_second": { "normal": 17.6, "deutan": 16.9, "protan": 18.8 }
+    }
+  ]
+}

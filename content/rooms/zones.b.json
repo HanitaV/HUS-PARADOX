@@ -1,0 +1,101 @@
+{
+  "rooms": [
+    {
+      "id": "room.b.zone_duong_truyen",
+      "titleKey": "zone.b.duong_truyen.title",
+      "template": "corridor",
+      "theme": "signal",
+      "objective": {
+        "type": "none"
+      },
+      "outcomes": [
+        "door.bo_noi",
+        "door.tim_tho",
+        "door.hai_bang",
+        "door.tach_ma",
+        "door.hanh_lang",
+        "exit.cuon_day",
+        "door.phong_may",
+        "door.sau_cua",
+        "door.shop",
+        "door.sau_loa",
+        "door.bang_giay"
+      ],
+      "zone": "zone.b.duong_truyen"
+    },
+    {
+      "id": "room.b1.zone_gian_anten",
+      "titleKey": "zone.b1.gian_anten.title",
+      "template": "corridor",
+      "theme": "signal",
+      "objective": {
+        "type": "none"
+      },
+      "outcomes": [
+        "door.gian",
+        "door.chon",
+        "door.ban_nhap",
+        "exit.trum",
+        "door.hau_truong",
+        "door.soi_duong",
+        "door.shop",
+        "door.noc_cot"
+      ],
+      "zone": "zone.b1.gian_anten"
+    },
+    {
+      "id": "room.b1.zone_san_anten",
+      "titleKey": "zone.b1.san_anten.title",
+      "template": "corridor",
+      "theme": "signal",
+      "objective": {
+        "type": "none"
+      },
+      "outcomes": [
+        "door.giu_song",
+        "door.mot_goc",
+        "exit.trum",
+        "door.shop",
+        "door.ghe_xep"
+      ],
+      "zone": "zone.b1.san_anten"
+    },
+    {
+      "id": "room.b2.zone_ham_cap",
+      "titleKey": "zone.b2.ham_cap.title",
+      "template": "corridor",
+      "theme": "signal",
+      "objective": {
+        "type": "none"
+      },
+      "outcomes": [
+        "door.bo_dem",
+        "door.khuc_van",
+        "exit.trum",
+        "door.ham_cap",
+        "door.banh_xe",
+        "door.shop",
+        "door.xo_muc"
+      ],
+      "zone": "zone.b2.ham_cap"
+    },
+    {
+      "id": "room.b2.zone_mang_chuyen",
+      "titleKey": "zone.b2.mang_chuyen.title",
+      "template": "corridor",
+      "theme": "signal",
+      "objective": {
+        "type": "none"
+      },
+      "outcomes": [
+        "door.co_lap",
+        "door.tang_mot",
+        "door.mach",
+        "exit.trum",
+        "door.shop",
+        "door.bang_dem"
+      ],
+      "zone": "zone.b2.mang_chuyen"
+    }
+  ]
+}

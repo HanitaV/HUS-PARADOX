@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "pickup/upgrade",
+  "note": "Phong bì kem, sáp niêm đỏ, mép thư thò ra.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","r0":"c.paradox:1"},
+  "shapes": [
+    {"t":"rect","c":"pw","x":6,"y":7,"w":12,"h":6},
+    {"t":"rect","c":"pd","x":3,"y":11,"w":19,"h":13},
+    {"t":"rect","c":"pa","x":3,"y":11,"w":18,"h":12},
+    {"t":"rect","c":"pw","x":3,"y":11,"w":18,"h":1},
+    {"t":"line","c":"pd","p":[3,23,10,17]},
+    {"t":"line","c":"pd","p":[20,23,13,17]},
+    {"t":"poly","c":"pd","p":[3,11,21,11,12,20]},
+    {"t":"poly","c":"pa","p":[5,11,19,11,12,18]},
+    {"t":"ellipse","c":"r0","x":12.5,"y":17.5,"rx":3.3,"ry":3.3},
+    {"t":"ellipse","c":"r1","x":12,"y":17,"rx":2.7,"ry":2.7},
+    {"t":"rect","c":"r2","x":11,"y":15,"w":1,"h":1}
+  ]
+}

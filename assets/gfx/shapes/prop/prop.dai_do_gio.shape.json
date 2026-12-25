@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "key": "prop/prop.dai_do_gio",
+  "note": "Dải giấy đo gió: trục cuốn cam, giấy thả dài, nét bút lên xuống rồi gãy ngang.",
+  "render": "strip",
+  "size": [42,50],
+  "anchor": [21,42],
+  "flip": false,
+  "outline": true,
+  "palette": {"pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","s2":"c.scene.metal:2","s0":"c.scene.glass:1","r1":"c.prop.a.to_goc:2","y2":"c.scene.t5_light:2","b0":"c.minh:1","or":"c.prop.loa_tay:2","o0":"c.scene.t5_light:1"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[13,12,30,12,30,39,27,42,24,40,20,42,16,40,13,42]},
+    {"t":"poly","c":"pa","p":[13,12,29,12,29,38,26,40,23,39,19,41,16,39,13,41]},
+    {"t":"rect","c":"pd","x":13,"y":14,"w":16,"h":1},
+    {"t":"rect","c":"pd","x":13,"y":18,"w":16,"h":1},
+    {"t":"rect","c":"pd","x":13,"y":23,"w":16,"h":1},
+    {"t":"rect","c":"pd","x":13,"y":28,"w":16,"h":1},
+    {"t":"rect","c":"pd","x":13,"y":33,"w":16,"h":1},
+    {"t":"line","c":"b0","p":[21,14,25,17,17,20,26,23,19,26,22,28]},
+    {"t":"line","c":"b0","p":[16,31,19,33,15,36]},
+    {"t":"rect","c":"r1","x":22,"y":28,"w":2,"h":1},
+    {"t":"rect","c":"s0","x":8,"y":9,"w":26,"h":3},
+    {"t":"rect","c":"s2","x":8,"y":9,"w":26,"h":1},
+    {"t":"rect","c":"o0","x":11,"y":8,"w":20,"h":6},
+    {"t":"rect","c":"or","x":11,"y":8,"w":20,"h":4},
+    {"t":"rect","c":"y2","x":11,"y":8,"w":20,"h":1}
+  ]
+}

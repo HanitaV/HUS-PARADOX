@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "key": "scenery/exposure",
+  "note": "Bàn phơi bản: hộp kính, dãy bóng dưới nắp.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","p1":"c.prop.a.to_goc:0","g1":"c.scene.pane:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":11,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w0","x":50,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w1","x":11,"y":89,"w":42,"h":3},
+    {"t":"rect","c":"w2","x":8,"y":86,"w":48,"h":3},
+    {"t":"rect","c":"w3","x":8,"y":86,"w":48,"h":1},
+    {"t":"rect","c":"m1","x":11,"y":78,"w":42,"h":8},
+    {"t":"rect","c":"g1","x":13,"y":80,"w":38,"h":4},
+    {"t":"rect","c":"p1","x":15,"y":81,"w":4,"h":2},
+    {"t":"rect","c":"p1","x":23,"y":81,"w":4,"h":2},
+    {"t":"rect","c":"p1","x":31,"y":81,"w":4,"h":2},
+    {"t":"rect","c":"p1","x":39,"y":81,"w":4,"h":2},
+    {"t":"rect","c":"p1","x":47,"y":81,"w":4,"h":2},
+    {"t":"poly","c":"m0","p":[11,77,16,63,52,63,53,77]},
+    {"t":"poly","c":"m1","p":[15,75,19,65,49,65,50,75]},
+    {"t":"line","c":"m2","p":[16,63,52,63]}
+  ]
+}

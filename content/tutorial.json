@@ -1,0 +1,137 @@
+{
+  "_note": "Màn hướng dẫn: chặng → mục (phòng, thao tác tay, lựa chọn, tỉnh dậy) → bước. Mỗi bước một dòng chữ và một `goal` do src/app/tutorial/goals.ts nhận ra từ snapshot/sự kiện. Không có hẹn giờ nào làm bước tự qua.",
+  "stuckSeconds": 15,
+  "stages": [
+    { "id": "co_ban", "nameKey": "tut.stage.co_ban", "descKey": "tut.stage.co_ban.desc", "basic": true, "items": [
+      { "room": "room.tut.di", "steps": [
+        { "id": "di", "textKey": "tut.s.di", "goal": { "k": "walk", "left": 40, "right": 40 } },
+        { "id": "nhay", "textKey": "tut.s.nhay", "slot": "jump", "goal": { "k": "state", "is": "jump", "n": 1 } },
+        { "id": "nhay_cao", "textKey": "tut.s.nhay_cao", "slot": "jump", "goal": { "k": "height", "px": 46 } },
+        { "id": "len_be", "textKey": "tut.s.len_be", "slot": "jump", "goal": { "k": "platform" } },
+        { "id": "xuong_be", "textKey": "tut.s.xuong_be", "slot": "jump", "goal": { "k": "drop" } }
+      ] },
+      { "room": "room.tut.danh", "steps": [
+        { "id": "danh", "textKey": "tut.s.danh", "slot": "attack", "goal": { "k": "hit", "moves": ["move.an."], "n": 1 } },
+        { "id": "chuoi", "textKey": "tut.s.chuoi", "slot": "attack", "goal": { "k": "hit", "moves": ["move.an.attack3"], "n": 1 } }
+      ] },
+      { "room": "room.tut.do", "steps": [
+        { "id": "ne", "textKey": "tut.s.ne", "slot": "dodge", "goal": { "k": "dodge", "n": 2 } },
+        { "id": "do", "textKey": "tut.s.do", "slot": "guard", "goal": { "k": "block", "n": 1 } }
+      ] }
+    ] },
+
+    { "id": "tan_cong", "nameKey": "tut.stage.tan_cong", "descKey": "tut.stage.tan_cong.desc", "items": [
+      { "room": "room.tut.chieu", "steps": [
+        { "id": "don_khong", "textKey": "tut.s.don_khong", "slot": "attack", "goal": { "k": "hit", "moves": ["move.an.air"], "n": 1 } },
+        { "id": "chieu_mot", "textKey": "tut.s.chieu_mot", "slot": "skill1", "goal": { "k": "move", "moves": ["move.an.skill1"], "n": 1 } },
+        { "id": "hoi_chieu", "textKey": "tut.s.hoi_chieu", "slot": "skill1", "goal": { "k": "move", "moves": ["move.an.skill1"], "n": 1 } },
+        { "id": "dat_moc", "textKey": "tut.s.dat_moc", "slot": "skill2", "goal": { "k": "move", "moves": ["move.an.skill2"], "n": 1 } },
+        { "id": "quay_ve", "textKey": "tut.s.quay_ve", "slot": "skill2", "goal": { "k": "move", "moves": ["move.an.recall"], "n": 1 } },
+        { "id": "nang_luong", "textKey": "tut.s.nang_luong", "slot": "attack", "goal": { "k": "energy", "at": 75 } },
+        { "id": "tuyet_chieu", "textKey": "tut.s.tuyet_chieu", "slot": "ultimate", "goal": { "k": "event", "is": "ultimate" } }
+      ] }
+    ] },
+
+    { "id": "phong_thu", "nameKey": "tut.stage.phong_thu", "descKey": "tut.stage.phong_thu.desc", "items": [
+      { "room": "room.tut.khien", "steps": [
+        { "id": "phan_don", "textKey": "tut.s.phan_don", "slot": "guard", "goal": { "k": "parry", "n": 1 } },
+        { "id": "ne_sat", "textKey": "tut.s.ne_sat", "slot": "dodge", "goal": { "k": "dodge", "n": 1, "perfect": true } },
+        { "id": "chuoi_do", "textKey": "tut.s.chuoi_do", "slot": "guard", "goal": { "k": "riposte" } }
+      ] },
+      { "room": "room.tut.cham_than", "steps": [
+        { "id": "cham_than", "textKey": "tut.s.cham_than", "slot": "dodge", "goal": { "k": "evade", "signal": "sig.strike", "n": 1, "grace": 24 } }
+      ] },
+      { "room": "room.tut.dau_cheo", "steps": [
+        { "id": "dau_cheo", "textKey": "tut.s.dau_cheo", "slot": "dodge", "goal": { "k": "evade", "signal": "sig.unblockable", "n": 1, "grace": 70, "dodge": true } },
+        { "id": "mai_che", "textKey": "tut.s.mai_che", "goal": { "k": "evade", "signal": "sig.unblockable", "n": 1, "grace": 70, "shelter": true } }
+      ] },
+      { "room": "room.tut.vung", "steps": [
+        { "id": "vung", "textKey": "tut.s.vung", "goal": { "k": "evade", "signal": "sig.zone", "n": 1, "grace": 12 } }
+      ] },
+      { "room": "room.tut.may_rui", "steps": [
+        { "id": "may_rui", "textKey": "tut.s.may_rui", "goal": { "k": "evade", "signal": "sig.probable", "n": 2, "grace": 12 } }
+      ] }
+    ] },
+
+    { "id": "dong_doi", "nameKey": "tut.stage.dong_doi", "descKey": "tut.stage.dong_doi.desc", "items": [
+      { "room": "room.tut.doi", "members": ["an", "quang"], "steps": [
+        { "id": "doi_nguoi", "textKey": "tut.s.doi_nguoi", "slot": "tag", "goal": { "k": "event", "is": "tag" } },
+        { "id": "mau_xam", "textKey": "tut.s.mau_xam", "goal": { "k": "grey", "hp": 30 } },
+        { "id": "ho_tro", "textKey": "tut.s.ho_tro", "slot": "assist", "goal": { "k": "event", "is": "assist" } }
+      ] },
+      { "room": "room.tut.doi_don", "members": ["an", "quang"], "steps": [
+        { "id": "doi_don", "textKey": "tut.s.doi_don", "slot": "tag", "goal": { "k": "event", "is": "tag", "variant": "combo" } }
+      ] },
+      { "room": "room.tut.doi_gap", "members": ["an", "quang"], "steps": [
+        { "id": "doi_gap", "textKey": "tut.s.doi_gap", "slot": "tag", "goal": { "k": "event", "is": "tag", "variant": "emergency" } }
+      ] }
+    ] },
+
+    { "id": "do_dung", "nameKey": "tut.stage.do_dung", "descKey": "tut.stage.do_dung.desc", "items": [
+      { "room": "room.tut.do_dung", "tools": ["tool.thuoc_dai", "tool.ghim_bam"], "flask": 2, "steps": [
+        { "id": "dung_cu", "textKey": "tut.s.dung_cu", "slot": "tool0", "goal": { "k": "move", "moves": ["move.tool."], "n": 1 } },
+        { "id": "doi_dung_cu", "textKey": "tut.s.doi_dung_cu", "slot": "tool1", "goal": { "k": "swap" } },
+        { "id": "dung_cu_hai", "textKey": "tut.s.dung_cu_hai", "slot": "tool1", "goal": { "k": "move", "moves": ["move.tool."], "n": 1 } },
+        { "id": "tra", "textKey": "tut.s.tra", "slot": "flask", "goal": { "k": "flask" } }
+      ] }
+    ] },
+
+    { "id": "khu_rong", "nameKey": "tut.stage.khu_rong", "descKey": "tut.stage.khu_rong.desc", "items": [
+      { "room": "room.tut.khu", "members": ["an", "quang"], "flask": 2, "layoutSeed": 23, "anyOrder": true, "steps": [
+        { "id": "ban_do", "textKey": "tut.s.ban_do", "goal": { "k": "map", "n": 2 } },
+        { "id": "trang_nhap", "textKey": "tut.s.trang_nhap", "goal": { "k": "pickup", "id": "currency" } },
+        { "id": "ke_quay", "textKey": "tut.s.ke_quay", "goal": { "k": "interact", "id": "zone.crank." } },
+        { "id": "ghe_nghi", "textKey": "tut.s.ghe_nghi", "goal": { "k": "interact", "id": "zone.rest." } },
+        { "id": "tinh_nhue", "textKey": "tut.s.tinh_nhue", "goal": { "k": "ko", "n": 1 } },
+        { "id": "cua_khoa", "textKey": "tut.s.cua_khoa", "goal": { "k": "near", "id": "zone.door.exit" } },
+        { "id": "bi_mat", "textKey": "tut.s.bi_mat", "goal": { "k": "cell", "role": "secret" } },
+        { "id": "nang_cap", "textKey": "tut.s.nang_cap", "goal": { "k": "pickup", "id": "up." } },
+        { "id": "quay", "textKey": "tut.s.quay", "goal": { "k": "interact", "id": "zone.door.shop" } },
+        { "id": "ra_khu", "textKey": "tut.s.ra_khu", "goal": { "k": "result" } }
+      ] }
+    ] },
+
+    { "id": "thao_tac", "nameKey": "tut.stage.thao_tac", "descKey": "tut.stage.thao_tac.desc", "items": [
+      { "room": "room.tut.nhin", "steps": [
+        { "id": "so_manh_moi", "goal": { "k": "journal" } },
+        { "id": "tuong_tac", "textKey": "tut.s.tuong_tac", "goal": { "k": "result" } }
+      ] },
+      { "ix": { "id": "ix.tut.press", "kind": "press", "titleKey": "tut.ix.press", "hintKey": "tut.ix.press.hint", "targets": [
+        { "id": "khoa", "labelKey": "tut.ix.press.khoa", "disabledReasonKey": "tut.ix.press.khoa.ly_do" }, { "id": "bat", "labelKey": "tut.ix.press.bat", "outcome": "xong" }] } },
+      { "ix": { "id": "ix.tut.hold", "kind": "hold", "titleKey": "tut.ix.hold", "hintKey": "tut.ix.hold.hint", "outcome": "xong", "holdMs": 1000 } },
+      { "ix": { "id": "ix.tut.place", "kind": "place", "titleKey": "tut.ix.place", "hintKey": "tut.ix.place.hint", "targets": [
+        { "id": "ke", "labelKey": "tut.ix.place.ke", "outcome": "xong" }, { "id": "ban", "labelKey": "tut.ix.place.ban", "outcome": "xong" }] } },
+      { "ix": { "id": "ix.tut.pair_hold", "kind": "pair_hold", "titleKey": "tut.ix.pair_hold", "hintKey": "tut.ix.pair_hold.hint", "outcome": "xong", "holdMs": 800, "targets": [
+        { "id": "an", "labelKey": "name.an" }, { "id": "quang", "labelKey": "name.quang" }] } },
+      { "ix": { "id": "ix.tut.fold", "kind": "fold", "titleKey": "tut.ix.fold", "hintKey": "tut.ix.fold.hint", "outcome": "xong" } },
+      { "ix": { "id": "ix.tut.align", "kind": "align", "titleKey": "tut.ix.align", "hintKey": "tut.ix.align.hint", "outcome": "xong" } },
+      { "ix": { "id": "ix.tut.stamp", "kind": "stamp", "titleKey": "tut.ix.stamp", "hintKey": "tut.ix.stamp.hint", "outcome": "xong" } },
+      { "choice": { "promptKey": "tut.chon.hoi", "options": [
+        { "id": "tra", "textKey": "tut.chon.tra", "previewKeys": ["tut.chon.tra.sau"] },
+        { "id": "tap", "textKey": "tut.chon.tap", "previewKeys": ["tut.chon.tap.sau"] }] } }
+    ] },
+
+    { "id": "muc_tieu", "nameKey": "tut.stage.muc_tieu", "descKey": "tut.stage.muc_tieu.desc", "items": [
+      { "room": "room.tut.ha_het", "members": ["an", "quang"], "steps": [{ "id": "ha_het", "textKey": "tut.s.ha_het", "goal": { "k": "result" } }] },
+      { "room": "room.tut.tru", "members": ["an", "quang"], "steps": [{ "id": "tru", "textKey": "tut.s.tru", "goal": { "k": "result" } }] },
+      { "room": "room.tut.giu_cho", "members": ["an", "quang"], "steps": [{ "id": "giu_cho", "textKey": "tut.s.giu_cho", "goal": { "k": "result" } }] },
+      { "room": "room.tut.bao_ve", "members": ["an", "quang"], "steps": [{ "id": "bao_ve", "textKey": "tut.s.bao_ve", "goal": { "k": "result" } }] },
+      { "room": "room.tut.ho_tong", "members": ["an", "quang"], "steps": [{ "id": "ho_tong", "textKey": "tut.s.ho_tong", "goal": { "k": "result" } }] },
+      { "room": "room.tut.mang", "members": ["an", "quang"], "steps": [{ "id": "mang", "textKey": "tut.s.mang", "goal": { "k": "result" } }] },
+      { "room": "room.tut.xep", "members": ["an", "quang"], "steps": [{ "id": "xep", "textKey": "tut.s.xep", "goal": { "k": "result" } }] },
+      { "room": "room.tut.toi_dich", "members": ["an", "quang"], "steps": [{ "id": "toi_dich", "textKey": "tut.s.toi_dich", "goal": { "k": "result" } }] },
+      { "room": "room.tut.guc", "steps": [{ "id": "guc", "textKey": "tut.s.guc", "goal": { "k": "result", "outcome": "lose" } }] },
+      { "wake": ["tut.day.mot", "tut.day.giu", "tut.day.mat"] }
+    ] },
+
+    { "id": "tong_ket", "nameKey": "tut.stage.tong_ket", "descKey": "tut.stage.tong_ket.desc", "items": [
+      { "room": "room.tut.nguoi_giay", "members": ["an", "quang"], "tools": ["tool.thuoc_dai", "tool.ghim_bam"], "flask": 2, "steps": [{ "id": "nguoi_giay", "textKey": "tut.s.nguoi_giay", "goal": { "k": "ko", "n": 1 } }] },
+      { "room": "room.tut.that", "members": ["an", "quang"], "tools": ["tool.thuoc_dai", "tool.ghim_bam"], "flask": 2, "steps": [{ "id": "that", "textKey": "tut.s.that", "goal": { "k": "result" } }] }
+    ] }
+  ],
+  "clues": [
+    { "id": "clue.tut.mot", "titleKey": "tut.so.mot", "hintKey": "tut.so.mot.goi_y", "confirmedKey": "tut.so.mot.ro", "flag": "tut.ro", "links": ["clue.tut.hai"], "gx": 2, "gy": 3 },
+    { "id": "clue.tut.hai", "titleKey": "tut.so.hai", "hintKey": "tut.so.hai.goi_y", "inferredKey": "tut.so.hai.ngo", "confirmedKey": "tut.so.hai.ngo", "evidence": "ev.tut", "gx": 6, "gy": 2 },
+    { "id": "clue.tut.ba", "titleKey": "tut.so.ba", "hintKey": "tut.so.ba.goi_y", "confirmedKey": "tut.so.ba.goi_y", "flag": "tut.chua", "gx": 9, "gy": 5 }
+  ]
+}

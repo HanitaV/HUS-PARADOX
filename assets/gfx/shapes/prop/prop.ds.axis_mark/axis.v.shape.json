@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "prop/prop.ds.axis_mark/axis.v",
+  "note": "Mặt la bàn trục: mũi tên hai đầu.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"nv":"c.scene.glass:0","d":"c.prop.ds.part:1","l0":"c.scene.ds_light:0","v0":"c.axis.v:0","v1":"c.axis.v:1"},
+  "shapes": [
+    {"t":"ellipse","c":"d","x":12,"y":16,"rx":8.4,"ry":8.4},
+    {"t":"ellipse","c":"l0","x":12,"y":16,"rx":8.4,"ry":8.4,"line":1},
+    {"t":"ellipse","c":"nv","x":12,"y":16,"rx":6.6,"ry":6.6},
+    {"t":"rect","c":"v1","x":12,"y":13,"w":2,"h":6},
+    {"t":"poly","c":"v1","p":[9,14,13,9,17,14]},
+    {"t":"poly","c":"v1","p":[9,18,13,23,17,18]},
+    {"t":"rect","c":"v0","x":11,"y":13,"w":2,"h":6},
+    {"t":"poly","c":"v0","p":[8,14,12,9,16,14]},
+    {"t":"poly","c":"v0","p":[8,18,12,23,16,18]}
+  ]
+}

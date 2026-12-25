@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "tool/tool.den_pin",
+  "note": "Đèn pin sắt đặt chéo, nêm sáng phẳng.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","r1":"c.prop.a.to_goc:2","y2":"c.scene.t5_light:2","y1":"c.son:2","wh":"c.prop.ds.lens:2"},
+  "shapes": [
+    {"t":"poly","c":"y2","p":[13,9,20,1,23,13,15,13]},
+    {"t":"poly","c":"y1","p":[15,12,23,10,23,14,15,13]},
+    {"t":"line","c":"s0","p":[3,20,11,12],"w":5},
+    {"t":"line","c":"s1","p":[3,19,11,11],"w":3},
+    {"t":"line","c":"s2","p":[2,18,9,11]},
+    {"t":"poly","c":"sk","p":[8,10,12,6,17,11,13,15]},
+    {"t":"poly","c":"s1","p":[9,10,12,7,15,10,12,13]},
+    {"t":"poly","c":"s2","p":[9,10,12,7,13,8,10,11]},
+    {"t":"line","c":"wh","p":[13,7,16,10]},
+    {"t":"rect","c":"r1","x":6,"y":15,"w":2,"h":2}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/prop.ds.entry",
+  "note": "Khung cửa vào nét đứt màu xanh lá, mũi tên chỉ xuống.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"e0":"c.prop.ds.entry:0","e1":"c.prop.ds.entry:1"},
+  "shapes": [
+    {"t":"repeat","nx":1,"ny":6,"dx":0,"dy":6,"shapes":[{"t":"rect","c":"e1","x":7,"y":6,"w":2,"h":4},{"t":"rect","c":"e0","x":7,"y":6,"w":1,"h":4}]},
+    {"t":"repeat","nx":1,"ny":6,"dx":0,"dy":6,"shapes":[{"t":"rect","c":"e1","x":23,"y":6,"w":2,"h":4},{"t":"rect","c":"e0","x":23,"y":6,"w":1,"h":4}]},
+    {"t":"repeat","nx":3,"ny":1,"dx":6,"dy":0,"shapes":[{"t":"rect","c":"e0","x":9,"y":5,"w":4,"h":2}]},
+    {"t":"rect","c":"e1","x":7,"y":39,"w":18,"h":1},
+    {"t":"poly","c":"e1","p":[11,21,22,21,17,30]},
+    {"t":"poly","c":"e0","p":[11,20,21,20,16,29]},
+    {"t":"rect","c":"e0","x":14,"y":14,"w":4,"h":7}
+  ]
+}

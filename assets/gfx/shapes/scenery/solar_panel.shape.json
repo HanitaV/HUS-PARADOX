@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "key": "scenery/solar_panel",
+  "note": "Tấm thu nắng ngả trên giá thép: mặt chia ô xanh đêm, khung sáng, hộp nối và dây ở chân.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","lt":"c.scene.t5_light:0","st":"c.scene.metal:0","sh":"c.scene.metal:2","sd":"c.scene.metal:1","gl":"c.scene.glass:0","gl2":"c.scene.glass:1"},
+  "shapes": [
+    {"t":"rect","c":"st","x":12,"y":94,"w":3,"h":10},
+    {"t":"rect","c":"st","x":43,"y":94,"w":3,"h":10},
+    {"t":"rect","c":"st","x":53,"y":76,"w":2,"h":28},
+    {"t":"line","c":"sd","p":[44,102,54,86],"w":2},
+    {"t":"rect","c":"st","x":9,"y":102,"w":9,"h":2},
+    {"t":"rect","c":"st","x":40,"y":102,"w":17,"h":2},
+    {"t":"poly","c":"sh","p":[3,96,15,66,60,66,48,96]},
+    {"t":"rect","c":"st","x":3,"y":96,"w":45,"h":2},
+    {"t":"poly","c":"gl","p":[6,94,17,68,57,68,46,94]},
+    {"t":"poly","c":"gl2","p":[12,81,17,68,29,68,18,94,6,94]},
+    {"t":"poly","c":"gl","p":[12,90,19,73,23,73,16,90]},
+    {"t":"line","c":"st","p":[19.5,94,30.5,68]},
+    {"t":"line","c":"st","p":[32.5,94,43.5,68]},
+    {"t":"line","c":"st","p":[12,81,51,81]},
+    {"t":"rect","c":"ink","x":24,"y":98,"w":7,"h":5},
+    {"t":"rect","c":"lt","x":26,"y":100,"w":1,"h":1},
+    {"t":"line","c":"ink","p":[31,101,36,103,41,103]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "key": "signal/sig.parryable",
+  "note": "Đỡ đúng lúc được: hai ngoặc khép vào một chấm. Khép hết là lúc đỡ. Vòng 90 tick, ba nhịp dồn dần (36, 30, 24 tick, luôn dưới 3 lần/giây). Khi nối vào game: tick = 90 - ticksLeft để nhịp cuối rơi đúng lúc đòn nổ.",
+  "size": [17,17],
+  "anchor": [8,8],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","rim":"paper","main":"sig.parryable"},
+  "parts": [
+    {"id":"left","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"rim","x":-4,"y":-6,"w":4,"h":1},{"t":"rect","c":"rim","x":-5,"y":-5,"w":2,"h":1},{"t":"rect","c":"main","x":-3,"y":-5,"w":2,"h":1},{"t":"rect","c":"rim","x":-1,"y":-5,"w":1,"h":1},{"t":"rect","c":"rim","x":-5,"y":-4,"w":1,"h":9},{"t":"rect","c":"main","x":-4,"y":-4,"w":2,"h":9},{"t":"rect","c":"rim","x":-2,"y":-4,"w":2,"h":1},{"t":"rect","c":"rim","x":-2,"y":-3,"w":1,"h":7},{"t":"rect","c":"rim","x":-2,"y":4,"w":2,"h":1},{"t":"rect","c":"rim","x":-5,"y":5,"w":2,"h":1},{"t":"rect","c":"main","x":-3,"y":5,"w":2,"h":1},{"t":"rect","c":"rim","x":-1,"y":5,"w":1,"h":1},{"t":"rect","c":"rim","x":-4,"y":6,"w":4,"h":1}]},
+    {"id":"right","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"rim","x":1,"y":-6,"w":4,"h":1},{"t":"rect","c":"rim","x":1,"y":-5,"w":1,"h":1},{"t":"rect","c":"main","x":2,"y":-5,"w":2,"h":1},{"t":"rect","c":"rim","x":4,"y":-5,"w":2,"h":1},{"t":"rect","c":"rim","x":1,"y":-4,"w":2,"h":1},{"t":"rect","c":"main","x":3,"y":-4,"w":2,"h":9},{"t":"rect","c":"rim","x":5,"y":-4,"w":1,"h":9},{"t":"rect","c":"rim","x":2,"y":-3,"w":1,"h":7},{"t":"rect","c":"rim","x":1,"y":4,"w":2,"h":1},{"t":"rect","c":"rim","x":1,"y":5,"w":1,"h":1},{"t":"rect","c":"main","x":2,"y":5,"w":2,"h":1},{"t":"rect","c":"rim","x":4,"y":5,"w":2,"h":1},{"t":"rect","c":"rim","x":1,"y":6,"w":4,"h":1}]},
+    {"id":"dot","pivot":[0,0],"z":2,"shapes":[{"t":"rect","c":"rim","x":0,"y":-1,"w":1,"h":1},{"t":"rect","c":"rim","x":-1,"y":0,"w":1,"h":1},{"t":"rect","c":"main","x":0,"y":0,"w":1,"h":1},{"t":"rect","c":"rim","x":1,"y":0,"w":1,"h":1},{"t":"rect","c":"rim","x":0,"y":1,"w":1,"h":1}]}
+  ],
+  "anims": {
+    "base": { "ticks":90,"loop":true,"step":6, "keys": [
+      {"t":0,"ease":"step","parts":{"left":{"x":0},"right":{"x":0}}},
+      {"t":12,"ease":"step","parts":{"left":{"x":-2},"right":{"x":2}}},
+      {"t":30,"ease":"step","parts":{"left":{"x":-1},"right":{"x":1}}},
+      {"t":36,"ease":"step","parts":{"left":{"x":0},"right":{"x":0}}},
+      {"t":48,"ease":"step","parts":{"left":{"x":-2},"right":{"x":2}}},
+      {"t":60,"ease":"step","parts":{"left":{"x":-1},"right":{"x":1}}},
+      {"t":66,"ease":"step","parts":{"left":{"x":0},"right":{"x":0}}},
+      {"t":78,"ease":"step","parts":{"left":{"x":-2},"right":{"x":2}}},
+      {"t":84,"ease":"step","parts":{"left":{"x":-1},"right":{"x":1}}}
+    ] }
+  }
+}

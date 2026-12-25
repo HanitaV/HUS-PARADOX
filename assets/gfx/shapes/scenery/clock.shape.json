@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "scenery/clock",
+  "note": "Đồng hồ tường luôn chỉ 23:59, mặt chỉ có vạch.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","w1":"c.scene.oak:0","w2":"c.scene.oak:2","p2":"c.scene.paper:0","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"ellipse","c":"w1","x":32,"y":24,"rx":14,"ry":14},
+    {"t":"ellipse","c":"w2","x":32,"y":24,"rx":14,"ry":14,"line":1},
+    {"t":"ellipse","c":"p2","x":32,"y":24,"rx":11,"ry":11},
+    {"t":"rect","c":"ink","x":31,"y":14,"w":2,"h":2},
+    {"t":"rect","c":"ink","x":40,"y":23,"w":2,"h":2},
+    {"t":"rect","c":"ink","x":31,"y":32,"w":2,"h":2},
+    {"t":"rect","c":"ink","x":22,"y":23,"w":2,"h":2},
+    {"t":"line","c":"ink","p":[31.5,24,30.5,15]},
+    {"t":"rect","c":"ink","x":31,"y":18,"w":2,"h":7},
+    {"t":"rect","c":"rd","x":31,"y":23,"w":2,"h":2}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "key": "prop/prop.hop_bang",
+  "note": "Băng cát-xét, nhãn bị quét sơn trắng, mép nhãn cũ màu cam còn hở.",
+  "render": "strip",
+  "size": [46,35],
+  "anchor": [23,27],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","w0":"c.prop.a1.nua_muc_luc:1","y1":"c.son:2","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"rect","c":"sk","x":8,"y":8,"w":30,"h":19},
+    {"t":"rect","c":"s0","x":8,"y":8,"w":29,"h":18},
+    {"t":"rect","c":"s1","x":8,"y":8,"w":29,"h":1},
+    {"t":"rect","c":"s1","x":8,"y":8,"w":1,"h":17},
+    {"t":"rect","c":"y1","x":11,"y":10,"w":24,"h":10},
+    {"t":"rect","c":"y0","x":11,"y":19,"w":24,"h":1},
+    {"t":"poly","c":"pw","p":[12,9,34,10,34,16,31,17,29,20,27,17,17,17,16,21,14,17,12,17]},
+    {"t":"rect","c":"pa","x":15,"y":14,"w":15,"h":1},
+    {"t":"rect","c":"ink","x":15,"y":18,"w":16,"h":7},
+    {"t":"rect","c":"sk","x":20,"y":19,"w":6,"h":5},
+    {"t":"rect","c":"w0","x":20,"y":19,"w":2,"h":5},
+    {"t":"ellipse","c":"pa","x":17.5,"y":21.5,"rx":2.5,"ry":2.5},
+    {"t":"ellipse","c":"ink","x":17.5,"y":21.5,"rx":1,"ry":1},
+    {"t":"ellipse","c":"pa","x":28.5,"y":21.5,"rx":2.5,"ry":2.5},
+    {"t":"ellipse","c":"ink","x":28.5,"y":21.5,"rx":1,"ry":1},
+    {"t":"poly","c":"sk","p":[14,27,16,25,30,25,32,27]},
+    {"t":"rect","c":"s2","x":9,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":35,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":9,"y":24,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":35,"y":24,"w":1,"h":1}
+  ]
+}

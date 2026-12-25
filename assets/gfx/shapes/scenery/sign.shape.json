@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "scenery/sign",
+  "note": "Biển gỗ trên cọc, mặt trống.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p1":"c.prop.a.to_goc:0"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":30,"y":86,"w":4,"h":18},
+    {"t":"rect","c":"w2","x":17,"y":70,"w":30,"h":17},
+    {"t":"rect","c":"w3","x":17,"y":70,"w":30,"h":1},
+    {"t":"rect","c":"p1","x":20,"y":73,"w":24,"h":11},
+    {"t":"rect","c":"w0","x":18,"y":72,"w":1,"h":1},
+    {"t":"rect","c":"w0","x":45,"y":72,"w":1,"h":1}
+  ]
+}

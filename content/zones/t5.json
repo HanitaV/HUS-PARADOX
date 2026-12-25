@@ -1,0 +1,34 @@
+{
+  "zones": [
+    {
+      "id": "zone.pro.t5",
+      "theme": "t5",
+      "bias": "up",
+      "nodes": [
+        {"id":"entry","role":"entry","outcome":"exit.ve","labelKey":"zone.pro.t5.entry","chunkId":"chunk.t5.san_truoc"},
+        {"id":"phong_may","role":"landmark","outcome":"door.phong_may","labelKey":"zone.pro.t5.phong_may","hideFlag":"pro.khu.t5_day","chunkId":"chunk.t5.phong_may"},
+        {"id":"giang_duong","role":"landmark","outcome":"door.giang_duong","labelKey":"zone.pro.t5.giang_duong","hideFlag":"pro.side.cau_nam","gap":[1,1],"chunkId":"chunk.t5.giang_duong_bac"},
+        {"id":"mau_da","role":"landmark","outcome":"door.mau_da","labelKey":"zone.pro.t5.mau_da","hideFlag":"pro.egg.hai_nua","chunkId":"chunk.t5.tu_mau_da"},
+        {"id":"hoi_truong","role":"landmark","outcome":"door.hoi_truong","labelKey":"zone.pro.t5.hoi_truong","hideFlag":"pro.egg.bien_tram","gap":[0,1],"chunkId":"chunk.t5.hoi_truong"},
+        {"id":"ban_thi_nghiem","role":"landmark","outcome":"door.ban_thi_nghiem","labelKey":"zone.pro.t5.ban_thi_nghiem","hideFlag":"pro.khu.t5_giot","chunkId":"chunk.t5.ban_thi_nghiem"},
+        {"id":"exit","role":"exit","outcome":"exit.mai","labelKey":"zone.pro.t5.exit","gap":[0,1],"chunkId":"chunk.t5.mai_ton"},
+        {"id":"shop","role":"shop","outcome":"door.shop","labelKey":"zone.pro.t5.shop","from":"phong_may","gap":[1,2],"optional":true},
+        {"id":"secret_gam_thang","role":"secret","from":"shop","labelKey":"zone.pro.t5.secret_gam_thang","gap":[0,1],"chunkId":"chunk.t5.gam_thang","optional":true},
+        {"id":"thu_vien","role":"landmark","outcome":"door.thu_vien","labelKey":"zone.pro.t5.thu_vien","hideFlag":"pro.side.so_ca_ro","from":"hoi_truong","gap":[1,1],"optional":true,"chunkId":"chunk.t5.thu_vien"},
+        {"id":"secret_sau_ke","role":"secret","from":"thu_vien","labelKey":"zone.pro.t5.secret_sau_ke","gap":[0,1],"chunkId":"chunk.t5.sau_ke_sach","optional":true},
+        {"id":"thang_may","role":"landmark","outcome":"door.thang_may","labelKey":"zone.pro.t5.thang_may","needFlag":"pro.side.t5_sang","lockedKey":"zone.pro.t5.thang_may.khoa","from":"ban_thi_nghiem","gap":[2,3],"optional":true,"chunkId":"chunk.t5.cua_thang_may"}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.ban_nhap", "weight": 4}, {"defId": "enemy.tiem_can", "weight": 1}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.ban_nhap", "weight": 4}, {"defId": "enemy.mau_lap", "weight": 1}, {"defId": "enemy.tiem_can", "weight": 2}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 3}, {"defId": "enemy.vi_phan", "weight": 2}, {"defId": "enemy.hoi_tu", "weight": 1}]}
+      ],
+      "loot": [
+        {"tag":"path","pool":[{"id":"currency","weight":8,"amount":[3,5]},{"id":"tool.thuoc_dai","weight":0.6},{"id":"tool.gie_lau","weight":0.6},{"id":"tool.hop_phan","weight":0.6},{"id":"tool.ghim_bam","weight":0.6},{"id":"tool.e_ke","weight":0.6},{"id":"tool.giay_can","weight":0.6},{"id":"tool.den_pin","weight":0.6},{"id":"tool.tui_bi","weight":0.6}]},
+        {"tag":"secret","pool":[{"id":"currency","weight":3,"amount":[8,12]},{"id":"tool.ghim_bam","weight":0.5},{"id":"tool.e_ke","weight":0.5},{"id":"tool.giay_can","weight":0.5},{"id":"tool.tui_bi","weight":0.5},{"id":"tool.phich_nuoc","weight":0.5},{"id":"tool.com_pa","weight":0.5},{"id":"tool.but_bam","weight":0.5},{"id":"tool.bang_trong","weight":0.5},{"id":"up.thuoc_chia_khoang","weight":0.8},{"id":"up.day_keo_dai","weight":0.8},{"id":"up.ve_xe_42","weight":0.8},{"id":"up.tra_da","weight":0.8},{"id":"up.but_chi_hai_dau","weight":0.8},{"id":"up.ao_mua","weight":0.8},{"id":"up.muc_chua_kho","weight":0.8},{"id":"up.ca_phe_2359","weight":0.8}]}
+      ],
+      "prompts": {"shortcutOpenKey":"zone.prompt.shortcut_open","shortcutGoKey":"zone.prompt.shortcut_go","shortcutLockedKey":"zone.prompt.shortcut_locked"}
+    }
+  ]
+}

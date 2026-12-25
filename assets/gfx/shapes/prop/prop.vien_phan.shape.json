@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "prop/prop.vien_phan",
+  "note": "Viên phấn trắng nằm chéo trên vệt bụi phấn.",
+  "render": "strip",
+  "size": [42,30],
+  "anchor": [21,22],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1"},
+  "shapes": [
+    {"t":"rect","c":"pd","x":8,"y":21,"w":9,"h":2},
+    {"t":"rect","c":"pd","x":19,"y":21,"w":4,"h":2},
+    {"t":"rect","c":"pd","x":25,"y":21,"w":6,"h":2},
+    {"t":"line","c":"pk","p":[13,19,30,13],"w":5},
+    {"t":"line","c":"pa","p":[13,18,30,12],"w":4},
+    {"t":"line","c":"pw","p":[13,17,29,11],"w":2},
+    {"t":"ellipse","c":"pk","x":31,"y":12.5,"rx":2.5,"ry":2.5},
+    {"t":"ellipse","c":"pa","x":31,"y":12,"rx":1.6,"ry":1.6}
+  ]
+}

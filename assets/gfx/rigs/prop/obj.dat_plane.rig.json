@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "key": "prop/obj.dat_plane",
+ "note": "Máy bay giấy của Đạt (Nhắc bài). Sinh từ tools/gfx/actors/dat/dat.ts.",
+ "size": [
+  28,
+  24
+ ],
+ "anchor": [
+  14,
+  18
+ ],
+ "hitbox": [
+  16,
+  12
+ ],
+ "palette": {
+  "light": "#fff6dc",
+  "mid": "c.dat:2",
+  "dark": "#c9a566",
+  "line": "#6f8fae",
+  "blue": "c.dat:0"
+ },
+ "parts": [
+  {
+   "id": "far",
+   "parent": "body",
+   "pivot": [
+    0,
+    0
+   ],
+   "z": 0,
+   "shapes": [
+    {
+     "t": "poly",
+     "c": "dark",
+     "p": [
+      9,
+      0,
+      -7,
+      -7,
+      -4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "pivot": [
+    0,
+    -6
+   ],
+   "z": 1,
+   "shapes": [
+    {
+     "t": "poly",
+     "c": "mid",
+     "p": [
+      9,
+      0,
+      -6,
+      0,
+      -3,
+      6
+     ]
+    },
+    {
+     "t": "poly",
+     "c": "dark",
+     "p": [
+      9,
+      0,
+      -3,
+      6,
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wing",
+   "parent": "body",
+   "pivot": [
+    0,
+    0
+   ],
+   "z": 2,
+   "shapes": [
+    {
+     "t": "poly",
+     "c": "light",
+     "p": [
+      9,
+      0.5,
+      -9,
+      -4,
+      -6,
+      2
+     ]
+    },
+    {
+     "t": "rect",
+     "c": "line",
+     "x": -6,
+     "y": -2,
+     "w": 4,
+     "h": 1
+    }
+   ]
+  }
+ ],
+ "anims": {
+  "base": {
+   "ticks": 24,
+   "loop": true,
+   "step": 6,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {
+      "body": {
+       "r": 0,
+       "y": 0
+      },
+      "wing": {
+       "sy": 1
+      }
+     }
+    },
+    {
+     "t": 6,
+     "parts": {
+      "body": {
+       "r": -4,
+       "y": -1
+      },
+      "wing": {
+       "sy": 1.2
+      }
+     }
+    },
+    {
+     "t": 12,
+     "parts": {
+      "body": {
+       "r": 0,
+       "y": 0
+      },
+      "wing": {
+       "sy": 1
+      }
+     }
+    },
+    {
+     "t": 18,
+     "parts": {
+      "body": {
+       "r": 4,
+       "y": 1
+      },
+      "wing": {
+       "sy": 0.8
+      }
+     }
+    }
+   ]
+  }
+ }
+}

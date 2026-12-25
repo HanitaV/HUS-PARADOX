@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "entries": {},
+ "samples": {
+  "actor/an/idle": {
+   "file": "_sample/actor/an/idle.png",
+   "frames": 2,
+   "render": "strip",
+   "w": 64,
+   "h": 48,
+   "fps": 6,
+   "loop": true,
+   "anchor": [
+    32,
+    48
+   ],
+   "flip": true,
+   "hitbox": [
+    14,
+    30
+   ]
+  },
+  "actor/an/run": {
+   "file": "_sample/actor/an/run.png",
+   "frames": 4,
+   "render": "strip",
+   "w": 64,
+   "h": 48,
+   "fps": 15,
+   "loop": true,
+   "anchor": [
+    32,
+    48
+   ],
+   "flip": true,
+   "hitbox": [
+    14,
+    30
+   ]
+  },
+  "icon/interact.look": {
+   "file": "_sample/icon/interact.look.png",
+   "frames": 1,
+   "render": "strip",
+   "w": 21,
+   "h": 21,
+   "fps": 0,
+   "loop": false,
+   "anchor": [
+    10,
+    10
+   ],
+   "flip": false
+  },
+  "prop/prop.a.to_goc": {
+   "file": "_sample/prop/prop.a.to_goc.png",
+   "frames": 1,
+   "render": "strip",
+   "w": 32,
+   "h": 32,
+   "fps": 0,
+   "loop": false,
+   "anchor": [
+    16,
+    32
+   ],
+   "flip": true,
+   "hitbox": [
+    24,
+    26
+   ]
+  },
+  "signal/sig.strike": {
+   "file": "_sample/signal/sig.strike.png",
+   "frames": 1,
+   "render": "strip",
+   "w": 17,
+   "h": 17,
+   "fps": 0,
+   "loop": false,
+   "anchor": [
+    8,
+    8
+   ],
+   "flip": false
+  },
+  "tile/archive/solid": {
+   "file": "_sample/tile/archive/solid.png",
+   "frames": 2,
+   "render": "nine",
+   "w": 48,
+   "h": 48,
+   "fps": 0,
+   "loop": false,
+   "anchor": [
+    0,
+    0
+   ],
+   "flip": false,
+   "slice": 16
+  }
+ }
+}

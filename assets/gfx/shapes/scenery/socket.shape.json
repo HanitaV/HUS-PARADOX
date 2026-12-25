@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "scenery/socket",
+  "note": "Hộp ổ cắm đứng, hai lỗ tròn, cầu chì.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","p0":"c.scene.tone.t1.b:2","br":"theme.t1.accent"},
+  "shapes": [
+    {"t":"rect","c":"m1","x":18,"y":68,"w":28,"h":36},
+    {"t":"rect","c":"m2","x":18,"y":68,"w":28,"h":2},
+    {"t":"rect","c":"p0","x":21,"y":73,"w":22,"h":16},
+    {"t":"ellipse","c":"ink","x":27,"y":81,"rx":3,"ry":3},
+    {"t":"rect","c":"m2","x":26,"y":81,"w":2,"h":1},
+    {"t":"ellipse","c":"ink","x":37,"y":81,"rx":3,"ry":3},
+    {"t":"rect","c":"m2","x":36,"y":81,"w":2,"h":1},
+    {"t":"rect","c":"m0","x":22,"y":93,"w":20,"h":5},
+    {"t":"rect","c":"br","x":24,"y":94,"w":5,"h":3},
+    {"t":"rect","c":"br","x":35,"y":94,"w":5,"h":3},
+    {"t":"line","c":"m0","p":[46,100,52,102,58,103]}
+  ]
+}

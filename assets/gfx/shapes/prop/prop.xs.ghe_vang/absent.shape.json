@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "prop/prop.xs.ghe_vang/absent",
+  "note": "Ghế vắng: chỉ còn nét đứt, vòng đầu người rỗng đứt nét.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"b2":"c.scene.paper:2","b1":"c.minh:0"},
+  "shapes": [
+    {"t":"repeat","nx":1,"ny":6,"dx":0,"dy":4,"shapes":[{"t":"rect","c":"b1","x":8,"y":15,"w":2,"h":3}]},
+    {"t":"repeat","nx":4,"ny":1,"dx":4,"dy":0,"shapes":[{"t":"rect","c":"b1","x":10,"y":27,"w":3,"h":2}]},
+    {"t":"repeat","nx":1,"ny":3,"dx":0,"dy":4,"shapes":[{"t":"rect","c":"b1","x":23,"y":29,"w":2,"h":3}]},
+    {"t":"rect","c":"b2","x":21,"y":12,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":20,"y":16,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":16,"y":17,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":12,"y":16,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":11,"y":12,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":12,"y":8,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":16,"y":7,"w":2,"h":2},
+    {"t":"rect","c":"b2","x":20,"y":8,"w":2,"h":2}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "scenery/fan_floor",
+  "note": "Quạt cây: lồng tròn, bốn cánh, đế nặng.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","m3":"c.scene.wood:2","gr2":"theme.hamic.accent"},
+  "shapes": [
+    {"t":"rect","c":"m1","x":23,"y":101,"w":18,"h":3},
+    {"t":"rect","c":"m2","x":31,"y":82,"w":2,"h":19},
+    {"t":"ellipse","c":"m0","x":32,"y":71,"rx":12,"ry":12},
+    {"t":"ellipse","c":"gr2","x":28,"y":67,"rx":4,"ry":3},
+    {"t":"ellipse","c":"gr2","x":36,"y":75,"rx":4,"ry":3},
+    {"t":"ellipse","c":"gr2","x":36,"y":67,"rx":3,"ry":4},
+    {"t":"ellipse","c":"gr2","x":28,"y":75,"rx":3,"ry":4},
+    {"t":"ellipse","c":"m2","x":32,"y":71,"rx":12,"ry":12,"line":1},
+    {"t":"ellipse","c":"m2","x":32,"y":71,"rx":7,"ry":7,"line":1},
+    {"t":"ellipse","c":"m3","x":32,"y":71,"rx":2,"ry":2}
+  ]
+}

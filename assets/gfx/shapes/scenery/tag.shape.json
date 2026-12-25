@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "scenery/tag",
+  "note": "Thẻ giấy buộc dây, có lỗ xỏ.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p1":"c.prop.a.to_goc:0"},
+  "shapes": [
+    {"t":"line","c":"w2","p":[10,100,20,92,34,98,42,84]},
+    {"t":"poly","c":"p1","p":[24,74,38,74,43,80,38,89,24,89]},
+    {"t":"poly","c":"w3","p":[24,87,38,87,38,89,24,89]},
+    {"t":"ellipse","c":"ink","x":38,"y":80,"rx":1.6,"ry":1.6}
+  ]
+}

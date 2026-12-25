@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "key": "prop/obj.kien_loa",
+  "note": "Loa của Kiên: hình nón ngang hướng trước trên chân ba càng, cục phát cam phía sau.",
+  "render": "strip",
+  "size": [28,32],
+  "anchor": [14,32],
+  "palette": {"k0":"#3f78ea","k1":"#1c439c","k2":"#dce8ff","k3":"#5e678c","k4":"#f08f5a"},
+  "shapes": [
+    {"t":"line","c":"k3","p":[14,22,9,32]},
+    {"t":"line","c":"k3","p":[14,22,19,32]},
+    {"t":"rect","c":"k3","x":14,"y":18,"w":1,"h":14},
+    {"t":"poly","c":"k1","p":[10,12,21,6,21,22,10,17]},
+    {"t":"poly","c":"k0","p":[10,12,21,6,21,12,10,14]},
+    {"t":"rect","c":"k2","x":21,"y":6,"w":2,"h":17},
+    {"t":"rect","c":"k4","x":6,"y":11,"w":4,"h":7},
+    {"t":"rect","c":"k4","x":6,"y":11,"w":4,"h":1}
+  ]
+}

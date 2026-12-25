@@ -1,0 +1,17 @@
+{
+  "_note": "Trùm Xác suất thống kê (src/sim/ext/boss_xs.ts, xs_common.ts, xs_gimmicks.ts, xs_bot.ts). MỌI SỐ LIỆU LÀ GIẢ THUYẾT CHỜ PLAYTEST. Đơn vị: tick (1/60 giây), pixel.",
+  "moves": {
+    "move.xs.tap": {"kind": "enemy", "startup": 40, "active": 4, "recovery": 38, "signal": "sig.parryable", "motion": [{"at": 37, "vx": 2.2}], "cue": "cue.sim.swing_heavy", "hits": [{"box": [-6, 0, 70, 58], "damage": 75, "hitstun": 20, "kb": [2.8, 2], "hitstop": 6, "poise": 24}]},
+    "move.xs.mean": {"kind": "enemy", "startup": 46, "active": 12, "recovery": 48, "signal": "sig.strike", "telegraph": false, "cue": "cue.sim.dash", "hits": []}
+  },
+  "objects": {
+    "prop.xs.ghe_trong": {"kind": "prop", "colorKey": "c.prop.to_nhap", "w": 20, "h": 26, "life": 1500, "ghost": true, "signal": "sig.safe", "blocks": ["beam"], "maxPerTeam": 3},
+    "prop.xs.ghe_vang": {"kind": "prop", "colorKey": "c.prop.hom_phieu", "w": 20, "h": 26, "ghost": true},
+    "prop.xs.ghe_nguoi": {"kind": "prop", "colorKey": "c.boss.xs", "w": 20, "h": 34, "ghost": true},
+    "prop.xs.mau_trung": {"kind": "prop", "colorKey": "c.boss.xs", "w": 24, "h": 42, "hp": 9999, "gravity": 0.38},
+    "prop.xs.nguon": {"kind": "prop", "colorKey": "c.prop.may_phat", "w": 20, "h": 28, "hp": 9999, "ghost": true}
+  },
+  "enemies": {
+    "boss.xs": {"nameKey": "boss.xs.name", "colorKey": "c.boss.xs", "w": 34, "h": 52, "hp": 13200, "speed": 0.9, "range": 58, "cooldown": 110, "heavy": true, "moves": {"attack": "move.xs.tap", "mean": "move.xs.mean"}, "params": {"retreatAt": 0.5, "hpFinal": 14600, "phase2At": 0.5, "rest1": 75, "rest2": 60, "approach": 110, "tiles": 7, "tileW": 46, "p0": 0.8, "p1": 0.5, "p2": 0.3, "p3": 0.1, "barBase": 44, "barGain": 110, "sampleWarn": 102, "echoWarn": 62, "certain": 36, "sampleLive": 5, "sampleDamage": 70, "echoDamage": 50, "maxVolleys": 3, "meanSpan": 18, "meanEvery": 10, "meanW": 76, "meanH": 96, "meanDamage": 90, "guardR": 34, "chairAway": 54, "copies": 3, "copiesGimmick": 2, "copyGap": 84, "push": 3.4, "pushTicks": 55, "leash": 190, "seatR": 14, "seatHold": 60, "absentHold": 120, "openMul": 1.5, "open": 330, "stagger": 110, "recount": 0.12, "beat": 150, "emit": 24, "receive": 66, "dark": 90, "rootHits": 2, "depHits": 2, "rootWindow": 45, "cutOpen": 180, "cutStagger": 60, "seatOpen": 150, "spread": 0.65, "nhotWarn": 90, "nhotTier": 2, "nhotWrongN": 3, "nhotArmorMid": 2, "nhotArmorFinal": 3, "nhotClock": 0, "nhotQuiet": 360, "nhotGap": 240, "nhotRegrow": 1, "nhotCap": 1800, "nhotTimeoutDmg": 0.08, "nhotMelee": 0, "nhotDrop": 0, "nhotLock": 180, "nhotLockStep": 60, "nhotHintAfter": 3, "nhotHintFirst": 1, "nhotField": 2, "nhotHold": 360, "nhotDim": 0}}
+  }
+}

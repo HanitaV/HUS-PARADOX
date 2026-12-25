@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "_note": "Hoạt cảnh khoảnh khắc, thuần hiển thị (docs/design/hoat_canh_khoanh_khac.md). Số là tick, 60 tick = 1 giây. again: lần sau của cùng một thứ thì chiếu bản ngắn (short) hay thôi (none). grace: ngần này tick đầu chưa nhận phím bỏ qua, để tay đang bấm dồn không cướp mất cảnh. sound: bản vá trong content/audio/sfx.json, bỏ trống khi sim đã có tiếng riêng.",
+  "moments": [
+    { "id": "boss", "when": "boss_enter", "look": "boss", "full": 88, "short": 26, "again": "short", "grace": 8, "sound": "mo_boss", "kickerKeys": { "skirmish": "ui.moment.boss.skirmish", "final": "ui.moment.boss.final", "summit": "ui.moment.boss.summit" }, "subKeys": { "gt": "ui.moment.sub.gt", "ds": "ui.moment.sub.ds", "xs": "ui.moment.sub.xs", "tcc": "ui.moment.sub.tcc" } },
+    { "id": "rival", "when": "rival_enter", "look": "boss", "full": 78, "short": 24, "again": "short", "grace": 8, "sound": "mo_boss", "kickerKey": "ui.moment.rival" },
+    { "id": "boss_down", "when": "boss_win", "look": "down", "full": 72, "short": 30, "again": "short", "grace": 10, "sound": "mo_down", "kickerKeys": { "down": "ui.moment.down", "left": "ui.moment.left" } },
+    { "id": "phase", "when": "boss_phase", "look": "band", "full": 44, "short": 20, "again": "short", "grace": 10, "kickerKey": "ui.moment.phase" },
+    { "id": "mini", "when": "mini_seen", "look": "band", "full": 48, "short": 20, "again": "none", "grace": 10, "sound": "mo_band", "kickerKey": "ui.moment.mini" },
+    { "id": "elite", "when": "elite_seen", "look": "band", "full": 40, "short": 18, "again": "none", "grace": 10, "sound": "mo_band", "kickerKey": "ui.hud.elite" },
+    { "id": "loot", "when": "item_taken", "look": "loot", "full": 48, "short": 20, "again": "short", "grace": 8, "sound": "mo_box", "kickerKeys": { "tool": "ui.moment.loot.tool", "upgrade": "ui.moment.loot.upgrade" } },
+    { "id": "area", "when": "zone_enter", "look": "area", "full": 64, "short": 22, "again": "short", "grace": 6, "sound": "mo_band", "kickerKey": "ui.moment.area" },
+    { "id": "secret", "when": "secret_cell", "look": "band", "full": 46, "short": 20, "again": "none", "grace": 8, "sound": "mo_secret", "kickerKey": "ui.moment.secret" },
+    { "id": "gate", "when": "gate_cranked", "look": "band", "full": 38, "short": 16, "again": "none", "grace": 8, "kickerKey": "ui.moment.gate", "titleKey": "ui.moment.gate.title" },
+    { "id": "door", "when": "guards_cleared", "look": "band", "full": 36, "short": 16, "again": "none", "grace": 10, "sound": "mo_band", "kickerKey": "ui.moment.door", "titleKey": "ui.moment.door.title" },
+    { "id": "shortcut", "when": "shortcut_opened", "look": "band", "full": 46, "short": 20, "again": "none", "grace": 8, "sound": "mo_band", "kickerKey": "ui.moment.shortcut" },
+    { "id": "rest", "when": "seat_used", "look": "band", "full": 40, "short": 16, "again": "none", "grace": 8, "sound": "mo_band", "kickerKey": "ui.moment.rest", "titleKey": "ui.moment.rest.title" },
+    { "id": "tag", "when": "first_tag", "look": "band", "full": 28, "short": 16, "again": "none", "grace": 8, "kickerKey": "ui.moment.first", "titleKey": "ui.moment.tag.title" },
+    { "id": "parry", "when": "first_parry", "look": "band", "full": 26, "short": 14, "again": "none", "grace": 8, "kickerKey": "ui.moment.first", "titleKey": "ui.moment.parry.title" },
+    { "id": "riposte", "when": "first_riposte", "look": "band", "full": 28, "short": 16, "again": "none", "grace": 8, "kickerKey": "ui.moment.first", "titleKey": "ui.moment.riposte.title" },
+    { "id": "lock", "when": "choice_locked", "look": "lock", "full": 84, "short": 34, "again": "short", "grace": 12, "sound": "mo_lock", "kickerKeys": { "d1": "ui.moment.d1", "d2": "ui.moment.d2" }, "subKey": "ui.moment.lock.sub" },
+    { "id": "clue", "when": "clue_level", "look": "slip", "full": 110, "short": 60, "again": "none", "grace": 0, "sound": "mo_slip", "kickerKeys": { "inferred": "ui.moment.clue.inferred", "confirmed": "ui.moment.clue.confirmed" } },
+    { "id": "egg", "when": "egg_found", "look": "slip", "full": 130, "short": 60, "again": "none", "grace": 0, "sound": "mo_slip", "kickerKey": "ui.moment.egg" },
+    { "id": "rewind", "when": "collapse", "look": "rewind", "full": 88, "short": 34, "again": "short", "grace": 18, "sound": "mo_rewind", "titleKey": "ui.story.collapse" },
+    { "id": "versus", "when": "duel_start", "look": "versus", "full": 72, "short": 24, "again": "short", "grace": 8, "sound": "mo_versus", "kickerKey": "ui.moment.versus" }
+  ]
+}

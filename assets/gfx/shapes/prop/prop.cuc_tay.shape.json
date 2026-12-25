@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "prop/prop.cuc_tay",
+  "note": "Cục tẩy trắng trong vỏ giấy lam, đầu mòn tròn, vụn tẩy.",
+  "render": "strip",
+  "size": [42,30],
+  "anchor": [21,22],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pk":"c.prop.a.to_goc:1","b2":"c.scene.paper:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[12,10,21,10,21,21,9,21,8,14]},
+    {"t":"poly","c":"pw","p":[12,10,21,10,21,18,9,18,9,14]},
+    {"t":"rect","c":"b0","x":20,"y":9,"w":13,"h":12},
+    {"t":"rect","c":"b1","x":20,"y":9,"w":13,"h":9},
+    {"t":"rect","c":"b2","x":20,"y":9,"w":13,"h":2},
+    {"t":"rect","c":"pw","x":24,"y":13,"w":6,"h":3},
+    {"t":"rect","c":"pa","x":8,"y":23,"w":2,"h":1},
+    {"t":"rect","c":"pa","x":13,"y":23,"w":2,"h":1},
+    {"t":"rect","c":"pa","x":18,"y":23,"w":2,"h":1}
+  ]
+}

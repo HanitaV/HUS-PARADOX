@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "key": "scenery/lift_door",
+  "note": "Cửa thang máy thép xước đóng kín, vệt sáng dọc, hai đèn báo và nút gọi, không số.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","lt":"c.scene.t5_light:0","s1":"c.scene.tone.hamic.a:1","s2":"c.scene.tone.hamic.a:2","st":"c.scene.metal:0","sh":"c.scene.metal:2","sd":"c.scene.metal:1"},
+  "shapes": [
+    {"t":"rect","c":"sd","x":6,"y":18,"w":52,"h":86},
+    {"t":"rect","c":"st","x":6,"y":18,"w":52,"h":1},
+    {"t":"rect","c":"ink","x":11,"y":32,"w":42,"h":72},
+    {"t":"rect","c":"s2","x":12,"y":33,"w":19,"h":71},
+    {"t":"rect","c":"s2","x":33,"y":33,"w":19,"h":71},
+    {"t":"rect","c":"st","x":15,"y":33,"w":4,"h":71},
+    {"t":"rect","c":"sh","x":16,"y":33,"w":1,"h":71},
+    {"t":"rect","c":"st","x":23,"y":33,"w":1,"h":71},
+    {"t":"rect","c":"s1","x":28,"y":33,"w":3,"h":71},
+    {"t":"rect","c":"st","x":36,"y":33,"w":4,"h":71},
+    {"t":"rect","c":"sh","x":37,"y":33,"w":1,"h":71},
+    {"t":"rect","c":"st","x":44,"y":33,"w":1,"h":71},
+    {"t":"rect","c":"s1","x":49,"y":33,"w":3,"h":71},
+    {"t":"rect","c":"ink","x":23,"y":22,"w":18,"h":6},
+    {"t":"rect","c":"lt","x":26,"y":24,"w":4,"h":2},
+    {"t":"rect","c":"s2","x":35,"y":24,"w":4,"h":2},
+    {"t":"rect","c":"ink","x":54,"y":64,"w":3,"h":9},
+    {"t":"rect","c":"lt","x":55,"y":66,"w":1,"h":2},
+    {"t":"rect","c":"sh","x":11,"y":102,"w":42,"h":2}
+  ]
+}

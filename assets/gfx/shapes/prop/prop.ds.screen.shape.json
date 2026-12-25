@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "key": "prop/prop.ds.screen",
+  "note": "Màn chiếu cuộn trên giá, dải rèm cắt nửa trên, bóng khối in ở nửa dưới.",
+  "render": "strip",
+  "size": [56,64],
+  "anchor": [28,64],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","l0":"c.scene.ds_light:0","l1":"c.scene.ds_light:1"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":4,"y":12,"w":3,"h":52},
+    {"t":"rect","c":"s1","x":4,"y":12,"w":1,"h":52},
+    {"t":"rect","c":"sk","x":3,"y":61,"w":5,"h":3},
+    {"t":"rect","c":"s0","x":49,"y":12,"w":3,"h":52},
+    {"t":"rect","c":"s1","x":49,"y":12,"w":1,"h":52},
+    {"t":"rect","c":"sk","x":48,"y":61,"w":5,"h":3},
+    {"t":"rect","c":"pd","x":8,"y":16,"w":40,"h":38},
+    {"t":"rect","c":"pa","x":8,"y":16,"w":39,"h":37},
+    {"t":"rect","c":"pw","x":8,"y":16,"w":39,"h":1},
+    {"t":"rect","c":"l0","x":17,"y":44,"w":8,"h":8},
+    {"t":"rect","c":"l0","x":25,"y":44,"w":8,"h":8},
+    {"t":"rect","c":"l0","x":25,"y":37,"w":8,"h":7},
+    {"t":"rect","c":"l1","x":31,"y":37,"w":2,"h":15},
+    {"t":"repeat","nx":6,"ny":1,"dx":7,"dy":0,"shapes":[{"t":"rect","c":"pk","x":8,"y":16,"w":4,"h":18},{"t":"rect","c":"pw","x":8,"y":16,"w":1,"h":18}]},
+    {"t":"rect","c":"w0","x":4,"y":11,"w":48,"h":5},
+    {"t":"rect","c":"w2","x":4,"y":11,"w":48,"h":1},
+    {"t":"rect","c":"w0","x":7,"y":53,"w":42,"h":3},
+    {"t":"rect","c":"w2","x":7,"y":53,"w":42,"h":1}
+  ]
+}

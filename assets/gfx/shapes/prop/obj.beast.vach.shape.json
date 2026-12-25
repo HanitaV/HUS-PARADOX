@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/obj.beast.vach",
+  "note": "Vách dựng của quái: phiến đá xám có gân, đỉnh nhọn lệch.",
+  "render": "strip",
+  "size": [24,48],
+  "anchor": [12,48],
+  "palette": {"v0":"c.obj.beast.vach:0","v1":"c.obj.beast.vach:1","v2":"c.obj.beast.vach:2"},
+  "shapes": [
+    {"t":"poly","c":"v1","p":[6,48,7,14,11,7,17,12,18,48]},
+    {"t":"poly","c":"v0","p":[6,48,7,14,11,7,13,14,12,48]},
+    {"t":"line","c":"v2","p":[8,16,9,42]},
+    {"t":"rect","c":"v1","x":7,"y":24,"w":6,"h":1},
+    {"t":"rect","c":"v1","x":6,"y":35,"w":6,"h":1},
+    {"t":"rect","c":"v2","x":14,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"v2","x":14,"y":39,"w":3,"h":1}
+  ]
+}

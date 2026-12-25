@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "upgrade/up.toan_cao_cap_vnu",
+  "note": "Sách dày bìa xanh trơn, gáy nổi, hai dây đánh dấu.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"pa":"c.prop.fold:0","pd":"c.prop.fold:1","r1":"c.prop.a.to_goc:2","g2":"c.linh:2","b2":"c.scene.paper:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"poly","c":"b0","p":[3,6,17,3,21,17,7,21]},
+    {"t":"poly","c":"pa","p":[5,18,20,15,21,18,7,22]},
+    {"t":"poly","c":"pd","p":[6,20,20,17,21,18,7,22]},
+    {"t":"poly","c":"b1","p":[3,5,16,2,20,15,6,18]},
+    {"t":"poly","c":"b0","p":[3,5,6,4,9,17,6,18]},
+    {"t":"line","c":"b2","p":[6,4,16,2]},
+    {"t":"rect","c":"b2","x":4,"y":8,"w":2,"h":1},
+    {"t":"rect","c":"b2","x":5,"y":13,"w":2,"h":1},
+    {"t":"line","c":"r1","p":[11,19,12,23],"w":2},
+    {"t":"line","c":"g2","p":[16,18,17,22],"w":2}
+  ]
+}

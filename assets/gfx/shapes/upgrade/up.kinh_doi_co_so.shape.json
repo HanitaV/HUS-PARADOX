@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "upgrade/up.kinh_doi_co_so",
+  "note": "Kính lúp: vuông bên ngoài thành hình thoi trong mặt kính.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"s2":"c.scene.metal:2","s0":"c.scene.glass:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","y1":"c.son:2","gl":"c.prop.ds.lens:0","b2":"c.scene.paper:2","nv":"c.scene.glass:0"},
+  "shapes": [
+    {"t":"line","c":"w0","p":[15,15,21,21],"w":4},
+    {"t":"line","c":"w2","p":[15,14,20,19],"w":2},
+    {"t":"ellipse","c":"s0","x":10,"y":10,"rx":8.6,"ry":8.6},
+    {"t":"ellipse","c":"s2","x":9.5,"y":9.5,"rx":8,"ry":8},
+    {"t":"ellipse","c":"nv","x":10,"y":10,"rx":6.4,"ry":6.4},
+    {"t":"poly","c":"y1","p":[10,4,15,10,10,15,4,10]},
+    {"t":"poly","c":"nv","p":[10,7,12,10,10,12,7,10]},
+    {"t":"line","c":"gl","p":[5,7,7,5]},
+    {"t":"rect","c":"b2","x":17,"y":1,"w":6,"h":1},
+    {"t":"rect","c":"b2","x":17,"y":1,"w":1,"h":5},
+    {"t":"rect","c":"b2","x":22,"y":1,"w":1,"h":6},
+    {"t":"rect","c":"b2","x":18,"y":6,"w":5,"h":1}
+  ]
+}

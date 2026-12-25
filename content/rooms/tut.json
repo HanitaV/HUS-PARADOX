@@ -1,0 +1,58 @@
+{ "_note": "Phòng tập của màn hướng dẫn, ngoài cốt truyện (testOnly). objective 'drill': src/sim/ext/tutorial.ts.",
+  "rooms": [
+  { "id": "room.tut.di", "titleKey": "tut.stage.co_ban", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.5 }, "companions": "none", "testOnly": true },
+  { "id": "room.tut.danh", "titleKey": "tut.stage.co_ban", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.5, "still": true, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.do", "titleKey": "tut.stage.co_ban", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+
+  { "id": "room.tut.chieu", "titleKey": "tut.stage.tan_cong", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.5, "still": true, "keep": true, "foeHp": 1600 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+
+  { "id": "room.tut.khien", "titleKey": "tut.stage.phong_thu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.cham_than", "titleKey": "tut.stage.phong_thu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.vi_phan", "count": 1, "side": "air" }] }] },
+  { "id": "room.tut.dau_cheo", "titleKey": "tut.stage.phong_thu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.tia_quet", "count": 1, "side": "air" }] }] },
+  { "id": "room.tut.vung", "titleKey": "tut.stage.phong_thu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.cuon_chieu", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.may_rui", "titleKey": "tut.stage.phong_thu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "floor": 0.5, "keep": true, "foeHp": 1200 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.sua_chuong", "count": 1, "side": "air" }] }] },
+
+  { "id": "room.tut.doi", "titleKey": "tut.stage.dong_doi", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.4, "wound": [0.6, 0.2], "still": true, "keep": true, "foeHp": 1600 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.doi_don", "titleKey": "tut.stage.dong_doi", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.4, "energy": 50, "still": true, "keep": true, "foeHp": 1600 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.doi_gap", "titleKey": "tut.stage.dong_doi", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.4, "energy": 50, "stun": 48, "keep": true, "foeHp": 1600 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+
+  { "id": "room.tut.do_dung", "titleKey": "tut.stage.do_dung", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.3, "wound": [0.5, 0], "still": true, "keep": true, "foeHp": 1600 }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+
+  { "id": "room.tut.khu", "titleKey": "tut.stage.khu_rong", "template": "corridor", "theme": "gt", "objective": { "type": "none" }, "zone": "zone.tut.khu", "outcomes": ["door.shop", "exit.xong"], "testOnly": true },
+
+  { "id": "room.tut.nhin", "titleKey": "tut.stage.thao_tac", "template": "hub", "theme": "hamic", "objective": { "type": "none" }, "companions": "none", "noKillWin": true, "testOnly": true, "outcomes": ["look.so"],
+    "interacts": [{ "id": "ix.tut.so", "at": 0.5, "promptKey": "tut.nhin.so", "outcome": "look.so" }] },
+
+  { "id": "room.tut.ha_het", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "defeat" }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 2, "side": "right" }] }] },
+  { "id": "room.tut.tru", "titleKey": "tut.stage.muc_tieu", "template": "hall", "theme": "t5", "screens": 1, "objective": { "type": "survive", "seconds": 10 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.giu_cho", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "hold", "zones": 1, "seconds": 6, "labelKey": "tut.obj.giu_cho" }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.bao_ve", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "protect", "propId": "prop.bo_luu_dien", "hp": 100, "seconds": 12, "labelKey": "tut.obj.bao_ve" }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.ho_tong", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "escort", "lanes": 1, "labelKey": "tut.obj.ho_tong" }, "testOnly": true },
+  { "id": "room.tut.mang", "titleKey": "tut.stage.muc_tieu", "template": "hub", "theme": "t5", "objective": { "type": "carry" }, "noKillWin": true, "testOnly": true,
+    "carry": { "propId": "prop.bo_luu_dien", "labelKey": "tut.obj.mang", "at": 0.3 }, "interacts": [{ "id": "ix.tut.o_cam", "at": 0.8, "promptKey": "tut.nhin.o_cam", "requiresCarry": true, "holdSeconds": 1 }] },
+  { "id": "room.tut.xep", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "sort", "pairs": 2, "labelKey": "tut.obj.xep" }, "testOnly": true },
+  { "id": "room.tut.toi_dich", "titleKey": "tut.stage.muc_tieu", "template": "bridge", "theme": "t5", "screens": 1, "objective": { "type": "reach" }, "noKillWin": true, "testOnly": true },
+  { "id": "room.tut.guc", "titleKey": "tut.stage.muc_tieu", "template": "arena", "theme": "t5", "objective": { "type": "drill", "wound": [0.01, 0] }, "companions": "none", "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+
+  { "id": "room.tut.nguoi_giay", "titleKey": "tut.stage.tong_ket", "template": "arena", "theme": "hamic", "objective": { "type": "drill", "floor": 0.5, "energy": 75, "still": true, "foeHp": 420 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] },
+  { "id": "room.tut.that", "titleKey": "tut.stage.tong_ket", "template": "arena", "theme": "hamic", "objective": { "type": "defeat" }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 1, "side": "right" }] }] }
+] }

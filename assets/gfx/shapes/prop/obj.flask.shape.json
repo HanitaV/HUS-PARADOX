@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "prop/obj.flask",
+  "note": "Bình cầu của Linh, dung dịch lục, nút bần.",
+  "render": "strip",
+  "size": [20,20],
+  "anchor": [10,18],
+  "palette": {"w1":"c.scene.wood:0","gl":"c.prop.ds.lens:0","gd":"c.prop.ds.lens:1","wh":"c.prop.ds.lens:2","f0":"c.obj.flask:0","f1":"c.obj.flask:1","f2":"c.obj.flask:2"},
+  "shapes": [
+    {"t":"poly","c":"gl","p":[8.8,7.5,11.2,7.5,11.2,11.5,8.8,11.5]},
+    {"t":"ellipse","c":"gl","x":10,"y":13.5,"rx":4.2,"ry":4.2},
+    {"t":"ellipse","c":"f1","x":10,"y":14.1,"rx":3.2,"ry":3.2},
+    {"t":"ellipse","c":"f0","x":9.6,"y":13.9,"rx":2.4000000000000004,"ry":2.4000000000000004},
+    {"t":"rect","c":"gd","x":5.8,"y":11.82,"w":1,"h":2},
+    {"t":"rect","c":"f2","x":8,"y":14,"w":1,"h":1},
+    {"t":"rect","c":"f2","x":11,"y":15,"w":1,"h":1},
+    {"t":"rect","c":"w1","x":9,"y":6,"w":3,"h":2},
+    {"t":"rect","c":"wh","x":7,"y":11,"w":1,"h":2}
+  ]
+}

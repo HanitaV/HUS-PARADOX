@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "prop/prop.danh_thiep",
+  "note": "Danh thiếp để trống tên, dấu hai mảnh khít ở góc.",
+  "render": "strip",
+  "size": [30,20],
+  "anchor": [15,18],
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","p2":"#dd8cc2","p1":"c.prop.tem_khep:0","p0":"c.prop.tem_khep:1","pl":"c.prop.tem_khep:2"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[4,6,26,3,28,16,6,19]},
+    {"t":"poly","c":"pd","p":[3,5,25,2,27,15,5,18]},
+    {"t":"poly","c":"pw","p":[3,5,25,2,26,14,5,17]},
+    {"t":"poly","c":"p1","p":[3,5,6,5,8,17,5,17]},
+    {"t":"rect","c":"p0","x":17,"y":6,"w":2,"h":1},
+    {"t":"rect","c":"pl","x":17,"y":7,"w":2,"h":5},
+    {"t":"rect","c":"p0","x":19,"y":6,"w":2,"h":3},
+    {"t":"rect","c":"pl","x":19,"y":9,"w":2,"h":3},
+    {"t":"rect","c":"p0","x":21,"y":6,"w":2,"h":5},
+    {"t":"rect","c":"pl","x":21,"y":11,"w":2,"h":1},
+    {"t":"line","c":"pk","p":[10,14,16,13]},
+    {"t":"line","c":"p2","p":[10,11,14,10]}
+  ]
+}

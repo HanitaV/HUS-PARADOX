@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "scenery/radio",
+  "note": "Máy thu thanh: loa tròn, thang dò sóng, cần ăng-ten. Kim nhảy ba nấc.",
+  "size": [64,104],
+  "anchor": [32,104],
+  "flip": false,
+  "outline": true,
+  "palette": {"m2":"c.scene.metal:0","w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p1":"c.prop.a.to_goc:0","rd":"c.scene.tone.farewell1995.b:2"},
+  "parts": [
+    {"id":"body","pivot":[0,0],"z":1,"shapes":[{"t":"line","c":"m2","p":[12,-26,19,-46],"w":1},{"t":"rect","c":"w1","x":-18,"y":-26,"w":36,"h":26},{"t":"rect","c":"w2","x":-18,"y":-26,"w":36,"h":2},{"t":"ellipse","c":"w0","x":-7,"y":-12,"rx":8,"ry":8},{"t":"ellipse","c":"w3","x":-7,"y":-12,"rx":8,"ry":8,"line":1},{"t":"rect","c":"w1","x":-12,"y":-17,"w":10,"h":1},{"t":"rect","c":"w1","x":-12,"y":-14,"w":10,"h":1},{"t":"rect","c":"w1","x":-12,"y":-11,"w":10,"h":1},{"t":"rect","c":"w1","x":-12,"y":-8,"w":10,"h":1},{"t":"rect","c":"p1","x":4,"y":-21,"w":11,"h":5},{"t":"ellipse","c":"m2","x":7,"y":-9,"rx":2.5,"ry":2.5},{"t":"ellipse","c":"m2","x":13,"y":-9,"rx":2.5,"ry":2.5},{"t":"rect","c":"w0","x":-15,"y":-1,"w":4,"h":1}]},
+    {"id":"needle","pivot":[0,0],"z":2,"shapes":[{"t":"rect","c":"rd","x":9,"y":-21,"w":1,"h":5}]}
+  ],
+  "anims": {
+    "base": { "ticks":96,"loop":true,"step":32, "keys": [
+      {"t":0,"ease":"step","parts":{"needle":{"x":0}}},
+      {"t":32,"ease":"step","parts":{"needle":{"x":3}}},
+      {"t":64,"ease":"step","parts":{"needle":{"x":-3}}}
+    ] }
+  }
+}

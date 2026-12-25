@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "scenery/tape",
+  "note": "Máy in băng giấy: hai cuộn, dải giấy trống thò ra.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","m3":"c.scene.wood:2","p2":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"rect","c":"m1","x":15,"y":80,"w":34,"h":24},
+    {"t":"rect","c":"m2","x":15,"y":80,"w":34,"h":2},
+    {"t":"ellipse","c":"m0","x":24,"y":91,"rx":7,"ry":7},
+    {"t":"ellipse","c":"m2","x":24,"y":91,"rx":7,"ry":7,"line":1},
+    {"t":"ellipse","c":"m3","x":24,"y":91,"rx":2,"ry":2},
+    {"t":"rect","c":"m1","x":23,"y":85,"w":2,"h":3},
+    {"t":"ellipse","c":"m0","x":40,"y":91,"rx":7,"ry":7},
+    {"t":"ellipse","c":"m2","x":40,"y":91,"rx":7,"ry":7,"line":1},
+    {"t":"ellipse","c":"m3","x":40,"y":91,"rx":2,"ry":2},
+    {"t":"rect","c":"m1","x":39,"y":85,"w":2,"h":3},
+    {"t":"rect","c":"m0","x":23,"y":100,"w":18,"h":2},
+    {"t":"poly","c":"p2","p":[40,100,56,98,58,104,54,104,52,101,40,103]}
+  ]
+}

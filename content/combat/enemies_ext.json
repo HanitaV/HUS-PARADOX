@@ -1,0 +1,31 @@
+{
+  "_note": "Địch của src/sim/ext/enemies.ts. Tick và pixel. MỌI SỐ LÀ GIẢ THUYẾT CHỜ PLAYTEST. telegraph:false = code tự vẽ đường/vùng sẽ trúng.",
+  "moves": {
+    "move.hang_phu.row": { "kind": "enemy", "startup": 40, "active": 24, "recovery": 34, "signal": "sig.parryable", "telegraph": false, "cue": "cue.sim.dash",
+      "hits": [{ "box": [-10, 2, 24, 26], "damage": 60, "hitstun": 20, "kb": [2.8, 1.8], "hitstop": 5, "poise": 18 }] },
+    "move.hang_phu.column": { "kind": "enemy", "startup": 44, "active": 18, "recovery": 52, "signal": "sig.strike", "telegraph": false, "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [-13, -4, 26, 32], "damage": 70, "hitstun": 22, "kb": [2, 3.4], "hitstop": 6, "poise": 24 }] },
+    "move.mau_lap.swipe": { "kind": "enemy", "startup": 38, "active": 4, "recovery": 30, "signal": "sig.parryable", "motion": [{ "at": 35, "vx": 2.4 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [0, 0, 40, 26], "damage": 55, "hitstun": 18, "kb": [2.2, 1.6], "hitstop": 4, "poise": 16 }] },
+    "move.tiep_tuyen.dash": { "kind": "enemy", "startup": 46, "active": 34, "recovery": 6, "signal": "sig.parryable", "telegraph": false, "cue": "cue.sim.dash",
+      "hits": [{ "box": [-15, 0, 30, 36], "damage": 70, "hitstun": 22, "kb": [3, 3], "hitstop": 6, "poise": 24, "propDamage": 5 }] },
+    "move.khu_gauss.swipe": { "kind": "enemy", "startup": 42, "active": 5, "recovery": 36, "signal": "sig.parryable", "motion": [{ "at": 38, "vx": 2.6 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 0, 52, 40], "damage": 85, "hitstun": 24, "kb": [3.6, 2.6], "hitstop": 7, "poise": 32 }] },
+    "move.khu_gauss.row": { "kind": "enemy", "startup": 64, "active": 6, "recovery": 40, "signal": "sig.zone", "telegraph": false, "cue": "cue.sim.rumble", "hits": [] },
+    "move.thien_lech.swipe": { "kind": "enemy", "startup": 38, "active": 4, "recovery": 32, "signal": "sig.parryable", "motion": [{ "at": 35, "vx": 2.6 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 0, 46, 36], "damage": 70, "hitstun": 22, "kb": [3, 2], "hitstop": 5, "poise": 24 }] },
+    "move.thien_lech.cast": { "kind": "enemy", "startup": 90, "active": 6, "recovery": 44, "signal": "sig.probable", "telegraph": false, "cue": "cue.sim.explode", "hits": [] }
+  },
+  "enemies": {
+    "enemy.hang_phu": { "nameKey": "enemy.hang_phu.name", "colorKey": "c.enemy.hang_phu", "w": 18, "h": 30, "hp": 170, "speed": 1.6, "fly": true, "range": 130, "cooldown": 60, "moves": { "attack": "move.hang_phu.row", "column": "move.hang_phu.column" },
+      "params": { "dash": 5.4, "drop": 7, "slide": 1.9, "hover": 88, "reach": 116, "shift": 30, "axisLen": 40 } },
+    "enemy.mau_lap": { "nameKey": "enemy.mau_lap.name", "colorKey": "c.enemy.mau_lap", "w": 16, "h": 26, "hp": 130, "speed": 1.4, "range": 38, "cooldown": 130, "moves": { "attack": "move.mau_lap.swipe" },
+      "params": { "copies": 2, "roomCopies": 4, "copyHp": 34, "copyDamage": 0.5, "splitTicks": 36, "splitEvery": 260, "beat": 44 } },
+    "mini.tiep_tuyen": { "nameKey": "enemy.tiep_tuyen.name", "colorKey": "c.mini.tiep_tuyen", "w": 26, "h": 38, "hp": 700, "speed": 1.8, "fly": true, "heavy": true, "range": 280, "cooldown": 40, "moves": { "attack": "move.tiep_tuyen.dash" },
+      "params": { "dash": 7, "back": 116, "chain": 2, "chainLow": 3, "knock": 14, "rest": 110, "huntsPlayer": 1 } },
+    "mini.khu_gauss": { "nameKey": "enemy.khu_gauss.name", "colorKey": "c.mini.khu_gauss", "w": 30, "h": 40, "hp": 800, "speed": 1, "heavy": true, "range": 48, "cooldown": 70, "moves": { "attack": "move.khu_gauss.swipe", "row": "move.khu_gauss.row" },
+      "params": { "span": 250, "gone": 240, "band": 18, "bandDamage": 75 } },
+    "mini.thien_lech": { "nameKey": "enemy.thien_lech.name", "colorKey": "c.mini.thien_lech", "w": 26, "h": 38, "hp": 700, "speed": 1.2, "heavy": true, "range": 44, "cooldown": 70, "moves": { "attack": "move.thien_lech.swipe", "cast": "move.thien_lech.cast" },
+      "params": { "bin": 96, "zoneW": 62, "zoneH": 66, "forget": 0.93, "certainAt": 48, "zoneDamage": 80 } }
+  }
+}

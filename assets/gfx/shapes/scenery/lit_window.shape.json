@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "key": "scenery/lit_window",
+  "note": "Cửa sổ còn sáng: khung kem, một cánh chớp khép, trong phòng có chậu cây và chồng sách.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w":"c.scene.t5_wood:0","wd":"c.scene.t5_wood:1","cr":"c.scene.t5_cream:0","crd":"c.scene.t5_cream:1","rf":"c.scene.t5_roof:0","rfd":"c.scene.t5_roof:1","lt":"c.scene.t5_light:0","ltl":"c.scene.t5_light:2"},
+  "shapes": [
+    {"t":"rect","c":"crd","x":10,"y":5,"w":44,"h":38},
+    {"t":"rect","c":"cr","x":10,"y":5,"w":44,"h":1},
+    {"t":"rect","c":"ltl","x":13,"y":8,"w":38,"h":32},
+    {"t":"rect","c":"lt","x":13,"y":26,"w":38,"h":14},
+    {"t":"rect","c":"w","x":33,"y":36,"w":13,"h":4},
+    {"t":"rect","c":"rf","x":35,"y":33,"w":10,"h":3},
+    {"t":"rect","c":"wd","x":26,"y":35,"w":5,"h":5},
+    {"t":"line","c":"rfd","p":[28,35,25,26],"w":2},
+    {"t":"line","c":"rfd","p":[29,35,33,28],"w":2},
+    {"t":"rect","c":"cr","x":13,"y":8,"w":11,"h":32},
+    {"t":"repeat","nx":1,"ny":9,"dx":0,"dy":3,"shapes":[{"t":"rect","c":"crd","x":15,"y":11,"w":7,"h":1}]},
+    {"t":"rect","c":"crd","x":24,"y":8,"w":1,"h":32},
+    {"t":"rect","c":"crd","x":37,"y":8,"w":2,"h":32},
+    {"t":"rect","c":"crd","x":24,"y":21,"w":27,"h":2},
+    {"t":"rect","c":"cr","x":8,"y":42,"w":48,"h":3},
+    {"t":"rect","c":"crd","x":8,"y":44,"w":48,"h":1}
+  ]
+}

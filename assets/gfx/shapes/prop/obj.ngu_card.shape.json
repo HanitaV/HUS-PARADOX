@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "key": "prop/obj.ngu_card",
+  "note": "Tấm thẻ của Ngữ đang bay: thẻ trắng viền lam, dải xanh, góc gập, vệt gió phía sau.",
+  "render": "strip",
+  "size": [16,16],
+  "anchor": [8,16],
+  "palette": {"n0":"#ffffff","n1":"#213c77","n2":"#5570b4","n3":"#a8584a"},
+  "shapes": [
+    {"t":"rect","c":"n1","x":3,"y":8,"w":11,"h":8},
+    {"t":"rect","c":"n0","x":4,"y":9,"w":9,"h":6},
+    {"t":"rect","c":"n2","x":6,"y":11,"w":5,"h":1},
+    {"t":"rect","c":"n2","x":6,"y":13,"w":4,"h":1},
+    {"t":"poly","c":"n3","p":[13,8,14,8,14,11]},
+    {"t":"rect","c":"n3","x":1,"y":11,"w":2,"h":1}
+  ]
+}

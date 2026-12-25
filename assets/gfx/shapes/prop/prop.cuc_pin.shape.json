@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "prop/prop.cuc_pin",
+  "note": "Cục pin to nằm ngang: vỏ xanh thép, đầu vàng, núm sắt.",
+  "render": "strip",
+  "size": [40,29],
+  "anchor": [20,21],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","pa":"c.prop.fold:0","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","y2":"c.scene.t5_light:2","y1":"c.son:2","y0":"c.scene.brass:0","v1":"c.scene.glass:1"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":29,"y":12,"w":3,"h":6},
+    {"t":"rect","c":"s2","x":29,"y":12,"w":3,"h":2},
+    {"t":"rect","c":"sk","x":8,"y":9,"w":21,"h":12},
+    {"t":"rect","c":"v1","x":8,"y":9,"w":21,"h":9},
+    {"t":"rect","c":"s1","x":8,"y":10,"w":21,"h":1},
+    {"t":"rect","c":"y0","x":8,"y":9,"w":7,"h":12},
+    {"t":"rect","c":"y1","x":8,"y":9,"w":7,"h":9},
+    {"t":"rect","c":"y2","x":8,"y":10,"w":7,"h":2},
+    {"t":"rect","c":"ink","x":15,"y":9,"w":1,"h":12},
+    {"t":"rect","c":"pa","x":19,"y":13,"w":7,"h":3},
+    {"t":"rect","c":"s0","x":27,"y":9,"w":2,"h":12}
+  ]
+}

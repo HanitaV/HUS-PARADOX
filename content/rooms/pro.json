@@ -1,0 +1,738 @@
+{
+  "rooms": [
+    {
+      "id": "room.pro.hamic",
+      "titleKey": "room.pro.hamic.title",
+      "template": "hub",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "theme": "hamic",
+      "interacts": [
+        {
+          "id": "ix.pro.xem_lich",
+          "at": 0.13,
+          "promptKey": "ix.pro.xem_lich",
+          "outcome": "look.lich"
+        },
+        {
+          "id": "ix.pro.xem_bang",
+          "at": 0.23,
+          "promptKey": "ix.pro.xem_bang",
+          "outcome": "look.bang"
+        },
+        {
+          "id": "ix.pro.xem_dong_ho",
+          "at": 0.33,
+          "promptKey": "ix.pro.xem_dong_ho",
+          "outcome": "look.dong_ho"
+        },
+        {
+          "id": "ix.pro.xem_mic",
+          "at": 0.43,
+          "promptKey": "ix.pro.xem_mic",
+          "outcome": "look.mic"
+        },
+        {
+          "id": "ix.pro.xem_ghe",
+          "at": 0.53,
+          "promptKey": "ix.pro.xem_ghe",
+          "outcome": "look.ghe"
+        },
+        {
+          "id": "ix.pro.xem_sach",
+          "at": 0.63,
+          "promptKey": "ix.pro.xem_sach",
+          "outcome": "look.sach"
+        },
+        {
+          "id": "ix.pro.xem_tra",
+          "at": 0.73,
+          "promptKey": "ix.pro.xem_tra",
+          "outcome": "look.tra"
+        },
+        {
+          "id": "ix.pro.xem_may_thu",
+          "at": 0.83,
+          "promptKey": "ix.pro.xem_may_thu",
+          "outcome": "look.may_thu"
+        },
+        {
+          "id": "ix.pro.vao_ban_dung",
+          "at": 0.95,
+          "promptKey": "ix.pro.vao_ban_dung",
+          "outcome": "leave"
+        }
+      ],
+      "outcomes": [
+        "look.lich",
+        "look.bang",
+        "look.dong_ho",
+        "look.mic",
+        "look.ghe",
+        "look.sach",
+        "look.tra",
+        "look.may_thu",
+        "leave"
+      ]
+    },
+    {
+      "id": "room.pro.t1_di",
+      "titleKey": "room.pro.t1_di.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "reach"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.pro.bien_di",
+          "at": 0.15,
+          "promptKey": "ix.pro.bien_di"
+        },
+        {
+          "id": "ix.pro.bien_nhay",
+          "at": 0.55,
+          "promptKey": "ix.pro.bien_nhay"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.t1_danh",
+      "titleKey": "room.pro.t1_danh.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "defeat"
+      },
+      "companions": "none",
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_danh",
+          "at": 0.25,
+          "promptKey": "ix.pro.bien_danh"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.t1_do",
+      "titleKey": "room.pro.t1_do.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "defeat"
+      },
+      "companions": "none",
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_do",
+          "at": 0.2,
+          "promptKey": "ix.pro.bien_do"
+        },
+        {
+          "id": "ix.pro.bien_do_dung_luc",
+          "at": 0.6,
+          "promptKey": "ix.pro.bien_do_dung_luc"
+        },
+        {
+          "id": "ix.pro.chao",
+          "at": 0.9,
+          "promptKey": "ix.pro.chao",
+          "outcome": "chao",
+          "holdSeconds": 1.2
+        }
+      ],
+      "outcomes": [
+        "chao"
+      ]
+    },
+    {
+      "id": "room.pro.t1_ne",
+      "titleKey": "room.pro.t1_ne.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "reach"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_ne",
+          "at": 0.2,
+          "promptKey": "ix.pro.bien_ne"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.chieu_nghi",
+      "titleKey": "room.pro.chieu_nghi.title",
+      "template": "hub",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "theme": "t1",
+      "interacts": [
+        {
+          "id": "ix.pro.len_thang",
+          "at": 0.16,
+          "promptKey": "ix.pro.len_thang",
+          "outcome": "look.len"
+        },
+        {
+          "id": "ix.pro.xuong_thang",
+          "at": 0.33,
+          "promptKey": "ix.pro.xuong_thang",
+          "outcome": "look.xuong"
+        },
+        {
+          "id": "ghe",
+          "at": 0.52,
+          "promptKey": "ix.pro.hoi_giao_do",
+          "outcome": "look.tiep"
+        },
+        {
+          "id": "khan_gia",
+          "at": 0.73,
+          "promptKey": "ix.pro.hoi_tim_o",
+          "outcome": "look.han"
+        },
+        {
+          "id": "ix.pro.sang_sanh",
+          "at": 0.94,
+          "promptKey": "ix.pro.sang_sanh",
+          "outcome": "leave"
+        }
+      ],
+      "outcomes": [
+        "look.len",
+        "look.xuong",
+        "look.tiep",
+        "look.han",
+        "leave"
+      ]
+    },
+    {
+      "id": "room.pro.tra_cho",
+      "titleKey": "room.pro.tra_cho.title",
+      "template": "hall",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "sort",
+        "pairs": 3,
+        "labelKey": "obj.pro.tra_cho"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.pro.tra_cho_bo",
+          "at": 0.02,
+          "promptKey": "ix.pro.tra_cho_bo",
+          "outcome": "bo",
+          "holdSeconds": 0.6
+        }
+      ],
+      "outcomes": [
+        "bo"
+      ]
+    },
+    {
+      "id": "room.pro.to_cuoi",
+      "titleKey": "room.pro.to_cuoi.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 2,
+      "objective": {
+        "type": "carry"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "carry": {
+        "propId": "prop.to_nhap",
+        "labelKey": "obj.pro.to_cuoi",
+        "at": 0.1
+      },
+      "interacts": [
+        {
+          "id": "ix.pro.ban_ngang",
+          "at": 0.36,
+          "promptKey": "ix.pro.ban_ngang",
+          "outcome": "ban.lech",
+          "requiresCarry": true,
+          "holdSeconds": 0.8,
+          "previewKeys": [
+            "preview.pro.ban.ngang"
+          ]
+        },
+        {
+          "id": "ix.pro.ban_thang",
+          "at": 0.62,
+          "promptKey": "ix.pro.ban_thang",
+          "outcome": "ban.lech",
+          "requiresCarry": true,
+          "holdSeconds": 0.8,
+          "previewKeys": [
+            "preview.pro.ban.thang"
+          ]
+        },
+        {
+          "id": "ix.pro.ban_khop",
+          "at": 0.88,
+          "promptKey": "ix.pro.ban_khop",
+          "outcome": "ban.khop",
+          "requiresCarry": true,
+          "holdSeconds": 0.8,
+          "previewKeys": [
+            "preview.pro.ban.khop"
+          ]
+        },
+        {
+          "id": "ix.pro.to_cuoi_bo",
+          "at": 0.02,
+          "promptKey": "ix.pro.to_cuoi_bo",
+          "outcome": "bo",
+          "holdSeconds": 0.6
+        }
+      ],
+      "outcomes": [
+        "ban.lech",
+        "ban.khop",
+        "bo"
+      ]
+    },
+    {
+      "id": "room.pro.loi_sau",
+      "titleKey": "room.pro.loi_sau.title",
+      "template": "bridge",
+      "theme": "t1",
+      "screens": 2,
+      "objective": {
+        "type": "reach"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.pro.loi_sau_bo",
+          "at": 0.02,
+          "promptKey": "ix.pro.loi_sau_bo",
+          "outcome": "bo",
+          "holdSeconds": 0.6
+        }
+      ],
+      "outcomes": [
+        "bo"
+      ]
+    },
+    {
+      "id": "room.pro.cho_loa",
+      "titleKey": "room.pro.cho_loa.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 2,
+      "objective": {
+        "type": "carry"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "carry": {
+        "propId": "prop.loa",
+        "labelKey": "obj.pro.cho_loa",
+        "at": 0.08
+      },
+      "interacts": [
+        {
+          "id": "ix.pro.dat_loa",
+          "at": 0.92,
+          "promptKey": "ix.pro.dat_loa",
+          "requiresCarry": true,
+          "holdSeconds": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room.pro.giu_vom",
+      "titleKey": "room.pro.giu_vom.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 1,
+        "seconds": 12,
+        "labelKey": "obj.pro.giu_vom"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "left"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 6
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.pro.doi_nguoi",
+      "titleKey": "room.pro.doi_nguoi.title",
+      "template": "hall",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "defeat"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_tag",
+          "at": 0.25,
+          "promptKey": "ix.pro.bien_tag"
+        },
+        {
+          "id": "ix.pro.bien_assist",
+          "at": 0.65,
+          "promptKey": "ix.pro.bien_assist"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.tap_do",
+      "titleKey": "room.pro.tap_do.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "defeat"
+      },
+      "companions": "none",
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_do",
+          "at": 0.2,
+          "promptKey": "ix.pro.bien_do"
+        },
+        {
+          "id": "ix.pro.bien_do_dung_luc",
+          "at": 0.6,
+          "promptKey": "ix.pro.bien_do_dung_luc"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.nep_gap",
+      "titleKey": "room.pro.nep_gap.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 2,
+      "objective": {
+        "type": "reach"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.pro.nep_gap_it",
+      "titleKey": "room.pro.nep_gap_it.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 2,
+      "objective": {
+        "type": "reach"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.pro.gt",
+      "titleKey": "room.pro.gt.title",
+      "template": "arena",
+      "theme": "gt",
+      "screens": 1,
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.gt",
+        "tier": "skirmish"
+      }
+    },
+    {
+      "id": "room.pro.nga_ba",
+      "titleKey": "room.pro.nga_ba.title",
+      "template": "hub",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "theme": "t1",
+      "interacts": [
+        {
+          "id": "cua_so_sang",
+          "at": 0.12,
+          "promptKey": "ix.pro.nhin_cua_so",
+          "outcome": "look.cua_so"
+        },
+        {
+          "id": "ix.pro.hoi_thu",
+          "at": 0.25,
+          "promptKey": "ix.pro.hoi_thu",
+          "outcome": "look.thu"
+        },
+        {
+          "id": "ix.pro.hoi_kien",
+          "at": 0.48,
+          "promptKey": "ix.pro.hoi_kien",
+          "outcome": "look.kien"
+        },
+        {
+          "id": "ghe",
+          "at": 0.59,
+          "promptKey": "ix.pro.hoi_bac",
+          "outcome": "look.thinh"
+        },
+        {
+          "id": "ix.pro.hoi_yen",
+          "at": 0.7,
+          "promptKey": "ix.pro.hoi_yen",
+          "outcome": "look.yen"
+        },
+        {
+          "id": "ix.pro.vac_nguon",
+          "at": 0.92,
+          "promptKey": "ix.pro.vac_nguon",
+          "outcome": "leave"
+        }
+      ],
+      "outcomes": [
+        "look.thu",
+        "look.kien",
+        "look.yen",
+        "look.thinh",
+        "look.cua_so",
+        "leave"
+      ]
+    },
+    {
+      "id": "room.pro.cau_dao",
+      "titleKey": "room.pro.cau_dao.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 3,
+      "objective": {
+        "type": "carry"
+      },
+      "noKillWin": true,
+      "carry": {
+        "propId": "prop.bo_luu_dien",
+        "labelKey": "obj.pro.bo_luu_dien",
+        "at": 0.06
+      },
+      "outcomes": [
+        "plug.A",
+        "plug.B",
+        "plug.C"
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.cam_a",
+          "at": 0.32,
+          "promptKey": "ix.pro.cam_a",
+          "outcome": "plug.A",
+          "requiresCarry": true,
+          "holdSeconds": 2.5,
+          "previewKeys": [
+            "preview.pro.a.giu",
+            "preview.pro.a.tat",
+            "preview.pro.a.doi",
+            "preview.pro.a.mat"
+          ]
+        },
+        {
+          "id": "ix.pro.cam_b",
+          "at": 0.62,
+          "promptKey": "ix.pro.cam_b",
+          "outcome": "plug.B",
+          "requiresCarry": true,
+          "holdSeconds": 2.5,
+          "previewKeys": [
+            "preview.pro.b.giu",
+            "preview.pro.b.tat",
+            "preview.pro.b.doi",
+            "preview.pro.b.mat"
+          ]
+        },
+        {
+          "id": "ix.pro.cam_c",
+          "at": 0.92,
+          "promptKey": "ix.pro.cam_c",
+          "outcome": "plug.C",
+          "requiresCarry": true,
+          "holdSeconds": 2.5,
+          "previewKeys": [
+            "preview.pro.c.giu",
+            "preview.pro.c.tat",
+            "preview.pro.c.doi",
+            "preview.pro.c.mat"
+          ]
+        }
+      ]
+    },
+    {"id":"room.pro.san","titleKey":"room.pro.san.title","theme":"t1","template":"corridor","screens":2,"objective":{"type":"reach"},"noKillWin":true,"waves":[{"at":"start","enemies":[{"defId":"enemy.tia_quet","count":1,"side":"air"}]}],"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"]},
+    {"id":"room.pro.mai_hien","titleKey":"room.pro.mai_hien.title","theme":"t1","template":"corridor","screens":4,"objective":{"type":"reach"},"noKillWin":true,"waves":[{"at":"start","enemies":[{"defId":"enemy.ban_nhap","count":1,"side":"right"}]},{"at":{"second":8},"enemies":[{"defId":"enemy.ban_nhap","count":1,"side":"right"}]}],"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"]},
+    {"id":"room.pro.nam_1","titleKey":"room.pro.nam_1.title","theme":"t1","template":"hall","screens":1,"objective":{"type":"survive","seconds":12},"noKillWin":true,"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"],"waves":[{"at":"start","enemies":[{"defId":"enemy.tia_quet","count":1,"side":"air"}]},{"at":{"second":5},"enemies":[{"defId":"enemy.ban_nhap","count":1,"side":"right"}]}]},
+    {"id":"room.pro.nam_2","titleKey":"room.pro.nam_2.title","theme":"t1","template":"hall","screens":1,"objective":{"type":"survive","seconds":12},"noKillWin":true,"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"],"waves":[{"at":"start","enemies":[{"defId":"enemy.ban_nhap","count":2,"side":"both"}]}]},
+    {"id":"room.pro.nam_3","titleKey":"room.pro.nam_3.title","theme":"t1","template":"hall","screens":1,"objective":{"type":"survive","seconds":14},"noKillWin":true,"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"],"waves":[{"at":"start","enemies":[{"defId":"enemy.tia_quet","count":1,"side":"air"}]},{"at":{"second":4},"enemies":[{"defId":"enemy.ban_nhap","count":1,"side":"right"}]},{"at":{"second":8},"enemies":[{"defId":"enemy.tia_quet","count":1,"side":"air"}]}]},
+    {"id":"room.pro.so_1","titleKey":"room.pro.so_1.title","theme":"t1","template":"hall","screens":1,"objective":{"type":"survive","seconds":10},"noKillWin":true,"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"],"waves":[{"at":"start","enemies":[{"defId":"enemy.ban_nhap","count":1,"side":"right"}]}]},
+    {"id":"room.pro.so_2","titleKey":"room.pro.so_2.title","theme":"t1","template":"hall","screens":1,"objective":{"type":"survive","seconds":16},"noKillWin":true,"interacts":[{"id":"ix.pro.loi_sau_bo","at":0.02,"promptKey":"ix.pro.loi_sau_bo","outcome":"bo","holdSeconds":0.6}],"outcomes":["bo"],"waves":[{"at":"start","enemies":[{"defId":"enemy.mau_lap","count":1,"side":"right"}]}]},
+    {"id":"room.pro.bong_cuoi","titleKey":"room.pro.bong_cuoi.title","theme":"t1","template":"corridor","screens":5,"objective":{"type":"carry"},"companions":"none","noKillWin":true,"waves":[{"at":"start","enemies":[{"defId":"enemy.tia_quet","count":1,"side":"air"}]}],"carry":{"propId":"prop.gt.thuoc_chan","labelKey":"obj.pro.bong_cuoi","at":0.07},"interacts":[{"id":"bong_du_phong","at":0.015,"promptKey":"ix.pro.tra_bong","outcome":"bo","holdSeconds":0.6},{"id":"oc_hai","at":0.2,"promptKey":"ix.pro.mang_den","outcome":"bong.dau","requiresCarry":true,"holdSeconds":0.8},{"id":"oc_ba","at":0.42,"promptKey":"ix.pro.mang_den","outcome":"bong.goc","requiresCarry":true,"holdSeconds":0.8},{"id":"oc_bon","at":0.66,"promptKey":"ix.pro.mang_den","outcome":"bong.giua","requiresCarry":true,"holdSeconds":0.8},{"id":"cong_tac","at":0.9,"promptKey":"ix.pro.mang_den","outcome":"bong.cuoi","requiresCarry":true,"holdSeconds":0.8}],"outcomes":["bong.dau","bong.goc","bong.giua","bong.cuoi","bo"]},
+    {"id":"room.pro.mai_t5","titleKey":"room.pro.mai_t5.title","template":"hub","screens":1,"objective":{"type":"none"},"companions":"none","noKillWin":true,"theme":"t5","interacts":[{"id":"mo_cua","at":0.06,"promptKey":"ix.pro.xuong_mai","outcome":"leave"},{"id":"tam_thu_nang","at":0.62,"promptKey":"ix.pro.toi_tam_nang","outcome":"look.nang"}],"outcomes":["leave","look.nang"]}
+  ]
+}

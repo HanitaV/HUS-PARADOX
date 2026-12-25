@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "tile/print1995/solid",
+  "note": "Khối ba sắc: mép trên trắng, dải bắt nắng, thân phẳng, đáy và má phải khuất; rất thưa mới có một viên gạch đậm hơn.",
+  "render": "nine",
+  "size": [48,48],
+  "slice": 16,
+  "palette": {"body":"c.bg.print1995.tile:0","dark":"c.bg.print1995.tile:1","hi":"c.bg.print1995.tile:2","lip":"c.scene.tube:2"},
+  "baseWeight": 40,
+  "shapes": [
+    {"t":"rect","c":"body","x":0,"y":0,"w":48,"h":48},
+    {"t":"rect","c":"dark","x":0,"y":0,"w":1,"h":48},
+    {"t":"rect","c":"dark","x":46,"y":0,"w":2,"h":48},
+    {"t":"rect","c":"dark","x":0,"y":45,"w":48,"h":3},
+    {"t":"rect","c":"dark","x":0,"y":0,"w":48,"h":1},
+    {"t":"rect","c":"lip","x":0,"y":1,"w":48,"h":2},
+    {"t":"rect","c":"hi","x":0,"y":3,"w":48,"h":4}
+  ],
+  "variants": [
+    {"weight":1,"shapes":[
+      {"t":"repeat","nx":3,"ny":3,"dx":16,"dy":16,"shapes":[{"t":"rect","c":"dark","x":3,"y":9,"w":10,"h":4}]}
+    ]}
+  ]
+}

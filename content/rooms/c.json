@@ -1,0 +1,415 @@
+{
+  "rooms": [
+    {
+      "id": "room.c.nen_dau",
+      "titleKey": "room.c.nen_dau.title",
+      "template": "bridge",
+      "theme": "class1993",
+      "screens": 2,
+      "objective": {
+        "type": "reach"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c.giu_nen",
+      "titleKey": "room.c.giu_nen.title",
+      "template": "bridge",
+      "theme": "class1993",
+      "screens": 2,
+      "objective": {
+        "type": "hold",
+        "zones": 3,
+        "seconds": 18,
+        "labelKey": "obj.c.giu_nen"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 12
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c.hanh_lang_thu",
+      "titleKey": "room.c.hanh_lang_thu.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 4,
+      "objective": {
+        "type": "escort",
+        "lanes": 1,
+        "labelKey": "obj.c.hanh_lang_thu"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 3,
+              "side": "both"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c.lop_1993",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "cua_so",
+          "at": 0.08,
+          "outcome": "look.cua_so",
+          "promptKey": "ix.c.lop_1993.cua_so"
+        },
+        {
+          "id": "bang",
+          "at": 0.26,
+          "outcome": "look.bang",
+          "promptKey": "ix.c.lop_1993.bang"
+        },
+        {
+          "id": "tran",
+          "at": 0.44,
+          "outcome": "look.tran",
+          "promptKey": "ix.c.lop_1993.tran"
+        },
+        {
+          "id": "ban",
+          "at": 0.62,
+          "outcome": "look.ban",
+          "promptKey": "ix.c.lop_1993.ban"
+        },
+        {
+          "id": "vo",
+          "at": 0.78,
+          "outcome": "look.vo",
+          "promptKey": "ix.c.lop_1993.vo"
+        },
+        {
+          "id": "ngoi",
+          "at": 0.93,
+          "outcome": "ngoi",
+          "promptKey": "ix.c.lop_1993.ngoi"
+        }
+      ],
+      "titleKey": "room.c.lop_1993.title",
+      "outcomes": [
+        "look.cua_so",
+        "look.bang",
+        "look.tran",
+        "look.ban",
+        "look.vo",
+        "ngoi"
+      ]
+    },
+    {
+      "id": "room.c.che_re",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 1,
+        "seconds": 12,
+        "labelKey": "obj.c.che_re"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "titleKey": "room.c.che_re.title"
+    },
+    {
+      "id": "room.c.ba_hang_den",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "cong_tac",
+          "at": 0.12,
+          "outcome": "look.cong_tac",
+          "promptKey": "ix.c.ba_hang_den.cong_tac"
+        },
+        {
+          "id": "tuong",
+          "at": 0.36,
+          "outcome": "look.tuong",
+          "promptKey": "ix.c.ba_hang_den.tuong"
+        },
+        {
+          "id": "may",
+          "at": 0.62,
+          "outcome": "look.may",
+          "promptKey": "ix.c.ba_hang_den.may"
+        },
+        {
+          "id": "xong",
+          "at": 0.9,
+          "outcome": "xong",
+          "promptKey": "ix.c.ba_hang_den.xong"
+        }
+      ],
+      "titleKey": "room.c.ba_hang_den.title",
+      "outcomes": [
+        "look.cong_tac",
+        "look.tuong",
+        "look.may",
+        "xong"
+      ]
+    },
+    {
+      "id": "room.c.hoi_lop",
+      "titleKey": "room.c.hoi_lop.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ve",
+          "at": 0.08,
+          "outcome": "look.ve",
+          "promptKey": "ix.c.hoi_lop.ve"
+        },
+        {
+          "id": "do",
+          "at": 0.25,
+          "outcome": "look.do",
+          "promptKey": "ix.c.hoi_lop.do"
+        },
+        {
+          "id": "canh",
+          "at": 0.42,
+          "outcome": "look.canh",
+          "promptKey": "ix.c.hoi_lop.canh"
+        },
+        {
+          "id": "mai",
+          "at": 0.58,
+          "outcome": "look.mai",
+          "promptKey": "ix.c.hoi_lop.mai"
+        },
+        {
+          "id": "cuoi",
+          "at": 0.75,
+          "outcome": "look.cuoi",
+          "promptKey": "ix.c.hoi_lop.cuoi"
+        },
+        {
+          "id": "bang",
+          "at": 0.92,
+          "outcome": "bang",
+          "promptKey": "ix.c.hoi_lop.bang"
+        }
+      ],
+      "outcomes": [
+        "look.ve",
+        "look.do",
+        "look.canh",
+        "look.mai",
+        "look.cuoi",
+        "bang"
+      ]
+    },
+    {
+      "id": "room.c.dung_lai_bac",
+      "titleKey": "room.c.dung_lai_bac.title",
+      "template": "bridge",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 2,
+        "seconds": 8,
+        "labelKey": "obj.c.dung_lai_bac"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 8
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c.yen_phut",
+      "titleKey": "room.c.yen_phut.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 20
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 8
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c.yen_phut_2",
+      "titleKey": "room.c.yen_phut_2.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 20
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 10
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c.ngoi_canh",
+      "titleKey": "room.c.ngoi_canh.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "hold",
+        "zones": 1,
+        "seconds": 6,
+        "labelKey": "obj.c.ngoi_canh"
+      }
+    }
+  ]
+}

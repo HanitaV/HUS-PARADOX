@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "signal/sig.probable",
+  "note": "Có thể trúng: thoi rỗng viền đứt, một chấm nhảy qua lại trong ruột: chưa chốt chỗ nào. Vòng 90 tick, ba nhịp dồn dần (36, 30, 24 tick, luôn dưới 3 lần/giây). Khi nối vào game: tick = 90 - ticksLeft để nhịp cuối rơi đúng lúc đòn nổ.",
+  "size": [17,17],
+  "anchor": [8,8],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","rim":"paper","main":"sig.probable"},
+  "parts": [
+    {"id":"a","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"main","x":0,"y":-7,"w":1,"h":1},{"t":"rect","c":"main","x":-1,"y":-6,"w":3,"h":2},{"t":"rect","c":"main","x":-3,"y":-4,"w":1,"h":1},{"t":"rect","c":"main","x":-1,"y":-4,"w":1,"h":1},{"t":"rect","c":"main","x":1,"y":-4,"w":1,"h":1},{"t":"rect","c":"main","x":3,"y":-4,"w":1,"h":1},{"t":"rect","c":"main","x":-4,"y":-3,"w":3,"h":1},{"t":"rect","c":"main","x":2,"y":-3,"w":3,"h":1},{"t":"rect","c":"main","x":-3,"y":-2,"w":1,"h":1},{"t":"rect","c":"main","x":3,"y":-2,"w":1,"h":1},{"t":"rect","c":"main","x":-6,"y":-1,"w":3,"h":1},{"t":"rect","c":"main","x":4,"y":-1,"w":3,"h":1},{"t":"rect","c":"main","x":-7,"y":0,"w":3,"h":1},{"t":"rect","c":"main","x":5,"y":0,"w":3,"h":1},{"t":"rect","c":"main","x":-6,"y":1,"w":3,"h":1},{"t":"rect","c":"main","x":4,"y":1,"w":3,"h":1},{"t":"rect","c":"main","x":-3,"y":2,"w":1,"h":1},{"t":"rect","c":"main","x":3,"y":2,"w":1,"h":1},{"t":"rect","c":"main","x":-4,"y":3,"w":3,"h":1},{"t":"rect","c":"main","x":2,"y":3,"w":3,"h":1},{"t":"rect","c":"main","x":-3,"y":4,"w":1,"h":1},{"t":"rect","c":"main","x":-1,"y":4,"w":1,"h":1},{"t":"rect","c":"main","x":1,"y":4,"w":1,"h":1},{"t":"rect","c":"main","x":3,"y":4,"w":1,"h":1},{"t":"rect","c":"main","x":-1,"y":5,"w":3,"h":2},{"t":"rect","c":"main","x":0,"y":7,"w":1,"h":1}]},
+    {"id":"b","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"main","x":-1,"y":-6,"w":1,"h":1},{"t":"rect","c":"main","x":1,"y":-6,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":-5,"w":2,"h":2},{"t":"rect","c":"main","x":1,"y":-5,"w":2,"h":2},{"t":"rect","c":"main","x":-2,"y":-3,"w":1,"h":1},{"t":"rect","c":"main","x":2,"y":-3,"w":1,"h":1},{"t":"rect","c":"main","x":-5,"y":-2,"w":3,"h":1},{"t":"rect","c":"main","x":3,"y":-2,"w":3,"h":1},{"t":"rect","c":"main","x":-6,"y":-1,"w":3,"h":1},{"t":"rect","c":"main","x":4,"y":-1,"w":3,"h":1},{"t":"rect","c":"main","x":-6,"y":1,"w":3,"h":1},{"t":"rect","c":"main","x":4,"y":1,"w":3,"h":1},{"t":"rect","c":"main","x":-5,"y":2,"w":3,"h":1},{"t":"rect","c":"main","x":3,"y":2,"w":3,"h":1},{"t":"rect","c":"main","x":-2,"y":3,"w":1,"h":1},{"t":"rect","c":"main","x":2,"y":3,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":4,"w":2,"h":2},{"t":"rect","c":"main","x":1,"y":4,"w":2,"h":2},{"t":"rect","c":"main","x":-1,"y":6,"w":1,"h":1},{"t":"rect","c":"main","x":1,"y":6,"w":1,"h":1}]},
+    {"id":"pip","pivot":[0,0],"z":2,"shapes":[{"t":"rect","c":"rim","x":-2,"y":-1,"w":2,"h":2}]}
+  ],
+  "anims": {
+    "base": { "ticks":90,"loop":true,"step":6, "keys": [
+      {"t":0,"ease":"step","parts":{"a":{"show":true},"b":{"show":false},"pip":{"x":0}}},
+      {"t":12,"ease":"step","parts":{"a":{"show":false},"b":{"show":true},"pip":{"x":3}}},
+      {"t":36,"ease":"step","parts":{"a":{"show":true},"b":{"show":false},"pip":{"x":0}}},
+      {"t":48,"ease":"step","parts":{"a":{"show":false},"b":{"show":true},"pip":{"x":3}}},
+      {"t":66,"ease":"step","parts":{"a":{"show":true},"b":{"show":false},"pip":{"x":0}}},
+      {"t":78,"ease":"step","parts":{"a":{"show":false},"b":{"show":true},"pip":{"x":3}}}
+    ] }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_note": "Chỉ mục trích từ content/story, content/combat, content/characters. Sim và app không đọc tệp này. Dữ liệu gốc đổi thì trích lại.",
+  "reactions": [
+    {
+      "reactionId": "reaction.lap_lo_lung",
+      "nameKey": "reaction.lap_lo_lung.name",
+      "tags": ["echo", "kinetic"],
+      "fighters": ["an", "quang"],
+      "effect": "lift"
+    },
+    {
+      "reactionId": "reaction.no_lai",
+      "nameKey": "reaction.no_lai.name",
+      "tags": ["echo", "chem"],
+      "fighters": ["an", "linh"],
+      "effect": "redetonate"
+    },
+    {
+      "reactionId": "reaction.vo_tinh_the",
+      "nameKey": "reaction.vo_tinh_the.name",
+      "tags": ["echo", "crystal"],
+      "fighters": ["an", "son"],
+      "effect": "shatter"
+    },
+    {
+      "reactionId": "reaction.keo_vung",
+      "nameKey": "reaction.keo_vung.name",
+      "tags": ["kinetic", "chem"],
+      "fighters": ["quang", "linh"],
+      "effect": "drag"
+    },
+    {
+      "reactionId": "reaction.song_chan",
+      "nameKey": "reaction.song_chan.name",
+      "tags": ["kinetic", "crystal"],
+      "fighters": ["quang", "son"],
+      "effect": "shockwave"
+    },
+    {
+      "reactionId": "reaction.ket_tinh",
+      "nameKey": "reaction.ket_tinh.name",
+      "tags": ["crystal", "chem"],
+      "fighters": ["son", "linh"],
+      "effect": "trap"
+    }
+  ],
+  "design": [
+    {
+      "designId": "reaction.mua_phan_hoa",
+      "nameKey": "cat.reaction.mua_phan_hoa.name",
+      "descKey": "cat.reaction.mua_phan_hoa.desc",
+      "status": "design",
+      "tags": ["wind", "spore"],
+      "fighters": ["phong", "vy"],
+      "effect": "drag"
+    },
+    {
+      "designId": "reaction.duong_noi",
+      "nameKey": "cat.reaction.duong_noi.name",
+      "descKey": "cat.reaction.duong_noi.desc",
+      "status": "design",
+      "tags": ["vector", "coord"],
+      "fighters": ["minh", "duong"],
+      "effect": "transfer"
+    },
+    {
+      "designId": "reaction.gian_leo",
+      "nameKey": "cat.reaction.gian_leo.name",
+      "descKey": "cat.reaction.gian_leo.desc",
+      "status": "design",
+      "tags": ["vine", "crystal"],
+      "fighters": ["lam", "son"],
+      "effect": "climb"
+    },
+    {
+      "designId": "reaction.me_len_men",
+      "nameKey": "cat.reaction.me_len_men.name",
+      "descKey": "cat.reaction.me_len_men.desc",
+      "status": "design",
+      "tags": ["spore", "chem"],
+      "fighters": ["vy", "linh"],
+      "effect": "lift"
+    },
+    {
+      "designId": "reaction.day_cang",
+      "nameKey": "cat.reaction.day_cang.name",
+      "descKey": "cat.reaction.day_cang.desc",
+      "status": "design",
+      "tags": ["vine", "kinetic"],
+      "fighters": ["lam", "quang"],
+      "effect": "pull_back"
+    },
+    {
+      "designId": "reaction.net_chep_nguoc",
+      "nameKey": "cat.reaction.net_chep_nguoc.name",
+      "descKey": "cat.reaction.net_chep_nguoc.desc",
+      "status": "design",
+      "tags": ["vector", "echo"],
+      "fighters": ["minh", "an"],
+      "effect": "redetonate"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "door/done",
+  "note": "Cửa khép, dán một tờ giấy đánh dấu tích, góc giấy gập; gỗ đã xỉn.",
+  "render": "strip",
+  "size": [40,48],
+  "anchor": [20,48],
+  "palette": {"pa":"c.prop.fold:0","pd":"c.prop.fold:1","s0":"c.scene.glass:1","sk":"c.scene.metal:1","g1":"c.scene.t5_roof:0","g0":"c.scene.t5_roof:1","gd":"c.prop.ds.lens:1"},
+  "shapes": [
+    {"t":"rect","c":"sk","x":6,"y":3,"w":28,"h":45},
+    {"t":"rect","c":"s0","x":6,"y":3,"w":28,"h":2},
+    {"t":"rect","c":"s0","x":6,"y":3,"w":2,"h":45},
+    {"t":"rect","c":"s0","x":6,"y":3,"w":28,"h":1},
+    {"t":"rect","c":"g0","x":10,"y":7,"w":20,"h":41},
+    {"t":"rect","c":"gd","x":10,"y":7,"w":1,"h":41},
+    {"t":"repeat","nx":1,"ny":4,"dx":0,"dy":3,"shapes":[{"t":"rect","c":"sk","x":13,"y":9,"w":14,"h":1}]},
+    {"t":"rect","c":"sk","x":13,"y":36,"w":14,"h":9},
+    {"t":"rect","c":"g0","x":14,"y":37,"w":12,"h":7},
+    {"t":"poly","c":"pd","p":[13,19,25,19,28,22,28,35,13,35]},
+    {"t":"poly","c":"pa","p":[13,19,24,19,27,22,27,34,13,34]},
+    {"t":"poly","c":"pd","p":[24,19,27,22,24,22]},
+    {"t":"line","c":"g1","p":[16,27,19,30,24,24],"w":2}
+  ]
+}

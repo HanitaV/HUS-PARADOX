@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "tool/tool.gie_lau",
+  "note": "Giẻ lau bảng túm trên móc, xòe thành ba nếp, góc phải rủ dài, viền sọc đỏ trầm, ám bụi phấn.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","s2":"c.scene.metal:2","s0":"c.scene.glass:1","m1":"c.prop.c.phich_nuoc:0"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[11,3,15,4,19,11,21,23,16,17,13,20,9,15,4,19,3,12]},
+    {"t":"poly","c":"pa","p":[10,3,14,4,17,11,20,22,15,15,12,18,9,13,3,17,3,12]},
+    {"t":"poly","c":"pw","p":[10,4,12,5,9,11,4,14,4,12]},
+    {"t":"poly","c":"pd","p":[12,6,14,14,13,17,11,12]},
+    {"t":"line","c":"m1","p":[3,14,9,10,12,14,16,12,19,18],"w":2},
+    {"t":"line","c":"m1","p":[6,9,10,7,13,9,16,8]},
+    {"t":"ellipse","c":"s0","x":12.5,"y":3.6,"rx":2.5,"ry":2.5},
+    {"t":"ellipse","c":"s2","x":12,"y":3.4,"rx":1.5,"ry":1.5},
+    {"t":"rect","c":"ink","x":12,"y":3,"w":1,"h":1}
+  ]
+}

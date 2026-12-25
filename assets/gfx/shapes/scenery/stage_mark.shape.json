@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "key": "scenery/stage_mark",
+  "note": "Dấu băng dính chữ thập trên sàn sân khấu.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"p1":"c.prop.a.to_goc:0","p2":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"poly","c":"p1","p":[18,104,23,101,46,103,46,104]},
+    {"t":"line","c":"p2","p":[23,95,41,103],"w":3},
+    {"t":"line","c":"p2","p":[41,95,23,103],"w":3}
+  ]
+}

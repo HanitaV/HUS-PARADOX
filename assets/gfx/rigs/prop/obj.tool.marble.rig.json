@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/obj.tool.marble",
+  "note": "Viên bi thủy tinh, vân lục xoay theo khi lăn.",
+  "size": [16,16],
+  "anchor": [8,16],
+  "hitbox": [6,6],
+  "palette": {"b0":"c.minh:1","b1":"c.minh:0","g2":"c.linh:2","wh":"c.prop.ds.lens:2"},
+  "parts": [
+    {"id":"base_0","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"ellipse","c":"b0","x":0,"y":-4,"rx":3.9,"ry":3.9},{"t":"ellipse","c":"b1","x":-0.3,"y":-4.3,"rx":3.1,"ry":3.1},{"t":"line","c":"g2","p":[-2,-2,1,-6]},{"t":"rect","c":"wh","x":-2,"y":-6,"w":1,"h":1}]},
+    {"id":"base_1","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"ellipse","c":"b0","x":0,"y":-4,"rx":3.9,"ry":3.9},{"t":"ellipse","c":"b1","x":-0.3,"y":-4.3,"rx":3.1,"ry":3.1},{"t":"line","c":"g2","p":[-2,-5,2,-3]},{"t":"rect","c":"wh","x":-2,"y":-6,"w":1,"h":1}]},
+    {"id":"base_2","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"ellipse","c":"b0","x":0,"y":-4,"rx":3.9,"ry":3.9},{"t":"ellipse","c":"b1","x":-0.3,"y":-4.3,"rx":3.1,"ry":3.1},{"t":"line","c":"g2","p":[0,-7,0,-2]},{"t":"rect","c":"wh","x":-2,"y":-6,"w":1,"h":1}]},
+    {"id":"base_3","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"ellipse","c":"b0","x":0,"y":-4,"rx":3.9,"ry":3.9},{"t":"ellipse","c":"b1","x":-0.3,"y":-4.3,"rx":3.1,"ry":3.1},{"t":"line","c":"g2","p":[2,-5,-2,-3]},{"t":"rect","c":"wh","x":-2,"y":-6,"w":1,"h":1}]}
+  ],
+  "anims": {
+    "base": {"ticks":16,"loop":true,"step":4,"keys":[{"t":0,"ease":"step","parts":{"base_0":{"show":true},"base_1":{"show":false},"base_2":{"show":false},"base_3":{"show":false}}},{"t":4,"ease":"step","parts":{"base_0":{"show":false},"base_1":{"show":true},"base_2":{"show":false},"base_3":{"show":false}}},{"t":8,"ease":"step","parts":{"base_0":{"show":false},"base_1":{"show":false},"base_2":{"show":true},"base_3":{"show":false}}},{"t":12,"ease":"step","parts":{"base_0":{"show":false},"base_1":{"show":false},"base_2":{"show":false},"base_3":{"show":true}}}]}
+  }
+}

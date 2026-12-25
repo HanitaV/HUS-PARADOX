@@ -1,0 +1,275 @@
+{
+  "missions": [
+    {
+      "id": "M-C2-01",
+      "titleKey": "mission.c2.01.title",
+      "summaryKey": "mission.c2.01.summary",
+      "entryNode": "c2.start",
+      "exitNodes": [
+        "c2.olai.21"
+      ],
+      "scenes": [
+        "scene.c2.olai"
+      ],
+      "rooms": [
+        "room.c2.gt_giu_bang"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.start",
+        "c2.olai.18"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C2-02",
+      "titleKey": "mission.c2.02.title",
+      "summaryKey": "mission.c2.02.summary",
+      "entryNode": "c2.lich.01",
+      "exitNodes": [
+        "c2.lich.51"
+      ],
+      "scenes": [
+        "scene.c2.lich",
+        "scene.c2.dungkhi"
+      ],
+      "rooms": [
+        "room.c2.zone_ba_lop"
+      ],
+      "checkpointNodes": [
+        "c2.khu.01",
+        "c2.lich.01"
+      ],
+      "targetMinutesFull": 16,
+      "targetMinutesBuild": 4,
+      "changes": [
+        "knowledge",
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C2-03",
+      "titleKey": "mission.c2.03.title",
+      "summaryKey": "mission.c2.03.summary",
+      "entryNode": "c2.baban.01",
+      "exitNodes": [
+        "c2.quyve.14"
+      ],
+      "scenes": [
+        "scene.c2.baban",
+        "scene.c2.quyve"
+      ],
+      "rooms": [
+        "room.c2.vang_giu_cua",
+        "room.c2.vang_chep_bang",
+        "room.c2.vang_nguoi_hoi",
+        "room.c2.ds_ba_ban"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.khu.01"
+      ],
+      "targetMinutesFull": 32,
+      "targetMinutesBuild": 5,
+      "changes": [
+        "action",
+        "knowledge",
+        "relation"
+      ]
+    },
+    {
+      "id": "M-C2-04",
+      "titleKey": "mission.c2.04.title",
+      "summaryKey": "mission.c2.04.summary",
+      "entryNode": "c2.phieu.01",
+      "exitNodes": [
+        "c2.phieu.25"
+      ],
+      "scenes": [
+        "scene.c2.phieu",
+        "scene.c2.phuong",
+        "scene.c2.tyle"
+      ],
+      "rooms": [
+        "room.c2.zone_phieu_trang",
+        "room.c2.hom_phieu",
+        "room.c2.nhat_phieu"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.phieu.01",
+        "c2.khu.11"
+      ],
+      "targetMinutesFull": 22,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "knowledge",
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C2-05",
+      "titleKey": "mission.c2.05.title",
+      "summaryKey": "mission.c2.05.summary",
+      "entryNode": "c2.giangduong.01",
+      "exitNodes": [
+        "c2.giangduong.17"
+      ],
+      "scenes": [
+        "scene.c2.giangduong",
+        "scene.c2.mat",
+        "scene.c2.tcc"
+      ],
+      "rooms": [
+        "room.c2.giang_duong",
+        "room.c2.xs_cuoi",
+        "room.c2.tcc_1",
+        "room.c2.tcc_2"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.khu.11",
+        "c2.giangduong.01",
+        "c2.tcc.09",
+        "c2.tcc.17"
+      ],
+      "targetMinutesFull": 20,
+      "targetMinutesBuild": 5,
+      "changes": [
+        "action",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "M-C2-06",
+      "titleKey": "mission.c2.06.title",
+      "summaryKey": "mission.c2.06.summary",
+      "entryNode": "c2.ket.01",
+      "exitNodes": [
+        "c2.camoi.19"
+      ],
+      "scenes": [
+        "scene.c2.ket",
+        "scene.c2.camoi",
+        "scene.c2.hetbang",
+        "scene.c2.datgiao"
+      ],
+      "rooms": [],
+      "checkpointNodes": [
+        "c2.ket.01"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C2-07",
+      "titleKey": "mission.c2.07.title",
+      "summaryKey": "mission.c2.07.summary",
+      "entryNode": "c2.vo.07",
+      "exitNodes": [
+        "c2.vo.10"
+      ],
+      "scenes": [
+        "scene.c2.vo"
+      ],
+      "rooms": [
+        "room.c2.giu_cho"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.khu.11"
+      ],
+      "targetMinutesFull": 5,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "action",
+        "relation"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C2-08",
+      "titleKey": "mission.c2.08.title",
+      "summaryKey": "mission.c2.08.summary",
+      "entryNode": "c2.cay.01",
+      "exitNodes": [
+        "c2.cay.30"
+      ],
+      "scenes": [
+        "scene.c2.cay"
+      ],
+      "rooms": [
+        "room.c2.cay_the"
+      ],
+      "failNode": "c2.hub.01",
+      "checkpointNodes": [
+        "c2.cay.01"
+      ],
+      "targetMinutesFull": 4,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "relation",
+        "knowledge"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C2-09",
+      "titleKey": "mission.c2.09.title",
+      "summaryKey": "mission.c2.09.summary",
+      "entryNode": "c2.gheba.01",
+      "exitNodes": [
+        "c2.gheba.24"
+      ],
+      "scenes": [
+        "scene.c2.gheba"
+      ],
+      "rooms": [],
+      "checkpointNodes": [
+        "c2.khu.11"
+      ],
+      "targetMinutesFull": 4,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "knowledge",
+        "action"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C2-10",
+      "titleKey": "mission.c2.10.title",
+      "summaryKey": "mission.c2.10.summary",
+      "entryNode": "c2.khep.01",
+      "exitNodes": [
+        "c2.khep.69"
+      ],
+      "scenes": [
+        "scene.c2.khep"
+      ],
+      "rooms": [],
+      "checkpointNodes": [
+        "c2.khep.01",
+        "c2.giangduong.01"
+      ],
+      "targetMinutesFull": 8,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "knowledge",
+        "action"
+      ]
+    }
+  ]
+}

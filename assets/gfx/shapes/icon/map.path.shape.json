@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "icon/map.path",
+  "note": "Lối đi: một chấm nhỏ.",
+  "render": "strip",
+  "size": [9,9],
+  "anchor": [4,4],
+  "palette": {"k":"ink","w":"sig.objective"},
+  "shapes": [
+    {"t":"rect","c":"k","x":3,"y":2,"w":3,"h":1},
+    {"t":"rect","c":"k","x":2,"y":3,"w":1,"h":3},
+    {"t":"rect","c":"w","x":3,"y":3,"w":3,"h":3},
+    {"t":"rect","c":"k","x":6,"y":3,"w":1,"h":3},
+    {"t":"rect","c":"k","x":3,"y":6,"w":3,"h":1}
+  ]
+}

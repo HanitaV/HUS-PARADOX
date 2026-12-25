@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "tool/tool.thuoc_cuon",
+  "note": "Thước cuộn tròn, lưỡi thò ra có móc cuối.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","y2":"c.scene.t5_light:2","y1":"c.son:2","y0":"c.scene.brass:0","b":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"ellipse","c":"b","x":9.5,"y":11.5,"rx":8.5,"ry":8.5},
+    {"t":"ellipse","c":"y1","x":9,"y":11,"rx":7.8,"ry":7.8},
+    {"t":"ellipse","c":"y2","x":7.5,"y":8.5,"rx":3.4,"ry":3.4},
+    {"t":"ellipse","c":"y1","x":8.5,"y":10,"rx":4,"ry":4},
+    {"t":"ellipse","c":"sk","x":9.5,"y":11.5,"rx":4.4,"ry":4.4},
+    {"t":"ellipse","c":"s1","x":9.5,"y":11.5,"rx":3,"ry":3},
+    {"t":"rect","c":"ink","x":9,"y":11,"w":1,"h":1},
+    {"t":"rect","c":"y0","x":12,"y":17,"w":9,"h":3},
+    {"t":"rect","c":"y2","x":12,"y":17,"w":9,"h":1},
+    {"t":"rect","c":"ink","x":14,"y":18,"w":1,"h":2},
+    {"t":"rect","c":"ink","x":17,"y":18,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":21,"y":16,"w":1,"h":6},
+    {"t":"rect","c":"s0","x":20,"y":21,"w":2,"h":1}
+  ]
+}

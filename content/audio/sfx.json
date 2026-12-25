@@ -1,0 +1,1114 @@
+{
+  "_note": "Mọi tiếng động là bản vá tổng hợp (src/audio/patch.ts). patches: tên âm của sim, tín hiệu và giao diện. materials + story: cue của cảnh truyện. Cách thêm: docs/design/audio.md.",
+  "patches": {
+    "sig.strike": { "gain":0.911,"prio":3, "layers": [
+      {"src":"noise","dur":0.012,"gain":36,"res":[[780,26,1],[1794,30,0.5]]},
+      {"src":"triangle","f":780,"dur":0.07,"gain":0.837}
+    ] },
+    "sig.unblockable": { "gain":0.429,"prio":3, "layers": [
+      {"src":"sawtooth","f":118,"dur":0.13,"gain":0.691,"a":0.006,"h":0.078,"filter":{"type":"lowpass","f":1300,"q":2},"hits":[[0,1,1],[0.19,0.94,1]]},
+      {"src":"sawtooth","f":125,"dur":0.13,"gain":0.485,"a":0.006,"h":0.078,"filter":{"type":"lowpass","f":1300,"q":2},"hits":[[0,1,1],[0.19,0.94,1]]}
+    ] },
+    "sig.parryable": { "gain":0.197,"prio":3, "layers": [
+      {"src":"sine","f":1568,"dur":0.58,"gain":1,"h":0.08},
+      {"src":"sine","f":4327.7,"dur":0.29,"gain":0.35,"h":0.08},
+      {"src":"sine","f":8467.2,"dur":0.1276,"gain":0.18,"h":0.08}
+    ] },
+    "sig.zone": { "gain":0.507,"prio":3, "layers": [
+      {"src":"noise","dur":0.42,"gain":1.28,"a":0.16,"filter":{"type":"bandpass","f":[2400,5400],"q":1.4}}
+    ] },
+    "sig.certain": { "gain":0.299,"prio":3, "layers": [
+      {"src":"square","f":988,"dur":0.05,"gain":0.689,"a":0.002,"h":0.03,"filter":{"type":"lowpass","f":5200,"q":0.7},"hits":[[0,1,1],[0.085,1,1],[0.17,1,1]]}
+    ] },
+    "sig.probable": { "gain":0.643,"prio":3, "layers": [
+      {"src":"noise","dur":0.012,"gain":10.5,"res":[[2300,26,1],[5290,30,0.5]],"hits":[[0,1,1],[0.045,0.8,0.8],[0.1,1.2,0.9],[0.137,0.9,0.7],[0.19,1.05,0.8]]},
+      {"src":"triangle","f":2300,"dur":0.03,"gain":0.521,"hits":[[0,1,1],[0.045,0.8,0.8],[0.1,1.2,0.9],[0.137,0.9,0.7],[0.19,1.05,0.8]]}
+    ] },
+    "sig.safe": { "gain":0.225,"prio":3, "layers": [
+      {"src":"sine","f":392,"dur":0.2,"gain":1,"a":0.05,"h":0.06},
+      {"src":"sine","f":523,"dur":0.3,"gain":1,"at":0.2,"a":0.05,"h":0.1}
+    ] },
+    "sig.objective": { "gain":0.491,"prio":3, "layers": [
+      {"src":"triangle","f":831,"dur":0.2,"gain":1.16,"trem":[28,0.4],"hits":[[0,1,1],[0.2,1,1]]},
+      {"src":"sine","f":2294,"dur":0.1,"gain":0.354,"hits":[[0,1,1],[0.2,1,1]]},
+      {"src":"noise","dur":0.01,"gain":10.2,"res":[[1250,60,1],[1900,70,0.7],[3387.5,80,0.5]],"hits":[[0,1,1],[0.2,1,1]]}
+    ] },
+    "ui.move": { "gain":0.253,"prio":0, "layers": [
+      {"src":"noise","dur":0.012,"gain":17.2,"res":[[1500,26,1],[3450,30,0.5]]}
+    ] },
+    "ui.confirm": { "gain":0.384,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.008,"gain":4.67,"res":[[1900,9,1],[4300,12,0.7]],"at":0.055},
+      {"src":"triangle","f":660,"dur":0.07,"gain":0.433,"at":0.055}
+    ] },
+    "ui.back": { "gain":0.339,"prio":1, "layers": [
+      {"src":"crackle","dur":0.1,"gain":5.32,"a":0.02,"filter":{"type":"bandpass","f":[2400,1200],"q":0.8}},
+      {"src":"triangle","f":[520,360],"dur":0.08,"gain":0.424}
+    ] },
+    "ui.denied": { "gain":0.179,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":74.9,"res":[[260,26,1],[598,30,0.5]],"hits":[[0,1,1],[0.1,0.9,1]]}
+    ] },
+    "ui.type": { "gain":0.241,"prio":0, "layers": [
+      {"src":"crackle","dur":0.014,"gain":5.05,"filter":{"type":"bandpass","f":3000,"q":2}}
+    ] },
+    "ui.match": { "gain":0.167,"prio":1, "layers": [
+      {"src":"sine","f":660,"dur":0.16,"gain":1.03},
+      {"src":"sine","f":990,"dur":0.28,"gain":1.01,"at":0.09},
+      {"src":"noise","dur":0.012,"gain":8.07,"res":[[1200,26,1],[2760,30,0.5]]}
+    ] },
+    "ui.stamp": { "gain":0.434,"prio":1, "layers": [
+      {"src":"sine","f":[150,60],"dur":0.16,"gain":1.05},
+      {"src":"noise","dur":0.012,"gain":46.6,"res":[[420,26,1],[966,30,0.5]]},
+      {"src":"crackle","dur":0.09,"gain":2.56,"a":0.018,"filter":{"type":"bandpass","f":1800,"q":0.8}}
+    ] },
+    "ui.paper": { "gain":0.411,"prio":0, "layers": [
+      {"src":"crackle","dur":0.22,"gain":2.86,"a":0.044,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}}
+    ] },
+    "hit_light": { "gain":0.34,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":46.1,"res":[[620,26,1],[1426,30,0.5]]},
+      {"src":"noise","dur":0.045,"gain":1.07,"filter":{"type":"lowpass","f":[3200,700],"q":0.7}}
+    ] },
+    "hit_heavy": { "gain":0.499,"prio":1, "layers": [
+      {"src":"sine","f":[170,68],"dur":0.22,"gain":1.08,"a":0.002},
+      {"src":"noise","dur":0.11,"gain":1.12,"filter":{"type":"lowpass","f":[2600,260],"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":58.9,"res":[[300,26,1],[690,30,0.5]]}
+    ] },
+    "hit_object": { "gain":0.44,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":52.6,"res":[[410,26,1],[943,30,0.5]]},
+      {"src":"noise","dur":0.012,"gain":10.4,"res":[[980,26,1],[2254,30,0.5]]}
+    ] },
+    "block": { "gain":0.419,"prio":1, "layers": [
+      {"src":"noise","dur":0.06,"gain":3.42,"filter":{"type":"lowpass","f":[900,400],"q":0.7}},
+      {"src":"triangle","f":[230,170],"dur":0.07,"gain":0.913}
+    ] },
+    "blocked_shot": { "gain":0.486,"prio":1, "layers": [
+      {"src":"noise","dur":0.04,"gain":2.28,"filter":{"type":"lowpass","f":[1500,600],"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":15.1,"res":[[880,26,1],[2024,30,0.5]],"at":0.03}
+    ] },
+    "parry": { "gain":0.373,"prio":2, "layers": [
+      {"src":"noise","dur":0.01,"gain":18.8,"res":[[1720,60,1],[2614.4,70,0.7],[4661.2,80,0.5]]},
+      {"src":"sine","f":1175,"dur":0.55,"gain":0.804},
+      {"src":"sine","f":3243,"dur":0.275,"gain":0.289},
+      {"src":"sine","f":6345,"dur":0.121,"gain":0.148},
+      {"src":"noise","dur":0.02,"gain":0.499,"filter":{"type":"highpass","f":3000,"q":0.7}}
+    ] },
+    "guard_break": { "gain":0.555,"prio":2, "layers": [
+      {"src":"noise","dur":0.09,"gain":1.16,"filter":{"type":"lowpass","f":[4200,500],"q":0.7}},
+      {"src":"square","f":[320,80],"dur":0.22,"gain":0.525,"filter":{"type":"lowpass","f":1200,"q":0.7}},
+      {"src":"crackle","dur":0.3,"gain":1.22,"a":0.06,"filter":{"type":"bandpass","f":[2800,1000],"q":0.8},"at":0.06}
+    ] },
+    "guard_up": { "gain":0.333,"prio":0, "layers": [
+      {"src":"crackle","dur":0.06,"gain":7.73,"a":0.012,"filter":{"type":"bandpass","f":1500,"q":0.8}}
+    ] },
+    "dodge": { "gain":0.245,"prio":1, "layers": [
+      {"src":"noise","dur":0.15,"gain":1.92,"a":0.0675,"filter":{"type":"bandpass","f":[700,2400],"q":1.1}}
+    ] },
+    "dash": { "gain":0.241,"prio":1, "layers": [
+      {"src":"noise","dur":0.2,"gain":1.9,"a":0.09,"filter":{"type":"bandpass","f":[500,1900],"q":1.1}}
+    ] },
+    "perfect_dodge": { "gain":0.265,"prio":2, "layers": [
+      {"src":"noise","dur":0.15,"gain":1.4,"a":0.0675,"filter":{"type":"bandpass","f":[700,3600],"q":1.1}},
+      {"src":"sine","f":1319,"dur":0.3,"gain":0.804,"at":0.07},
+      {"src":"sine","f":3640.4,"dur":0.15,"gain":0.283,"at":0.07},
+      {"src":"sine","f":7122.6,"dur":0.066,"gain":0.144,"at":0.07}
+    ] },
+    "swing_light": { "gain":0.189,"prio":0, "layers": [
+      {"src":"noise","dur":0.08,"gain":1.72,"a":0.036,"filter":{"type":"bandpass","f":[1100,2400],"q":1.1}}
+    ] },
+    "swing_heavy": { "gain":0.246,"prio":0, "layers": [
+      {"src":"noise","dur":0.17,"gain":2.37,"a":0.0765,"filter":{"type":"bandpass","f":[320,1100],"q":1.1}}
+    ] },
+    "throw": { "gain":0.196,"prio":0, "layers": [
+      {"src":"noise","dur":0.1,"gain":1.56,"a":0.045,"filter":{"type":"bandpass","f":[1500,3200],"q":1.1}}
+    ] },
+    "jump": { "gain":0.268,"prio":0, "layers": [
+      {"src":"noise","dur":0.03,"gain":2.63,"filter":{"type":"lowpass","f":1300,"q":0.7}},
+      {"src":"sine","f":[180,320],"dur":0.07,"gain":0.74}
+    ] },
+    "land": { "gain":0.406,"prio":0, "layers": [
+      {"src":"noise","dur":0.035,"gain":4.44,"filter":{"type":"lowpass","f":700,"q":0.7}},
+      {"src":"sine","f":[140,56],"dur":0.06,"gain":0.709}
+    ] },
+    "ko": { "gain":0.517,"prio":2, "layers": [
+      {"src":"sine","f":[120,48],"dur":0.3,"gain":1},
+      {"src":"sawtooth","f":[330,45],"dur":0.7,"gain":0.477,"a":0.01,"h":0.25,"filter":{"type":"lowpass","f":[1800,200],"q":0.7}},
+      {"src":"noise","dur":0.25,"gain":1.01,"filter":{"type":"lowpass","f":[1200,150],"q":0.7}}
+    ] },
+    "tag": { "gain":0.358,"prio":2, "layers": [
+      {"src":"noise","dur":0.012,"gain":40.8,"res":[[480,26,1],[1104,30,0.5]],"hits":[[0,1,1],[0.08,1.35,1]]},
+      {"src":"triangle","f":[440,880],"dur":0.14,"gain":0.952,"at":0.04},
+      {"src":"noise","dur":0.14,"gain":0.915,"a":0.063,"filter":{"type":"bandpass","f":[900,2600],"q":1.1}}
+    ] },
+    "tag_emergency": { "gain":0.486,"prio":2, "layers": [
+      {"src":"sawtooth","f":[660,220],"dur":0.09,"gain":0.694,"filter":{"type":"lowpass","f":2400,"q":0.7}},
+      {"src":"triangle","f":[330,1320],"dur":0.18,"gain":1.01,"at":0.08},
+      {"src":"sine","f":[150,60],"dur":0.14,"gain":0.943,"at":0.08},
+      {"src":"noise","dur":0.2,"gain":1.11,"a":0.09,"filter":{"type":"bandpass","f":[600,3200],"q":1.1},"at":0.04}
+    ] },
+    "assist": { "gain":0.472,"prio":2, "layers": [
+      {"src":"noise","dur":0.012,"gain":44.4,"res":[[560,26,1],[1288,30,0.5]]},
+      {"src":"triangle","f":659,"dur":0.09,"gain":0.738,"at":0.05},
+      {"src":"triangle","f":831,"dur":0.16,"gain":0.837,"at":0.12}
+    ] },
+    "ultimate": { "gain":0.383,"prio":2, "layers": [
+      {"src":"sawtooth","f":[90,520],"dur":0.6,"gain":0.548,"a":0.35,"filter":{"type":"lowpass","f":[500,4000],"q":0.7}},
+      {"src":"noise","dur":0.6,"gain":0.612,"a":0.45,"filter":{"type":"bandpass","f":[400,4200],"q":1.2}},
+      {"src":"sine","f":784,"dur":0.7,"gain":0.703,"at":0.5},
+      {"src":"sine","f":2163.8,"dur":0.35,"gain":0.247,"at":0.5},
+      {"src":"sine","f":4233.6,"dur":0.154,"gain":0.127,"at":0.5},
+      {"src":"sine","f":[130,52],"dur":0.3,"gain":0.902,"at":0.5}
+    ] },
+    "reaction": { "gain":0.25,"prio":2, "layers": [
+      {"src":"triangle","f":[440,660],"dur":0.28,"gain":1.03,"a":0.01},
+      {"src":"triangle","f":[554,990],"dur":0.32,"gain":0.808,"at":0.04,"a":0.01},
+      {"src":"noise","dur":0.2,"gain":1,"filter":{"type":"bandpass","f":[1200,4000],"q":2}}
+    ] },
+    "phase": { "gain":0.452,"prio":2, "layers": [
+      {"src":"sine","f":[82,46],"dur":1.1,"gain":1,"a":0.03,"h":0.4},
+      {"src":"sawtooth","f":[110,73],"dur":1,"gain":0.436,"a":0.1,"h":0.6,"filter":{"type":"lowpass","f":500,"q":2}},
+      {"src":"noise","dur":0.8,"gain":1.23,"a":0.1,"filter":{"type":"lowpass","f":[700,120],"q":0.7}}
+    ] },
+    "objective": { "gain":0.282,"prio":1, "layers": [
+      {"src":"triangle","f":587,"dur":0.08,"gain":1.02},
+      {"src":"triangle","f":880,"dur":0.14,"gain":1.04,"at":0.08}
+    ] },
+    "interact": { "gain":0.495,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.012,"gain":27.3,"res":[[700,26,1],[1610,30,0.5]],"at":0.03}
+    ] },
+    "pickup": { "gain":0.278,"prio":1, "layers": [
+      {"src":"crackle","dur":0.08,"gain":3.09,"a":0.016,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}},
+      {"src":"triangle","f":[700,1050],"dur":0.14,"gain":1.05,"at":0.03}
+    ] },
+    "drop": { "gain":0.297,"prio":1, "layers": [
+      {"src":"sine","f":[170,68],"dur":0.1,"gain":1.16},
+      {"src":"noise","dur":0.012,"gain":50.7,"res":[[340,26,1],[782,30,0.5]]}
+    ] },
+    "denied": { "gain":0.374,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"square","f":140,"dur":0.06,"gain":0.544,"at":0.03,"filter":{"type":"lowpass","f":700,"q":0.7}}
+    ] },
+    "anchor_set": { "gain":0.303,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.012,"gain":25.8,"res":[[900,26,1],[2070,30,0.5]],"at":0.02},
+      {"src":"sine","f":990,"dur":0.12,"gain":0.611,"at":0.02}
+    ] },
+    "anchor_recall": { "gain":0.347,"prio":1, "layers": [
+      {"src":"sawtooth","f":[420,2100],"dur":0.16,"gain":0.573,"a":0.06,"filter":{"type":"lowpass","f":3600,"q":0.7}},
+      {"src":"noise","dur":0.16,"gain":0.81,"a":0.11,"filter":{"type":"bandpass","f":[1200,5000],"q":1.5}},
+      {"src":"noise","dur":0.008,"gain":4.66,"res":[[1900,9,1],[4300,12,0.7]],"at":0.16}
+    ] },
+    "anchor_lost": { "gain":0.228,"prio":1, "layers": [
+      {"src":"triangle","f":[660,300],"dur":0.16,"gain":1.06},
+      {"src":"noise","dur":0.01,"gain":16.2,"res":[[2300,60,1],[3496,70,0.7],[6233,80,0.5]],"at":0.12}
+    ] },
+    "armor": { "gain":0.499,"prio":1, "layers": [
+      {"src":"noise","dur":0.01,"gain":65,"res":[[640,60,1],[972.8,70,0.7],[1734.4,80,0.5]]},
+      {"src":"square","f":250,"dur":0.1,"gain":0.369,"filter":{"type":"lowpass","f":1100,"q":0.7}}
+    ] },
+    "axis_shift": { "gain":0.501,"prio":1, "layers": [
+      {"src":"sawtooth","f":[140,210],"dur":0.4,"gain":1.99,"a":0.05,"h":0.2,"trem":[23,0.9],"filter":{"type":"bandpass","f":900,"q":3}},
+      {"src":"noise","dur":0.012,"gain":43.6,"res":[[380,26,1],[874,30,0.5]],"at":0.38}
+    ] },
+    "beam": { "gain":0.178,"prio":1, "layers": [
+      {"src":"sawtooth","f":[1750,1800],"dur":0.4,"gain":1.29,"a":0.03,"h":0.25,"filter":{"type":"bandpass","f":3400,"q":2}},
+      {"src":"noise","dur":0.4,"gain":0.647,"a":0.03,"h":0.25,"filter":{"type":"bandpass","f":4600,"q":3}}
+    ] },
+    "bell": { "gain":0.158,"prio":1, "layers": [
+      {"src":"sine","f":880,"dur":1.3,"gain":1},
+      {"src":"sine","f":2428.8,"dur":0.65,"gain":0.352},
+      {"src":"sine","f":4752,"dur":0.286,"gain":0.181},
+      {"src":"noise","dur":0.01,"gain":6.86,"res":[[1760,60,1],[2675.2,70,0.7],[4769.6,80,0.5]]}
+    ] },
+    "break": { "gain":0.629,"prio":1, "layers": [
+      {"src":"noise","dur":0.12,"gain":1.12,"filter":{"type":"lowpass","f":[4000,500],"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":39.1,"res":[[520,26,1],[1196,30,0.5]],"hits":[[0.02,1,1],[0.07,1.4,0.7],[0.13,0.8,0.5]]},
+      {"src":"crackle","dur":0.25,"gain":2.12,"at":0.05,"filter":{"type":"bandpass","f":2200,"q":1}}
+    ] },
+    "cart_block": { "gain":0.48,"prio":1, "layers": [
+      {"src":"sine","f":[130,52],"dur":0.15,"gain":1},
+      {"src":"noise","dur":0.012,"gain":58.9,"res":[[300,26,1],[690,30,0.5]],"hits":[[0,1,1],[0.07,1.2,0.6]]},
+      {"src":"noise","dur":0.01,"gain":16.8,"res":[[900,60,1],[1368,70,0.7],[2439,80,0.5]]}
+    ] },
+    "catalyst": { "gain":0.245,"prio":1, "layers": [
+      {"src":"sine","f":[420,900],"dur":0.05,"gain":1.05,"a":0.01,"hits":[[0,1,0.6],[0.05,1.3,0.7],[0.09,0.9,0.8],[0.13,1.5,0.9],[0.17,1.1,1],[0.21,1.8,0.9]]},
+      {"src":"noise","dur":0.3,"gain":0.442,"a":0.18,"filter":{"type":"bandpass","f":[1500,4500],"q":1}}
+    ] },
+    "charge": { "gain":0.215,"prio":1, "layers": [
+      {"src":"sawtooth","f":[90,380],"dur":0.45,"gain":0.687,"a":0.3,"filter":{"type":"lowpass","f":[500,2200],"q":3}}
+    ] },
+    "combo_break": { "gain":0.369,"prio":1, "layers": [
+      {"src":"triangle","f":[980,240],"dur":0.16,"gain":1.04},
+      {"src":"noise","dur":0.05,"gain":0.413,"filter":{"type":"highpass","f":1800,"q":0.7}}
+    ] },
+    "counter": { "gain":0.47,"prio":2, "layers": [
+      {"src":"noise","dur":0.01,"gain":25.7,"res":[[1300,60,1],[1976,70,0.7],[3523,80,0.5]]},
+      {"src":"sine","f":[180,72],"dur":0.14,"gain":1,"at":0.06},
+      {"src":"triangle","f":[740,1480],"dur":0.12,"gain":0.726,"at":0.05}
+    ] },
+    "detonate_cast": { "gain":0.456,"prio":1, "layers": [
+      {"src":"noise","dur":0.16,"gain":0.506,"a":0.12,"filter":{"type":"highpass","f":[1500,4000],"q":0.7}},
+      {"src":"noise","dur":0.008,"gain":5.17,"res":[[1900,9,1],[4300,12,0.7]],"at":0.16}
+    ] },
+    "echo": { "gain":0.338,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":40.5,"res":[[700,26,1],[1610,30,0.5]],"hits":[[0,1,1],[0.13,1,0.5],[0.26,1,0.25]]},
+      {"src":"triangle","f":620,"dur":0.08,"gain":0.729,"hits":[[0,1,1],[0.13,1,0.5],[0.26,1,0.25]]}
+    ] },
+    "explode": { "gain":0.534,"prio":2, "layers": [
+      {"src":"noise","dur":0.35,"gain":1.07,"filter":{"type":"lowpass","f":[3500,90],"q":0.7}},
+      {"src":"sine","f":[120,48],"dur":0.4,"gain":1},
+      {"src":"crackle","dur":0.6,"gain":0.673,"at":0.12,"a":0.05,"filter":{"type":"bandpass","f":3200,"q":1}}
+    ] },
+    "fall_pit": { "gain":0.144,"prio":1, "layers": [
+      {"src":"sine","f":[880,130],"dur":0.5,"gain":1,"a":0.01,"h":0.3},
+      {"src":"noise","dur":0.5,"gain":0.75,"a":0.225,"filter":{"type":"bandpass","f":[1800,400],"q":1.1}}
+    ] },
+    "glass": { "gain":0.559,"prio":1, "layers": [
+      {"src":"noise","dur":0.03,"gain":0.886,"filter":{"type":"highpass","f":3500,"q":0.7}},
+      {"src":"noise","dur":0.01,"gain":10.2,"res":[[3100,60,1],[4712,70,0.7],[8401,80,0.5]],"hits":[[0,1,1],[0.04,1.3,0.7],[0.09,0.85,0.6],[0.16,1.5,0.4]]}
+    ] },
+    "hold_on": { "gain":0.227,"prio":1, "layers": [
+      {"src":"crackle","dur":0.18,"gain":6.87,"a":0.008,"h":0.09,"res":[[2900,18,1],[4700,22,0.7],[900,6,0.3]]},
+      {"src":"triangle","f":[440,520],"dur":0.16,"gain":0.819,"a":0.02}
+    ] },
+    "knock": { "gain":0.52,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":65.7,"res":[[330,26,1],[759,30,0.5]]},
+      {"src":"noise","dur":0.012,"gain":23.8,"res":[[330,26,1],[759,30,0.5]],"at":0.09,"hits":[[0,1.2,1],[0.06,1.35,0.6]]},
+      {"src":"noise","dur":0.04,"gain":1.35,"filter":{"type":"lowpass","f":1500,"q":0.7}}
+    ] },
+    "layer": { "gain":0.24,"prio":1, "layers": [
+      {"src":"crackle","dur":0.3,"gain":2.72,"a":0.06,"filter":{"type":"bandpass","f":[1200,4200],"q":0.8}},
+      {"src":"sine","f":[660,330],"dur":0.3,"gain":0.602,"a":0.08}
+    ] },
+    "lock": { "gain":0.516,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.01,"gain":26.2,"res":[[850,60,1],[1292,70,0.7],[2303.5,80,0.5]],"at":0.05},
+      {"src":"sine","f":[200,80],"dur":0.06,"gain":0.993,"at":0.05}
+    ] },
+    "platform_off": { "gain":0.389,"prio":1, "layers": [
+      {"src":"triangle","f":[330,110],"dur":0.22,"gain":0.913},
+      {"src":"noise","dur":0.2,"gain":1.29,"filter":{"type":"lowpass","f":[1600,200],"q":0.7}},
+      {"src":"crackle","dur":0.2,"gain":1.79,"at":0.1,"filter":{"type":"bandpass","f":1500,"q":1}}
+    ] },
+    "platform_on": { "gain":0.326,"prio":1, "layers": [
+      {"src":"triangle","f":[220,440],"dur":0.16,"gain":0.94,"a":0.03},
+      {"src":"noise","dur":0.012,"gain":33.1,"res":[[440,26,1],[1012,30,0.5]],"at":0.16}
+    ] },
+    "pull": { "gain":0.253,"prio":1, "layers": [
+      {"src":"noise","dur":0.28,"gain":2.26,"a":0.24,"filter":{"type":"bandpass","f":[3200,500],"q":1.6}},
+      {"src":"sawtooth","f":[420,120],"dur":0.28,"gain":0.329,"a":0.2,"filter":{"type":"lowpass","f":900,"q":0.7}}
+    ] },
+    "quake": { "gain":0.56,"prio":1, "layers": [
+      {"src":"sine","f":[70,38],"dur":0.8,"gain":1,"a":0.02,"h":0.3,"trem":[13,0.5]},
+      {"src":"noise","dur":0.6,"gain":1.96,"filter":{"type":"lowpass","f":[900,120],"q":0.7}},
+      {"src":"crackle","dur":0.5,"gain":2.62,"at":0.05,"a":0.05,"filter":{"type":"bandpass","f":[1400,700],"q":1}}
+    ] },
+    "rumble": { "gain":0.323,"prio":1, "layers": [
+      {"src":"noise","dur":0.5,"gain":4,"a":0.12,"h":0.1,"trem":[17,0.5],"filter":{"type":"lowpass","f":260,"q":0.7}},
+      {"src":"sine","f":[64,52],"dur":0.5,"gain":0.7,"a":0.12,"h":0.1}
+    ] },
+    "stance": { "gain":0.44,"prio":1, "layers": [
+      {"src":"sine","f":[150,60],"dur":0.09,"gain":1.05},
+      {"src":"noise","dur":0.012,"gain":34.3,"res":[[760,26,1],[1748,30,0.5]],"at":0.06}
+    ] },
+    "trap": { "gain":0.619,"prio":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sawtooth","f":[900,180],"dur":0.09,"gain":0.648,"filter":{"type":"lowpass","f":3000,"q":0.7}},
+      {"src":"noise","dur":0.01,"gain":26.4,"res":[[1100,60,1],[1672,70,0.7],[2981,80,0.5]],"at":0.05}
+    ] },
+    "wall_up": { "gain":0.41,"prio":1, "layers": [
+      {"src":"noise","dur":0.35,"gain":2.63,"a":0.2,"filter":{"type":"lowpass","f":[220,1100],"q":0.7}},
+      {"src":"sine","f":[48,92],"dur":0.35,"gain":0.822,"a":0.2},
+      {"src":"sine","f":[150,60],"dur":0.14,"gain":0.943,"at":0.33}
+    ] },
+    "wave": { "gain":0.361,"prio":2, "layers": [
+      {"src":"sine","f":[210,84],"dur":0.26,"gain":1.04,"hits":[[0,1,1],[0.24,0.8,1]]},
+      {"src":"noise","dur":0.04,"gain":1.37,"filter":{"type":"lowpass","f":900,"q":0.7},"hits":[[0,1,1],[0.24,1,1]]}
+    ] },
+    "zone_place": { "gain":0.156,"prio":1, "layers": [
+      {"src":"crackle","dur":0.14,"gain":6.19,"a":0.008,"h":0.07,"res":[[2900,18,1],[4700,22,0.7],[900,6,0.3]]},
+      {"src":"sine","f":[280,460],"dur":0.28,"gain":0.911,"a":0.1}
+    ] },
+    "zone_shift": { "gain":0.214,"prio":1, "layers": [
+      {"src":"crackle","dur":0.25,"gain":5.4,"a":0.008,"h":0.125,"res":[[2900,18,1],[4700,22,0.7],[900,6,0.3]]},
+      {"src":"sine","f":[460,340],"dur":0.24,"gain":0.802,"a":0.05}
+    ] },
+    "power_down": { "gain":0.357,"prio":2,"duck":1.5, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sawtooth","f":[220,32],"dur":0.9,"gain":0.767,"h":0.3,"filter":{"type":"lowpass","f":[1800,130],"q":0.7}}
+    ] },
+    "ds_axis": { "gain":0.568,"prio":1, "layers": [
+      {"src":"sawtooth","f":[95,150],"dur":0.6,"gain":1.97,"a":0.05,"h":0.4,"trem":[17,0.9],"filter":{"type":"bandpass","f":700,"q":3}},
+      {"src":"noise","dur":0.01,"gain":45.3,"res":[[520,60,1],[790.4,70,0.7],[1409.2,80,0.5]],"at":0.58}
+    ] },
+    "ds_phase": { "gain":0.165,"prio":2, "layers": [
+      {"src":"triangle","f":220,"dur":0.9,"gain":1,"a":0.01,"h":0.2},
+      {"src":"triangle","f":[220,330],"dur":0.9,"gain":0.8,"a":0.01,"h":0.2},
+      {"src":"triangle","f":[220,147],"dur":0.9,"gain":0.8,"a":0.01,"h":0.2},
+      {"src":"sine","f":[110,44],"dur":0.4,"gain":0.904}
+    ] },
+    "ds_restore": { "gain":0.146,"prio":1, "layers": [
+      {"src":"sine","f":[260,392],"dur":0.4,"gain":1,"a":0.1},
+      {"src":"sine","f":[260,196],"dur":0.4,"gain":1.01,"a":0.1},
+      {"src":"noise","dur":0.35,"gain":0.498,"a":0.15,"filter":{"type":"lowpass","f":[300,1500],"q":0.7}}
+    ] },
+    "ds_right": { "gain":0.241,"prio":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"triangle","f":523,"dur":0.28,"gain":0.935,"at":0.03},
+      {"src":"triangle","f":784,"dur":0.28,"gain":0.935,"at":0.03}
+    ] },
+    "ds_squeeze": { "gain":0.321,"prio":2, "layers": [
+      {"src":"triangle","f":[440,233],"dur":0.6,"gain":0.8,"a":0.05,"h":0.3},
+      {"src":"triangle","f":[110,220],"dur":0.6,"gain":0.8,"a":0.05,"h":0.3},
+      {"src":"noise","dur":0.6,"gain":2.09,"a":0.4,"filter":{"type":"lowpass","f":[900,200],"q":0.7}}
+    ] },
+    "ds_wrong": { "gain":0.271,"prio":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"triangle","f":311,"dur":0.24,"gain":0.917,"at":0.03},
+      {"src":"triangle","f":330,"dur":0.24,"gain":0.918,"at":0.03}
+    ] },
+    "gt_tap": { "gain":0.318,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":43.6,"res":[[520,26,1],[1196,30,0.5]]},
+      {"src":"sine","f":[160,64],"dur":0.05,"gain":0.544}
+    ] },
+    "gt_split": { "gain":0.219,"prio":1, "layers": [
+      {"src":"triangle","f":[440,660],"dur":0.24,"gain":0.938},
+      {"src":"triangle","f":[440,294],"dur":0.24,"gain":0.929},
+      {"src":"crackle","dur":0.12,"gain":2.58,"a":0.024,"filter":{"type":"bandpass","f":3600,"q":0.8}}
+    ] },
+    "gt_ink": { "gain":0.326,"prio":1, "layers": [
+      {"src":"sine","f":[380,860],"dur":0.06,"gain":1.01,"a":0.008,"hits":[[0,1,1],[0.12,0.8,0.6]]},
+      {"src":"noise","dur":0.35,"gain":1.2,"at":0.08,"a":0.2,"filter":{"type":"lowpass","f":[400,900],"q":0.7}}
+    ] },
+    "gt_tear": { "gain":0.522,"prio":1, "layers": [
+      {"src":"crackle","dur":0.34,"gain":1.77,"a":0.02,"h":0.24,"filter":{"type":"bandpass","f":[1400,4800],"q":0.9}},
+      {"src":"noise","dur":0.3,"gain":0.237,"a":0.2,"filter":{"type":"highpass","f":2500,"q":0.7}}
+    ] },
+    "gt_phase": { "gain":0.43,"prio":2, "layers": [
+      {"src":"sawtooth","f":[65,196],"dur":1,"gain":0.691,"a":0.1,"h":0.6,"filter":{"type":"lowpass","f":900,"q":2}},
+      {"src":"sawtooth","f":[98,294],"dur":1,"gain":0.415,"a":0.2,"h":0.6,"filter":{"type":"lowpass","f":1400,"q":2}},
+      {"src":"sine","f":[110,44],"dur":0.3,"gain":0.704}
+    ] },
+    "gt_break": { "gain":0.546,"prio":2, "layers": [
+      {"src":"sawtooth","f":[220,700],"dur":0.18,"gain":0.525,"h":0.12,"a":0.01,"filter":{"type":"lowpass","f":2600,"q":0.7}},
+      {"src":"noise","dur":0.14,"gain":1.16,"at":0.18,"filter":{"type":"lowpass","f":[4500,400],"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":26,"res":[[600,26,1],[1380,30,0.5]],"at":0.18}
+    ] },
+    "gt_ruler": { "gain":0.523,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":26.4,"res":[[1050,26,1],[2415,30,0.5]],"hits":[[0,1,1],[0.05,1.06,0.4]]},
+      {"src":"sine","f":[190,76],"dur":0.05,"gain":0.646}
+    ] },
+    "gt_step_hold": { "gain":0.178,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":47.3,"res":[[470,26,1],[1081,30,0.5]]},
+      {"src":"triangle","f":392,"dur":0.2,"gain":0.8,"h":0.08}
+    ] },
+    "gt_step_cross": { "gain":0.378,"prio":1, "layers": [
+      {"src":"noise","dur":0.035,"gain":3.89,"filter":{"type":"lowpass","f":900,"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":29.4,"res":[[520,26,1],[1196,30,0.5]],"at":0.02}
+    ] },
+    "gt_step_fade": { "gain":0.272,"prio":1, "layers": [
+      {"src":"crackle","dur":0.4,"gain":2.41,"h":0.1,"filter":{"type":"bandpass","f":[2600,900],"q":1}},
+      {"src":"triangle","f":[392,311],"dur":0.35,"gain":0.516}
+    ] },
+    "gt_stuck": { "gain":0.361,"prio":1, "layers": [
+      {"src":"noise","dur":0.09,"gain":2.27,"a":0.05,"filter":{"type":"lowpass","f":[400,1300],"q":0.7}},
+      {"src":"sine","f":[130,52],"dur":0.09,"gain":0.901,"at":0.07}
+    ] },
+    "tcc_axis": { "gain":0.25,"prio":1, "layers": [
+      {"src":"triangle","f":[330,494],"dur":0.2,"gain":0.9,"a":0.02},
+      {"src":"triangle","f":[330,247],"dur":0.2,"gain":0.8,"at":0.14,"a":0.02}
+    ] },
+    "tcc_apart": { "gain":0.25,"prio":2, "layers": [
+      {"src":"triangle","f":[220,294],"dur":0.5,"gain":0.8,"a":0.04},
+      {"src":"triangle","f":[220,370],"dur":0.5,"gain":0.7,"at":0.12,"a":0.04},
+      {"src":"triangle","f":[220,440],"dur":0.6,"gain":0.7,"at":0.24,"a":0.04}
+    ] },
+    "tcc_fill": { "gain":0.25,"prio":1, "layers": [
+      {"src":"sine","f":[180,420],"dur":0.5,"gain":0.9,"a":0.1},
+      {"src":"noise","dur":0.5,"gain":0.6,"a":0.15,"filter":{"type":"bandpass","f":700,"q":1.2}}
+    ] },
+    "tcc_hop": { "gain":0.25,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":50,"res":[[620,26,1],[1430,30,0.5]],"hits":[[0,1,1],[0.09,1.2,0.6]]},
+      {"src":"sine","f":[300,520],"dur":0.09,"gain":0.6,"a":0.005}
+    ] },
+    "tcc_knot": { "gain":0.25,"prio":2, "layers": [
+      {"src":"sawtooth","f":[90,150],"dur":0.6,"gain":1.1,"a":0.05,"trem":[19,0.7],"filter":{"type":"lowpass","f":800,"q":1}},
+      {"src":"crackle","dur":0.5,"gain":1.6,"a":0.05,"filter":{"type":"bandpass","f":1400,"q":0.8}}
+    ] },
+    "tcc_open": { "gain":0.25,"prio":2, "layers": [
+      {"src":"sine","f":[520,260],"dur":0.35,"gain":0.9,"a":0.01},
+      {"src":"noise","dur":0.3,"gain":0.8,"a":0.02,"filter":{"type":"lowpass","f":1200,"q":0.7}}
+    ] },
+    "xs_chair": { "gain":0.445,"prio":1, "layers": [
+      {"src":"sawtooth","f":[210,170],"dur":0.5,"gain":1.47,"a":0.03,"h":0.35,"trem":[31,0.9],"filter":{"type":"bandpass","f":1100,"q":2}},
+      {"src":"noise","dur":0.5,"gain":0.587,"a":0.03,"h":0.35,"filter":{"type":"bandpass","f":1800,"q":1}}
+    ] },
+    "xs_copies": { "gain":0.363,"prio":1, "layers": [
+      {"src":"triangle","f":494,"dur":0.12,"gain":1.03,"hits":[[0,1,1],[0.03,1.02,0.8],[0.07,0.97,0.8],[0.1,1.05,0.7],[0.15,0.94,0.6]]}
+    ] },
+    "xs_cut": { "gain":0.372,"prio":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.03,"gain":0.603,"filter":{"type":"highpass","f":2500,"q":0.7}},
+      {"src":"sawtooth","f":[200,50],"dur":0.4,"gain":0.558,"a":0.006,"h":0.24,"filter":{"type":"lowpass","f":900,"q":2},"at":0.03}
+    ] },
+    "xs_mean": { "gain":0.131,"prio":1, "layers": [
+      {"src":"triangle","f":[294,440],"dur":0.4,"gain":0.8,"h":0.2},
+      {"src":"triangle","f":[660,440],"dur":0.4,"gain":0.8,"h":0.2},
+      {"src":"triangle","f":[523,440],"dur":0.4,"gain":0.8,"h":0.2}
+    ] },
+    "xs_merge": { "gain":0.324,"prio":1, "layers": [
+      {"src":"triangle","f":494,"dur":0.1,"gain":1.06,"hits":[[0,0.94,0.5],[0.06,1.05,0.6],[0.1,0.98,0.7],[0.14,1,1]]},
+      {"src":"noise","dur":0.012,"gain":40,"res":[[500,26,1],[1150,30,0.5]],"at":0.14}
+    ] },
+    "xs_missed_beat": { "gain":0.495,"prio":2, "layers": [
+      {"src":"noise","dur":0.012,"gain":29.5,"res":[[700,26,1],[1610,30,0.5]],"hits":[[0,1,1],[0.14,1,1],[0.28,1,1]]},
+      {"src":"noise","dur":0.12,"gain":0.481,"at":0.42,"a":0.09,"filter":{"type":"bandpass","f":1200,"q":1}}
+    ] },
+    "xs_open": { "gain":0.289,"prio":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"triangle","f":[660,990],"dur":0.3,"gain":1.01,"at":0.03,"a":0.01}
+    ] },
+    "xs_pulse": { "gain":0.307,"prio":1, "layers": [
+      {"src":"sawtooth","f":100,"dur":0.16,"gain":0.714,"a":0.006,"h":0.096,"filter":{"type":"lowpass","f":700,"q":2},"hits":[[0,1,1],[0.2,1,0.7]]},
+      {"src":"sine","f":[110,44],"dur":0.12,"gain":0.811,"hits":[[0,1,1],[0.2,1,0.7]]}
+    ] },
+    "xs_recount": { "gain":0.8,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":5.19,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1.3,0.7],[0.03,1.25,0.7],[0.06,1.2,0.8],[0.1,1.1,0.8],[0.15,1,0.9],[0.22,0.9,1]]}
+    ] },
+    "xs_regrow": { "gain":0.408,"prio":1, "layers": [
+      {"src":"crackle","dur":0.35,"gain":1.93,"a":0.2,"filter":{"type":"bandpass","f":[600,2200],"q":1}},
+      {"src":"sawtooth","f":[60,120],"dur":0.45,"gain":0.562,"a":0.25,"h":0.1,"filter":{"type":"lowpass","f":800,"q":2}}
+    ] },
+    "xs_seat": { "gain":0.254,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":53.5,"res":[[400,26,1],[920,30,0.5]],"hits":[[0,1,1],[0.06,1.25,0.7]]},
+      {"src":"sine","f":587,"dur":0.25,"gain":0.714,"at":0.06,"a":0.01}
+    ] },
+    "xs_tap": { "gain":0.498,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":59.3,"res":[[360,26,1],[828,30,0.5]]},
+      {"src":"noise","dur":0.02,"gain":1.64,"filter":{"type":"lowpass","f":900,"q":0.7}}
+    ] },
+    "nhot_bao": { "gain":0.316,"prio":2, "layers": [
+      {"src":"triangle","f":[98,147],"dur":1.4,"gain":1,"a":0.3,"h":0.5},
+      {"src":"triangle","f":[196,294],"dur":1.4,"gain":0.35,"a":0.3,"h":0.5},
+      {"src":"noise","dur":1.3,"gain":0.5,"a":0.4,"filter":{"type":"bandpass","f":[400,1600],"q":1}}
+    ] },
+    "nhot_nut": { "gain":0.481,"prio":1, "layers": [
+      {"src":"noise","dur":0.01,"gain":20,"res":[[1500,24,1],[2700,28,0.6]]},
+      {"src":"crackle","dur":0.09,"gain":2,"a":0.02,"filter":{"type":"bandpass","f":[2600,1400],"q":0.8},"at":0.02}
+    ] },
+    "nhot_vao_gt": { "gain":0.284,"prio":2, "layers": [
+      {"src":"sawtooth","f":[110,440],"dur":1.05,"gain":0.8,"a":0.08,"h":0.6,"filter":{"type":"lowpass","f":900,"q":1}},
+      {"src":"crackle","dur":0.9,"gain":1.4,"a":0.4,"filter":{"type":"bandpass","f":[1200,3000],"q":0.8},"at":0.05}
+    ] },
+    "nhot_vao_ds": { "gain":0.351,"prio":2, "layers": [
+      {"src":"triangle","f":147,"dur":0.3,"gain":1,"a":0.006},
+      {"src":"triangle","f":220,"dur":0.3,"gain":0.9,"a":0.006,"at":0.36},
+      {"src":"triangle","f":330,"dur":0.34,"gain":0.85,"a":0.006,"at":0.72},
+      {"src":"noise","dur":0.012,"gain":26,"res":[[500,26,1],[1150,30,0.5]]},
+      {"src":"noise","dur":0.012,"gain":26,"res":[[620,26,1],[1426,30,0.5]],"at":0.36},
+      {"src":"noise","dur":0.012,"gain":34,"res":[[780,26,1],[1793.9999999999998,30,0.5]],"at":0.72}
+    ] },
+    "nhot_vao_xs": { "gain":0.554,"prio":2, "layers": [
+      {"src":"triangle","f":1240,"dur":0.05,"gain":0.8,"a":0.002,"hits":[[0,1,0.7],[0.17,1.25,0.8],[0.32,0.9,0.75],[0.45,1.5,0.85],[0.55,1.1,0.8],[0.63,1.7,0.9],[0.7,1.3,0.85],[0.76,1,0.9],[0.81,1.9,0.9],[0.855,1.4,0.95],[0.895,1.15,0.95],[0.93,1.6,1],[0.96,1.33,1],[0.99,1.33,1]]},
+      {"src":"noise","dur":0.008,"gain":6,"res":[[1240,14,1]],"hits":[[0,1,0.7],[0.17,1.25,0.8],[0.32,0.9,0.75],[0.45,1.5,0.85],[0.55,1.1,0.8],[0.63,1.7,0.9],[0.7,1.3,0.85],[0.76,1,0.9],[0.81,1.9,0.9],[0.855,1.4,0.95],[0.895,1.15,0.95],[0.93,1.6,1],[0.96,1.33,1],[0.99,1.33,1]]}
+    ] },
+    "nhot_vao_tcc": { "gain":0.329,"prio":2, "layers": [
+      {"src":"sawtooth","f":[110,440],"dur":1,"gain":0.5,"a":0.08,"h":0.5,"filter":{"type":"lowpass","f":900,"q":1}},
+      {"src":"triangle","f":147,"dur":0.3,"gain":0.6,"a":0.006,"at":0.12},
+      {"src":"triangle","f":220,"dur":0.3,"gain":0.55,"a":0.006,"at":0.48},
+      {"src":"triangle","f":330,"dur":0.34,"gain":0.5,"a":0.006,"at":0.84},
+      {"src":"noise","dur":0.012,"gain":16,"res":[[620,26,1],[1426,30,0.5]],"at":0.12},
+      {"src":"noise","dur":0.012,"gain":18,"res":[[780,26,1],[1793.9999999999998,30,0.5]],"at":0.84},
+      {"src":"triangle","f":1240,"dur":0.05,"gain":0.4,"a":0.002,"hits":[[0,1,0.7],[0.17,1.25,0.8],[0.32,0.9,0.75],[0.45,1.5,0.85],[0.55,1.1,0.8],[0.63,1.7,0.9],[0.7,1.3,0.85],[0.76,1,0.9],[0.81,1.9,0.9],[0.855,1.4,0.95],[0.895,1.15,0.95],[0.93,1.6,1],[0.96,1.33,1],[0.99,1.33,1]],"at":0.24}
+    ] },
+    "nhot_giap": { "gain":0.871,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":30,"res":[[700,26,1],[1609.9999999999998,30,0.5]]},
+      {"src":"triangle","f":700,"dur":0.09,"gain":0.4,"a":0.006}
+    ] },
+    "nhot_de": { "gain":0.266,"prio":1, "layers": [
+      {"src":"crackle","dur":0.12,"gain":2.6,"a":0.02,"filter":{"type":"bandpass","f":[1800,3200],"q":0.8}},
+      {"src":"sine","f":587,"dur":0.2,"gain":0.7,"a":0.01,"at":0.05}
+    ] },
+    "nhot_nhat": { "gain":0.334,"prio":1, "layers": [
+      {"src":"crackle","dur":0.08,"gain":2.6,"a":0.02,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}},
+      {"src":"triangle","f":[600,800],"dur":0.1,"gain":0.9,"a":0.006,"at":0.02}
+    ] },
+    "nhot_nem": { "gain":0.508,"prio":1, "layers": [
+      {"src":"noise","dur":0.3,"gain":1.2,"a":0.06,"filter":{"type":"bandpass","f":[900,3000],"q":1.2}}
+    ] },
+    "nhot_dung": { "gain":0.218,"prio":2, "layers": [
+      {"src":"triangle","f":440,"dur":0.38,"gain":0.9,"a":0.006},
+      {"src":"triangle","f":660,"dur":0.38,"gain":0.9,"a":0.006},
+      {"src":"triangle","f":880,"dur":0.32,"gain":0.8,"a":0.006,"at":0.08},
+      {"src":"noise","dur":0.012,"gain":16,"res":[[900,26,1],[2070,30,0.5]]}
+    ] },
+    "nhot_sai": { "gain":0.183,"prio":2, "layers": [
+      {"src":"triangle","f":262,"dur":0.28,"gain":0.9,"a":0.006},
+      {"src":"triangle","f":277,"dur":0.28,"gain":0.9,"a":0.006},
+      {"src":"noise","dur":0.01,"gain":22,"res":[[1100,8,1],[2100,9,0.6]]},
+      {"src":"crackle","dur":0.12,"gain":1.6,"a":0.02,"filter":{"type":"bandpass","f":[2200,900],"q":0.8},"at":0.02}
+    ] },
+    "nhot_gio": { "gain":0.549,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":30,"res":[[500,26,1],[1150,30,0.5]]}
+    ] },
+    "nhot_dat_nut": {"gain": 0.82, "prio": 1, "layers": [{"src": "crackle", "dur": 0.42, "gain": 2.2, "a": 0.02, "filter": {"type": "bandpass", "f": [420, 900], "q": 0.9}}, {"src": "noise", "dur": 0.014, "gain": 24, "res": [[230, 10, 1], [540, 14, 0.5]], "hits": [[0, 1, 1], [0.13, 0.85, 0.7], [0.21, 1.15, 0.8]]}]},
+    "nhot_dat_len": {"gain": 0.34, "prio": 1, "layers": [{"src": "triangle", "f": [62, 124], "dur": 0.62, "gain": 1, "a": 0.12, "h": 0.2}, {"src": "noise", "dur": 0.6, "gain": 0.9, "a": 0.16, "h": 0.1, "filter": {"type": "lowpass", "f": [260, 620], "q": 0.8}}, {"src": "crackle", "dur": 0.3, "gain": 1, "a": 0.02, "filter": {"type": "bandpass", "f": [1100, 600], "q": 0.9}, "at": 0.12}]},
+    "nhot_dat_ha": {"gain": 0.66, "prio": 1, "layers": [{"src": "noise", "dur": 0.46, "gain": 0.8, "a": 0.12, "filter": {"type": "lowpass", "f": [560, 220], "q": 0.8}}, {"src": "noise", "dur": 0.016, "gain": 30, "res": [[95, 8, 1], [210, 10, 0.6]], "at": 0.46}, {"src": "triangle", "f": [96, 58], "dur": 0.18, "gain": 0.9, "a": 0.006, "at": 0.46}]},
+    "slow_in": { "gain": 0.3, "prio": 2, "duck": 0.7, "layers": [
+      { "src": "sine", "f": [420, 105], "dur": 0.55, "gain": 1.1, "a": 0.01 },
+      { "src": "noise", "dur": 0.5, "gain": 0.7, "a": 0.02, "filter": { "type": "lowpass", "f": [3200, 260], "q": 0.8 } },
+      { "src": "noise", "dur": 0.01, "gain": 18, "res": [[620, 22, 1], [1490, 26, 0.4]], "at": 0.05, "hits": [[0, 1, 1], [0.17, 0.84, 0.7], [0.4, 0.7, 0.45]] }] },
+    "slow_out": { "gain": 0.26, "prio": 1, "layers": [
+      { "src": "sine", "f": [120, 380], "dur": 0.28, "gain": 1.0, "a": 0.12 },
+      { "src": "noise", "dur": 0.26, "gain": 0.8, "a": 0.16, "filter": { "type": "bandpass", "f": [400, 2400], "q": 1 } }] },
+    "slow_ready": { "gain": 0.24, "prio": 1, "layers": [
+      { "src": "noise", "dur": 0.01, "gain": 22, "res": [[740, 24, 1], [1780, 28, 0.4]] },
+      { "src": "triangle", "f": 988, "dur": 0.22, "gain": 0.6, "at": 0.04 }] },
+    "riposte_step": { "gain": 0.3, "prio": 1, "layers": [
+      { "src": "noise", "dur": 0.01, "gain": 22, "res": [[520, 22, 1], [1240, 26, 0.5]] },
+      { "src": "triangle", "f": 392, "dur": 0.12, "gain": 0.7, "at": 0.02 }] },
+    "riposte_ready": { "gain": 0.34, "prio": 2, "layers": [
+      { "src": "noise", "dur": 0.012, "gain": 24, "res": [[880, 24, 1], [2100, 30, 0.5]], "hits": [[0, 1, 1], [0.07, 1.25, 0.9]] },
+      { "src": "triangle", "f": [587, 880], "dur": 0.26, "gain": 0.8, "at": 0.05, "a": 0.01 }] },
+    "riposte_hit": { "gain": 0.42, "prio": 2, "duck": 0.8, "layers": [
+      { "src": "noise", "dur": 0.16, "gain": 1.4, "a": 0.03, "filter": { "type": "bandpass", "f": [3600, 700], "q": 0.9 } },
+      { "src": "sine", "f": [210, 60], "dur": 0.24, "gain": 1.1, "at": 0.04 },
+      { "src": "noise", "dur": 0.012, "gain": 24, "res": [[300, 12, 1], [710, 16, 0.5]], "at": 0.04 }] },
+    "mo_boss": { "gain": 0.34, "prio": 2, "duck": 0.75, "layers": [
+      { "src": "noise", "dur": 0.32, "gain": 1.5, "a": 0.2, "filter": { "type": "bandpass", "f": [300, 2200], "q": 0.9 } },
+      { "src": "noise", "dur": 0.014, "gain": 26, "res": [[92, 10, 1], [205, 14, 0.6]], "at": 0.3 },
+      { "src": "triangle", "f": [110, 98], "dur": 0.75, "gain": 1.0, "at": 0.3, "a": 0.01 }] },
+    "mo_down": { "gain": 0.3, "prio": 2, "duck": 0.8, "layers": [
+      { "src": "noise", "dur": 0.014, "gain": 24, "res": [[150, 12, 1], [340, 16, 0.5]] },
+      { "src": "crackle", "dur": 0.6, "gain": 2, "at": 0.16, "a": 0.05, "filter": { "type": "bandpass", "f": [3200, 700], "q": 0.8 } },
+      { "src": "triangle", "f": 262, "dur": 0.45, "gain": 0.6, "at": 0.6, "a": 0.02 },
+      { "src": "triangle", "f": 392, "dur": 0.5, "gain": 0.6, "at": 0.72, "a": 0.02 }] },
+    "mo_box": { "gain": 0.28, "prio": 1, "layers": [
+      { "src": "crackle", "dur": 0.14, "gain": 2, "a": 0.01, "filter": { "type": "bandpass", "f": [1400, 3600], "q": 0.8 } },
+      { "src": "noise", "dur": 0.012, "gain": 24, "res": [[310, 18, 1], [720, 22, 0.4]], "at": 0.12 },
+      { "src": "triangle", "f": 523, "dur": 0.2, "gain": 0.6, "at": 0.2, "a": 0.01 },
+      { "src": "triangle", "f": 784, "dur": 0.3, "gain": 0.6, "at": 0.29, "a": 0.01 }] },
+    "mo_band": { "gain": 0.24, "prio": 1, "layers": [
+      { "src": "noise", "dur": 0.2, "gain": 1.4, "a": 0.08, "filter": { "type": "bandpass", "f": [900, 3000], "q": 0.8 } },
+      { "src": "noise", "dur": 0.01, "gain": 20, "res": [[260, 16, 1]], "at": 0.17 }] },
+    "mo_secret": { "gain": 0.26, "prio": 1, "layers": [
+      { "src": "crackle", "dur": 0.22, "gain": 2, "a": 0.08, "filter": { "type": "bandpass", "f": [1200, 4200], "q": 0.8 } },
+      { "src": "triangle", "f": 659, "dur": 0.18, "gain": 0.6, "at": 0.2, "a": 0.01 },
+      { "src": "triangle", "f": 587, "dur": 0.18, "gain": 0.6, "at": 0.32, "a": 0.01 },
+      { "src": "triangle", "f": 880, "dur": 0.34, "gain": 0.6, "at": 0.44, "a": 0.01 }] },
+    "mo_lock": { "gain": 0.32, "prio": 2, "duck": 0.8, "layers": [
+      { "src": "noise", "dur": 0.4, "gain": 0.9, "a": 0.1, "filter": { "type": "bandpass", "f": [2200, 3200], "q": 1.6 } },
+      { "src": "noise", "dur": 0.014, "gain": 28, "res": [[180, 12, 1], [520, 18, 0.6]], "at": 0.72 },
+      { "src": "triangle", "f": 196, "dur": 0.6, "gain": 0.8, "at": 0.73, "a": 0.01 }] },
+    "mo_slip": { "gain": 0.2, "prio": 0, "layers": [
+      { "src": "crackle", "dur": 0.16, "gain": 2, "a": 0.03, "filter": { "type": "bandpass", "f": [1800, 4000], "q": 0.8 } },
+      { "src": "noise", "dur": 0.01, "gain": 16, "res": [[840, 24, 1]], "at": 0.13 }] },
+    "mo_rewind": { "gain": 0.26, "prio": 2, "layers": [
+      { "src": "sawtooth", "f": [240, 1500], "dur": 1.1, "gain": 0.4, "a": 0.2, "filter": { "type": "bandpass", "f": [700, 2600], "q": 2.2 } },
+      { "src": "noise", "dur": 1.1, "gain": 0.6, "a": 0.2, "filter": { "type": "bandpass", "f": [900, 3200], "q": 1.4 } },
+      { "src": "noise", "dur": 0.014, "gain": 26, "res": [[230, 14, 1], [610, 18, 0.5]], "at": 1.16 }] },
+    "mo_versus": { "gain": 0.34, "prio": 2, "duck": 0.8, "layers": [
+      { "src": "noise", "dur": 0.2, "gain": 1.4, "a": 0.16, "filter": { "type": "bandpass", "f": [500, 2600], "q": 0.9 } },
+      { "src": "noise", "dur": 0.014, "gain": 28, "res": [[130, 12, 1], [290, 16, 0.6]], "at": 0.2 },
+      { "src": "triangle", "f": 220, "dur": 0.4, "gain": 0.7, "at": 0.21, "a": 0.01 },
+      { "src": "triangle", "f": 330, "dur": 0.5, "gain": 0.6, "at": 0.3, "a": 0.01 }] },
+    "ult_cast": { "gain": 0.36, "prio": 2, "duck": 0.8, "layers": [
+      { "src": "noise", "dur": 0.2, "gain": 1.5, "a": 0.13, "filter": { "type": "bandpass", "f": [500, 3400], "q": 1 } },
+      { "src": "noise", "dur": 0.012, "gain": 26, "res": [[190, 14, 1], [430, 18, 0.5]], "at": 0.14 },
+      { "src": "triangle", "f": 294, "dur": 0.5, "gain": 0.7, "at": 0.15, "a": 0.02 },
+      { "src": "triangle", "f": 441, "dur": 0.46, "gain": 0.5, "at": 0.2, "a": 0.02 }] },
+    "ult_tint_dien": { "gain": 0.2, "prio": 1, "layers": [
+      { "src": "sawtooth", "f": [180, 720], "dur": 0.26, "gain": 0.7, "a": 0.05, "filter": { "type": "bandpass", "f": [600, 2600], "q": 2 } }] },
+    "ult_tint_giay": { "gain": 0.2, "prio": 1, "layers": [
+      { "src": "crackle", "dur": 0.24, "gain": 2, "a": 0.03, "filter": { "type": "bandpass", "f": [1600, 3800], "q": 0.9 } }] },
+    "ult_tint_gio": { "gain": 0.2, "prio": 1, "layers": [
+      { "src": "noise", "dur": 0.4, "gain": 1.3, "a": 0.15, "filter": { "type": "bandpass", "f": [300, 1100], "q": 2.4 } }] },
+    "nhot_quat": { "gain": 0.4, "prio": 2, "layers": [
+      {"src":"noise","dur":0.2,"gain":1.1,"a":0.05,"filter":{"type":"bandpass","f":[700,1500],"q":1}},
+      {"src":"noise","dur":0.012,"gain":24,"res":[[390,20,1],[910,24,0.5]],"at":0.1}
+    ] },
+    "nhot_khep": { "gain": 0.4, "prio": 2, "duck": 0.8, "layers": [
+      {"src":"noise","dur":0.24,"gain":1.4,"a":0.02,"filter":{"type":"bandpass","f":[2400,400],"q":0.9}},
+      {"src":"noise","dur":0.016,"gain":28,"res":[[130,9,1],[310,12,0.6]],"at":0.05,"hits":[[0,1,1],[0.07,0.85,0.8]]},
+      {"src":"triangle","f":[150,70],"dur":0.3,"gain":0.9,"a":0.006,"at":0.05}
+    ] },
+    "nhot_ra": { "gain":0.273,"prio":2, "layers": [
+      {"src":"noise","dur":0.7,"gain":0.8,"a":0.3,"h":0.1,"filter":{"type":"bandpass","f":[500,4000],"q":0.8}},
+      {"src":"triangle","f":220,"dur":0.68,"gain":0.7,"a":0.05,"h":0.15},
+      {"src":"triangle","f":330,"dur":0.68,"gain":0.7,"a":0.05,"h":0.15}
+    ] }
+  },
+  "materials": {
+    "im": { "gain":1,"prio":0,"duck":1.6, "layers": [] },
+    "mat_tieng": { "gain":0.199,"prio":2,"duck":3, "layers": [
+      {"src":"sawtooth","f":[180,30],"dur":0.6,"gain":0.769,"h":0.2,"filter":{"type":"lowpass","f":[1500,120],"q":0.7}},
+      {"src":"noise","dur":0.008,"gain":3.53,"res":[[1900,9,1],[4300,12,0.7]]}
+    ] },
+    "tat_den": { "gain":0.552,"prio":1,"duck":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.012,"gain":25.1,"res":[[500,26,1],[1150,30,0.5]],"at":0.02}
+    ] },
+    "kim_dung": { "gain":0.729,"prio":1,"duck":2, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.5,0.95,0.8]]}
+    ] },
+    "kim_nhich": { "gain":0.468,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.012,"gain":9.07,"res":[[1400,26,1],[3220,30,0.5]]}
+    ] },
+    "len_cot": { "gain":0.8,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,0.9,1],[0.09,0.96,1],[0.18,1.02,1],[0.27,0.9,1],[0.36,0.96,1],[0.45,1.02,1],[0.54,0.9,1],[0.63,0.96,1],[0.72,1.02,1]]}
+    ] },
+    "cua_khep": { "gain":0.35,"prio":1, "layers": [
+      {"src":"sawtooth","f":[150,110],"dur":0.4,"gain":0.796,"a":0.1,"h":0.2,"trem":[19,0.9],"filter":{"type":"bandpass","f":800,"q":3}},
+      {"src":"sine","f":[110,44],"dur":0.25,"gain":1.01,"at":0.42},
+      {"src":"noise","dur":0.008,"gain":3.21,"res":[[1900,9,1],[4300,12,0.7]],"at":0.5}
+    ] },
+    "cua_mo": { "gain":0.261,"prio":1, "layers": [
+      {"src":"sawtooth","f":[170,260],"dur":0.5,"gain":2.48,"a":0.1,"h":0.25,"trem":[15,0.9],"filter":{"type":"bandpass","f":1300,"q":4}}
+    ] },
+    "cua_dap": { "gain":0.376,"prio":1, "layers": [
+      {"src":"sawtooth","f":[300,520],"dur":0.25,"gain":1.24,"a":0.05,"h":0.15,"filter":{"type":"bandpass","f":2200,"q":4}},
+      {"src":"sine","f":[140,56],"dur":0.3,"gain":1.02,"at":0.25},
+      {"src":"noise","dur":0.012,"gain":21.8,"res":[[320,26,1],[736,30,0.5]],"at":0.25}
+    ] },
+    "go_cua": { "gain":0.265,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":39.9,"res":[[330,26,1],[759,30,0.5]],"hits":[[0,1,1],[0.2,1,1],[0.4,1,1]]},
+      {"src":"noise","dur":0.02,"gain":1.39,"filter":{"type":"lowpass","f":800,"q":0.7},"hits":[[0,1,1],[0.2,1,1],[0.4,1,1]]}
+    ] },
+    "go_cua_hai_lan": { "gain":0.287,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":39.9,"res":[[330,26,1],[759,30,0.5]],"hits":[[0,1,1],[0.2,1,1],[0.4,1,1],[1.1,1,1],[1.3,1,1],[1.5,1,1]]}
+    ] },
+    "go_lech": { "gain":0.286,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":40,"res":[[330,26,1],[759,30,0.5]],"hits":[[0,1,1],[0.28,0.98,0.9],[0.4,1,1]]}
+    ] },
+    "go_hut": { "gain":0.383,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":18.2,"res":[[420,26,1],[966,30,0.5]],"hits":[[0,1,1],[0.25,1,1],[0.5,1,1],[1,1,1],[1.25,1,1]]}
+    ] },
+    "go_ban": { "gain":0.349,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":47.9,"res":[[380,26,1],[874,30,0.5]],"hits":[[0,1,1],[0.24,1,1]]}
+    ] },
+    "tuong_rong": { "gain":0.363,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":32.2,"res":[[190,10,1],[430,12,0.6]],"hits":[[0,1,1],[0.3,1,1],[0.6,1,1]]}
+    ] },
+    "bua": { "gain":0.39,"prio":1, "layers": [
+      {"src":"noise","dur":0.01,"gain":20.4,"res":[[1500,60,1],[2280,70,0.7],[4065,80,0.5]]},
+      {"src":"noise","dur":0.012,"gain":43.7,"res":[[500,26,1],[1150,30,0.5]]},
+      {"src":"sine","f":[170,68],"dur":0.1,"gain":0.931}
+    ] },
+    "dau_go": { "gain":0.434,"prio":1, "layers": [
+      {"src":"sine","f":[150,60],"dur":0.16,"gain":1.05},
+      {"src":"noise","dur":0.012,"gain":46.6,"res":[[420,26,1],[966,30,0.5]]},
+      {"src":"crackle","dur":0.09,"gain":2.56,"a":0.018,"filter":{"type":"bandpass","f":1800,"q":0.8}}
+    ] },
+    "do_vach": { "gain":0.498,"prio":1, "layers": [
+      {"src":"noise","dur":0.6,"gain":1.4,"a":0.05,"filter":{"type":"lowpass","f":[1800,150],"q":0.7}},
+      {"src":"sine","f":[100,40],"dur":0.4,"gain":1.01,"at":0.15},
+      {"src":"crackle","dur":0.6,"gain":1.56,"at":0.2,"filter":{"type":"bandpass","f":1600,"q":1}}
+    ] },
+    "ngan_keo": { "gain":0.304,"prio":1, "layers": [
+      {"src":"noise","dur":0.25,"gain":1.16,"a":0.15,"filter":{"type":"bandpass","f":700,"q":1}},
+      {"src":"noise","dur":0.012,"gain":27.8,"res":[[280,26,1],[644,30,0.5]],"at":0.25},
+      {"src":"noise","dur":0.01,"gain":5.42,"res":[[900,60,1],[1368,70,0.7],[2439,80,0.5]],"at":0.25}
+    ] },
+    "o_khoa": { "gain":0.37,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":3.53,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"noise","dur":0.01,"gain":36.5,"res":[[1200,60,1],[1824,70,0.7],[3252,80,0.5]],"at":0.08}
+    ] },
+    "ro_le": { "gain":0.675,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.06,0.9,0.8],[0.17,1.1,1],[0.21,1,0.7],[0.36,0.95,0.9]]}
+    ] },
+    "tach": { "gain":0.8,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]}
+    ] },
+    "bat_den": { "gain":0.8,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sawtooth","f":100,"dur":1.2,"gain":0.176,"a":0.2,"h":0.6,"filter":{"type":"lowpass","f":900,"q":2},"at":0.08}
+    ] },
+    "den_nhay": { "gain":0.533,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":6.68,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1.4,0.6],[0.11,1.5,0.8],[0.16,1.4,0.5],[0.4,1.3,1]]},
+      {"src":"sawtooth","f":100,"dur":1.3,"gain":0.24,"a":0.05,"h":0.8,"filter":{"type":"lowpass","f":1400,"q":2},"at":0.42}
+    ] },
+    "den_tat_dan": { "gain":0.374,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.32,0.92,1],[0.64,0.84,1],[0.96,0.76,1]]},
+      {"src":"noise","dur":0.012,"gain":50.5,"res":[[260,26,1],[598,30,0.5]],"hits":[[0,1,1],[0.32,0.92,1],[0.64,0.84,1],[0.96,0.76,1]]}
+    ] },
+    "cau_dao": { "gain":0.432,"prio":2, "layers": [
+      {"src":"noise","dur":0.01,"gain":54.1,"res":[[600,60,1],[912,70,0.7],[1626,80,0.5]]},
+      {"src":"sine","f":[130,52],"dur":0.2,"gain":1},
+      {"src":"sawtooth","f":[50,100],"dur":1,"gain":0.418,"a":0.4,"h":0.3,"filter":{"type":"lowpass","f":700,"q":2},"at":0.1}
+    ] },
+    "khoi_dong": { "gain":0.24,"prio":1, "layers": [
+      {"src":"sine","f":[55,110],"dur":1,"gain":0.8,"a":0.4,"h":0.3},
+      {"src":"noise","dur":1,"gain":0.874,"a":0.5,"h":0.2,"filter":{"type":"bandpass","f":[300,900],"q":1}},
+      {"src":"square","f":880,"dur":0.07,"gain":0.286,"at":0.75,"h":0.05,"filter":{"type":"lowpass","f":3000,"q":0.7}}
+    ] },
+    "sap_lai": { "gain":0.331,"prio":2,"duck":1.6, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sawtooth","f":[220,35],"dur":0.6,"gain":0.62,"h":0.2,"filter":{"type":"lowpass","f":[1600,150],"q":0.7}},
+      {"src":"noise","dur":0.9,"gain":1.08,"at":0.9,"a":0.6,"filter":{"type":"bandpass","f":[250,900],"q":1}},
+      {"src":"sine","f":[50,105],"dur":0.9,"gain":0.704,"at":0.9,"a":0.5}
+    ] },
+    "tut_dan": { "gain":0.216,"prio":1, "layers": [
+      {"src":"sawtooth","f":[170,36],"dur":1.6,"gain":0.693,"a":0.02,"h":0.9,"filter":{"type":"lowpass","f":800,"q":2}},
+      {"src":"noise","dur":0.008,"gain":3.09,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.15,1,1],[0.34,0.95,0.9],[0.6,0.9,0.8],[0.95,0.85,0.6],[1.45,0.8,0.4]]}
+    ] },
+    "ru_may": { "gain":0.205,"prio":1, "layers": [
+      {"src":"sawtooth","f":[60,220],"dur":1.4,"gain":0.687,"a":0.4,"h":0.7,"filter":{"type":"lowpass","f":1200,"q":2}},
+      {"src":"noise","dur":1.4,"gain":0.548,"a":0.5,"h":0.6,"filter":{"type":"bandpass","f":[500,1800],"q":1}}
+    ] },
+    "quat": { "gain":0.149,"prio":0, "layers": [
+      {"src":"noise","dur":1.6,"gain":1.61,"a":0.3,"h":0.8,"trem":[11,0.3],"filter":{"type":"lowpass","f":700,"q":0.7}},
+      {"src":"sine","f":118,"dur":1.6,"gain":0.5,"a":0.3,"h":0.8}
+    ] },
+    "gio": { "gain":0.15,"prio":0, "layers": [
+      {"src":"noise","dur":1.6,"gain":4.07,"a":0.7,"h":0.2,"res":[[520,7,1],[860,9,0.6]]}
+    ] },
+    "bang_quay": { "gain":0.221,"prio":1, "layers": [
+      {"src":"noise","dur":1.4,"gain":0.601,"a":0.1,"h":0.84,"filter":{"type":"bandpass","f":2400,"q":0.6}},
+      {"src":"noise","dur":0.008,"gain":4,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,0.95,0.7],[0.23,1.03,1],[0.46,0.95,0.7],[0.69,1.03,1],[0.92,0.95,0.7],[1.15,1.03,1]]}
+    ] },
+    "bang_tua": { "gain":0.22,"prio":1, "layers": [
+      {"src":"sawtooth","f":[500,1900],"dur":0.9,"gain":0.77,"a":0.2,"h":0.5,"vib":[17,0.12],"filter":{"type":"bandpass","f":2200,"q":1.5}},
+      {"src":"noise","dur":0.9,"gain":0.601,"a":0.03,"h":0.54,"filter":{"type":"bandpass","f":2400,"q":0.6}},
+      {"src":"noise","dur":0.008,"gain":5,"res":[[1900,9,1],[4300,12,0.7]],"at":0.92}
+    ] },
+    "bang_truot": { "gain":0.079,"prio":1, "layers": [
+      {"src":"triangle","f":[330,340],"dur":1.4,"gain":0.7,"a":0.2,"h":0.7,"vib":[0.9,0.02]},
+      {"src":"triangle","f":[342,331],"dur":1.4,"gain":0.7,"a":0.2,"h":0.7,"vib":[1.3,0.02]},
+      {"src":"noise","dur":1.4,"gain":0.429,"a":0.03,"h":0.84,"filter":{"type":"bandpass","f":2400,"q":0.6}}
+    ] },
+    "nhieu": { "gain":0.218,"prio":1, "layers": [
+      {"src":"noise","dur":0.35,"gain":1.08,"h":0.2,"a":0.01,"trem":[43,0.8],"filter":{"type":"bandpass","f":2600,"q":0.7}}
+    ] },
+    "lop_dong": { "gain":0.179,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":32.5,"res":[[420,26,1],[966,30,0.5]],"hits":[[0,1,1],[0.07,1.2,0.7],[0.13,0.9,0.9],[0.22,1.1,0.8],[0.29,0.85,1],[0.41,1.15,0.7],[0.5,1,0.6]]},
+      {"src":"noise","dur":0.9,"gain":0.992,"a":0.25,"h":0.2,"filter":{"type":"bandpass","f":2400,"q":0.6},"trem":[7,0.7]}
+    ] },
+    "bang_meo": { "gain":0.12,"prio":1, "layers": [
+      {"src":"triangle","f":[260,95],"dur":1.3,"gain":0.913,"a":0.1,"h":0.6,"vib":[3,0.05],"filter":{"type":"lowpass","f":900,"q":0.7}},
+      {"src":"noise","dur":1.3,"gain":0.655,"a":0.03,"h":0.78,"filter":{"type":"bandpass","f":2400,"q":0.6},"trem":[4,0.6]}
+    ] },
+    "hoi_bang": { "gain":0.134,"prio":1, "layers": [
+      {"src":"noise","dur":1.4,"gain":1.53,"a":0.6,"filter":{"type":"bandpass","f":[700,1300],"q":0.9}}
+    ] },
+    "bang_vong": { "gain":0.123,"prio":1, "layers": [
+      {"src":"noise","dur":1.6,"gain":2.02,"a":0.3,"h":0.7,"trem":[3.7,0.7],"filter":{"type":"bandpass","f":900,"q":2}},
+      {"src":"triangle","f":196,"dur":1.6,"gain":0.413,"a":0.3,"h":0.7,"trem":[3.7,0.8],"filter":{"type":"lowpass","f":600,"q":0.7}}
+    ] },
+    "dien_thoai": { "gain":0.266,"prio":1, "layers": [
+      {"src":"sawtooth","f":165,"dur":0.32,"gain":0.724,"a":0.006,"h":0.27,"filter":{"type":"lowpass","f":1000,"q":2},"trem":[27,0.6],"hits":[[0,1,1],[0.45,1,1]]}
+    ] },
+    "tin_don": { "gain":0.266,"prio":1, "layers": [
+      {"src":"sawtooth","f":165,"dur":0.14,"gain":0.724,"a":0.006,"h":0.1,"filter":{"type":"lowpass","f":1000,"q":2},"trem":[27,0.6],"hits":[[0,1,1],[0.2,1,1],[0.4,1,1],[0.6,1,1],[0.8,1,1]]}
+    ] },
+    "bip": { "gain":0.0796,"prio":1, "layers": [
+      {"src":"square","f":1047,"dur":0.09,"gain":0.7,"h":0.07,"filter":{"type":"lowpass","f":4000,"q":0.7}}
+    ] },
+    "tit_lien": { "gain":0.0867,"prio":1, "layers": [
+      {"src":"square","f":1319,"dur":0.05,"gain":0.715,"h":0.035,"filter":{"type":"lowpass","f":4500,"q":0.7},"hits":[[0,1,1],[0.12,1,1],[0.24,1,1],[0.36,1,1],[0.48,1,1],[0.6,1,1],[0.72,1,1],[0.84,1,1]]}
+    ] },
+    "tit_ngat": { "gain":0.0867,"prio":1,"duck":1, "layers": [
+      {"src":"square","f":1319,"dur":0.05,"gain":0.715,"h":0.035,"filter":{"type":"lowpass","f":4500,"q":0.7},"hits":[[0,1,1],[0.12,1,1],[0.24,1,1]]},
+      {"src":"noise","dur":0.008,"gain":4.79,"res":[[1900,9,1],[4300,12,0.7]],"at":0.38}
+    ] },
+    "so_lat": { "gain":0.62,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.07,1.1,1],[0.14,1,1],[0.21,1.1,1],[0.28,1,1]]},
+      {"src":"crackle","dur":0.3,"gain":1.08,"a":0.06,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}}
+    ] },
+    "quet": { "gain":0.178,"prio":1, "layers": [
+      {"src":"sawtooth","f":[900,1250],"dur":1.2,"gain":0.925,"a":0.2,"h":0.8,"filter":{"type":"bandpass","f":2800,"q":2}},
+      {"src":"noise","dur":1.2,"gain":0.728,"a":0.2,"h":0.8,"filter":{"type":"bandpass","f":3600,"q":1.5}}
+    ] },
+    "quet_dut": { "gain":0.205,"prio":1,"duck":0.8, "layers": [
+      {"src":"sawtooth","f":1200,"dur":0.35,"gain":1.09,"a":0.03,"h":0.31,"filter":{"type":"bandpass","f":2800,"q":2}},
+      {"src":"noise","dur":0.008,"gain":4.58,"res":[[1900,9,1],[4300,12,0.7]],"at":0.35}
+    ] },
+    "may_in": { "gain":0.308,"prio":1, "layers": [
+      {"src":"sine","f":[120,48],"dur":0.09,"gain":0.802,"hits":[[0,1,1],[0.32,1,1],[0.64,1,1],[0.96,1,1]]},
+      {"src":"noise","dur":0.16,"gain":0.945,"a":0.02,"h":0.08,"filter":{"type":"bandpass","f":1500,"q":1},"hits":[[0,1,1],[0.32,1,1],[0.64,1,1],[0.96,1,1]]},
+      {"src":"noise","dur":0.008,"gain":3.21,"res":[[1900,9,1],[4300,12,0.7]],"at":0.18,"hits":[[0,1,1],[0.32,1,1],[0.64,1,1],[0.96,1,1]]}
+    ] },
+    "in_giay": { "gain":0.604,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":3.95,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1,1],[0.075,1.07,1],[0.15,1.14,1],[0.225,1,1],[0.3,1.07,1],[0.375,1.14,1],[0.45,1,1],[0.525,1.07,1],[0.6,1.14,1],[0.675,1,1],[0.75,1.07,1],[0.825,1.14,1]]},
+      {"src":"crackle","dur":0.9,"gain":0.981,"a":0.18,"filter":{"type":"bandpass","f":2200,"q":0.8}}
+    ] },
+    "photo": { "gain":0.228,"prio":1, "layers": [
+      {"src":"sawtooth","f":[90,130],"dur":1.5,"gain":0.428,"a":0.3,"h":0.8,"filter":{"type":"lowpass","f":700,"q":2}},
+      {"src":"noise","dur":1.5,"gain":0.887,"a":0.3,"h":0.8,"filter":{"type":"bandpass","f":[700,2400],"q":1.2}},
+      {"src":"noise","dur":0.012,"gain":39.5,"res":[[300,26,1],[690,30,0.5]],"at":1.4}
+    ] },
+    "u_deu": { "gain":0.147,"prio":0, "layers": [
+      {"src":"noise","dur":0.008,"gain":3.09,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sawtooth","f":100,"dur":1.5,"gain":0.707,"a":0.3,"h":0.9,"filter":{"type":"lowpass","f":800,"q":2}},
+      {"src":"sine","f":200,"dur":1.5,"gain":0.5,"a":0.3,"h":0.9}
+    ] },
+    "con_lan": { "gain":0.303,"prio":1, "layers": [
+      {"src":"noise","dur":0.6,"gain":1.45,"a":0.05,"h":0.2,"trem":[14,0.7],"filter":{"type":"lowpass","f":[900,300],"q":0.7}},
+      {"src":"sawtooth","f":[420,300],"dur":0.25,"gain":1.4,"at":0.5,"a":0.05,"h":0.1,"filter":{"type":"bandpass","f":1400,"q":5}}
+    ] },
+    "lan": { "gain":0.3,"prio":1, "layers": [
+      {"src":"noise","dur":1.2,"gain":1.96,"a":0.2,"h":0.6,"trem":[21,0.7],"filter":{"type":"lowpass","f":520,"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":13,"res":[[420,26,1],[966,30,0.5]],"hits":[[0,0.9,1],[0.19,1,1],[0.38,1.1,1],[0.57,0.9,1],[0.76,1,1],[0.95,1.1,1]]}
+    ] },
+    "lan_dung": { "gain":0.302,"prio":1, "layers": [
+      {"src":"noise","dur":0.25,"gain":2.14,"h":0.12,"trem":[21,0.7],"filter":{"type":"lowpass","f":520,"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":22.7,"res":[[330,26,1],[759,30,0.5]],"at":0.25},
+      {"src":"sine","f":[130,52],"dur":0.1,"gain":0.801,"at":0.25}
+    ] },
+    "oc_lan": { "gain":0.346,"prio":1, "layers": [
+      {"src":"noise","dur":0.01,"gain":18.3,"res":[[2600,60,1],[3952,70,0.7],[7046,80,0.5]],"hits":[[0,1,1],[0.18,1.05,0.7],[0.3,1.1,0.5],[0.38,1.08,0.4],[0.44,1.12,0.3]]},
+      {"src":"noise","dur":0.7,"gain":0.368,"at":0.45,"h":0.3,"trem":[18,0.8],"filter":{"type":"bandpass","f":3200,"q":4}}
+    ] },
+    "ghe": { "gain":0.313,"prio":1, "layers": [
+      {"src":"sawtooth","f":[220,180],"dur":0.45,"gain":1.47,"a":0.03,"h":0.3,"trem":[33,0.9],"filter":{"type":"bandpass","f":1100,"q":2}},
+      {"src":"noise","dur":0.45,"gain":0.587,"a":0.03,"h":0.3,"filter":{"type":"bandpass","f":1800,"q":1}}
+    ] },
+    "chan_xa": { "gain":0.451,"prio":1, "layers": [
+      {"src":"noise","dur":0.05,"gain":3.76,"filter":{"type":"lowpass","f":800,"q":0.7},"hits":[[0,1,1],[0.36,0.95,0.797],[0.72,0.9,0.634],[1.08,0.85,0.505],[1.44,0.8,0.402],[1.8,0.75,0.321],[2.16,0.7,0.255]]},
+      {"src":"sine","f":[130,52],"dur":0.07,"gain":0.801,"hits":[[0,1,1],[0.36,0.97,0.797],[0.72,0.94,0.634],[1.08,0.91,0.505],[1.44,0.88,0.402],[1.8,0.85,0.321],[2.16,0.82,0.255]]}
+    ] },
+    "chan_vong": { "gain":0.3,"prio":1, "layers": [
+      {"src":"noise","dur":0.05,"gain":2.59,"filter":{"type":"lowpass","f":800,"q":0.7},"hits":[[0,1,1],[0.25,0.8,0.45],[0.5,1.05,1],[0.75,0.84,0.45]]},
+      {"src":"noise","dur":0.012,"gain":31.1,"res":[[300,26,1],[690,30,0.5]],"hits":[[0,1,1],[0.25,0.8,0.45],[0.5,1.05,1],[0.75,0.84,0.45]]}
+    ] },
+    "dem_bac": { "gain":0.329,"prio":1, "layers": [
+      {"src":"noise","dur":0.05,"gain":3.31,"filter":{"type":"lowpass","f":850,"q":0.7},"hits":[[0,1,1],[0.27,1.08,0.97],[0.54,1,0.94],[0.81,1.08,0.91],[1.08,1,0.88],[1.35,1.08,0.85],[1.62,1,0.82],[1.89,1.08,0.79],[2.16,1,0.76],[2.43,1.08,0.73],[2.7,1,0.7],[2.97,1.08,0.67],[3.24,1,0.64]]},
+      {"src":"noise","dur":0.012,"gain":38.8,"res":[[310,26,1],[713,30,0.5]],"hits":[[0,1,1],[0.27,1.08,0.97],[0.54,1,0.94],[0.81,1.08,0.91],[1.08,1,0.88],[1.35,1.08,0.85],[1.62,1,0.82],[1.89,1.08,0.79],[2.16,1,0.76],[2.43,1.08,0.73],[2.7,1,0.7],[2.97,1.08,0.67],[3.24,1,0.64]]}
+    ] },
+    "chan_len_xuong": { "gain":0.539,"prio":1, "layers": [
+      {"src":"noise","dur":0.05,"gain":2.21,"filter":{"type":"lowpass","f":850,"q":0.7},"hits":[[0,1,1],[0.26,1.07,1],[0.52,1.14,1],[0.78,1.21,1],[1.3,1.2,1],[1.56,1.13,1],[1.82,1.06,1],[2.08,0.99,1]]}
+    ] },
+    "xe_dap": { "gain":0.0979,"prio":1, "layers": [
+      {"src":"sine","f":1760,"dur":0.7,"gain":0.974,"hits":[[0,1,1],[0.12,1,0.9],[0.55,1,0.6]]},
+      {"src":"sine","f":4857.6,"dur":0.35,"gain":0.354,"hits":[[0,1,1],[0.12,1,0.9],[0.55,1,0.6]]},
+      {"src":"sine","f":9504,"dur":0.154,"gain":0.185,"hits":[[0,1,1],[0.12,1,0.9],[0.55,1,0.6]]}
+    ] },
+    "xe_dap_xa": { "gain":0.637,"prio":1, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]],"hits":[[0,1.1,1],[0.09,1.1,0.86],[0.18,1.1,0.74],[0.27,1.1,0.636],[0.36,1.1,0.547],[0.45,1.1,0.47],[0.54,1.1,0.405],[0.63,1.1,0.348],[0.72,1.1,0.299],[0.81,1.1,0.257],[0.9,1.1,0.221],[0.99,1.1,0.19],[1.08,1.1,0.164],[1.17,1.1,0.141],[1.26,1.1,0.121],[1.35,1.1,0.104]]}
+    ] },
+    "nuoc_giot": { "gain":0.253,"prio":1, "layers": [
+      {"src":"sine","f":[620,1250],"dur":0.06,"gain":1.03,"a":0.006,"hits":[[0,1,1],[0.55,0.88,0.8],[1.2,1.06,0.7]]}
+    ] },
+    "rot_nuoc": { "gain":0.246,"prio":1, "layers": [
+      {"src":"noise","dur":1.3,"gain":1.68,"a":0.15,"h":0.8,"trem":[13,0.5],"filter":{"type":"bandpass","f":[600,1700],"q":3}},
+      {"src":"sine","f":[380,760],"dur":0.05,"gain":0.6,"a":0.008,"hits":[[0,1,1],[0.1,1.17,1],[0.2,1.34,1],[0.3,1.15,1],[0.4,1.32,1],[0.5,1.49,1],[0.6,1.3,1],[0.7,1.47,1],[0.8,1.64,1],[0.9,1.45,1],[1,1.62,1],[1.1,1.79,1]]}
+    ] },
+    "giay": { "gain":0.369,"prio":1, "layers": [
+      {"src":"crackle","dur":0.4,"gain":3.89,"a":0.08,"filter":{"type":"bandpass","f":[3600,2200],"q":0.8},"trem":[9,0.6]},
+      {"src":"crackle","dur":0.25,"gain":1.26,"a":0.05,"filter":{"type":"bandpass","f":4200,"q":0.8},"at":0.35}
+    ] },
+    "giay_lat": { "gain":0.802,"prio":1, "layers": [
+      {"src":"crackle","dur":0.09,"gain":1.42,"a":0.03,"filter":{"type":"bandpass","f":[2200,4200],"q":1},"hits":[[0,0.9,1],[0.075,0.94,1],[0.15,0.98,1],[0.225,1.02,1],[0.3,1.06,1],[0.375,1.1,1],[0.45,1.14,1],[0.525,1.18,1],[0.6,1.22,1]]}
+    ] },
+    "giay_xe": { "gain":0.472,"prio":1, "layers": [
+      {"src":"crackle","dur":0.4,"gain":1.76,"h":0.28,"a":0.02,"filter":{"type":"bandpass","f":2600,"q":0.9},"hits":[[0,1,1],[0.6,1,0.8],[0.95,1,0.6]]}
+    ] },
+    "giay_gap": { "gain":0.273,"prio":1, "layers": [
+      {"src":"crackle","dur":0.18,"gain":3.11,"a":0.036,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}},
+      {"src":"noise","dur":0.28,"gain":0.956,"at":0.2,"a":0.1,"h":0.08,"filter":{"type":"bandpass","f":[2200,4200],"q":2}}
+    ] },
+    "giay_gap_don": { "gain":0.8,"prio":1, "layers": [
+      {"src":"crackle","dur":0.08,"gain":1.93,"a":0.02,"filter":{"type":"bandpass","f":3000,"q":1},"hits":[[0,0.9,1],[0.4,0.95,1],[0.7,1,1],[0.9,1.05,1],[1.04,1.1,1],[1.14,1.15,1],[1.2,1.2,1]]}
+    ] },
+    "giay_vut": { "gain":0.238,"prio":1, "layers": [
+      {"src":"crackle","dur":0.18,"gain":3.11,"a":0.036,"filter":{"type":"bandpass","f":[3200,1800],"q":0.8}},
+      {"src":"noise","dur":0.45,"gain":1.2,"a":0.2025,"filter":{"type":"bandpass","f":[900,3200],"q":1.1},"at":0.3}
+    ] },
+    "giay_rut": { "gain":0.47,"prio":1, "layers": [
+      {"src":"crackle","dur":0.5,"gain":2.03,"a":0.4,"filter":{"type":"bandpass","f":[1600,5000],"q":1}}
+    ] },
+    "giay_vo": { "gain":0.722,"prio":1, "layers": [
+      {"src":"crackle","dur":0.12,"gain":2.75,"filter":{"type":"bandpass","f":4200,"q":1.4},"hits":[[0,1,1],[0.1,1.2,0.6],[0.28,0.9,0.8]]}
+    ] },
+    "boc_giay": { "gain":0.433,"prio":1, "layers": [
+      {"src":"crackle","dur":0.7,"gain":3.63,"a":0.1,"h":0.4,"trem":[16,0.6],"filter":{"type":"bandpass","f":[900,2600],"q":1}}
+    ] },
+    "tam_giay": { "gain":0.453,"prio":1, "layers": [
+      {"src":"noise","dur":0.5,"gain":1.21,"a":0.03,"filter":{"type":"lowpass","f":[1800,250],"q":0.7}},
+      {"src":"crackle","dur":0.6,"gain":2.56,"a":0.12,"filter":{"type":"bandpass","f":[1500,3200],"q":0.8},"trem":[12,0.6]}
+    ] },
+    "but_chi": { "gain":0.363,"prio":1, "layers": [
+      {"src":"crackle","dur":0.28,"gain":1.85,"a":0.04,"h":0.12,"filter":{"type":"bandpass","f":[3600,2800],"q":1.6}}
+    ] },
+    "but_do": { "gain":0.503,"prio":1, "layers": [
+      {"src":"crackle","dur":0.13,"gain":2.23,"a":0.01,"h":0.06,"filter":{"type":"bandpass","f":2500,"q":1.2},"hits":[[0,1,1],[0.32,1,1],[0.64,1,1]]},
+      {"src":"noise","dur":0.012,"gain":11.9,"res":[[700,26,1],[1610,30,0.5]],"hits":[[0,1,1],[0.32,1,1],[0.64,1,1]]}
+    ] },
+    "but_dung": { "gain":0.358,"prio":1, "layers": [
+      {"src":"crackle","dur":0.16,"gain":1.71,"h":0.1,"a":0.01,"filter":{"type":"bandpass","f":3200,"q":1.6}},
+      {"src":"noise","dur":0.012,"gain":20.4,"res":[[1300,26,1],[2990,30,0.5]],"at":0.18}
+    ] },
+    "phan": { "gain":0.301,"prio":1, "layers": [
+      {"src":"crackle","dur":0.14,"gain":7.21,"a":0.008,"h":0.07,"res":[[2900,18,1],[4700,22,0.7],[900,6,0.3]],"hits":[[0,1,1],[0.36,1.05,1],[0.72,1,1],[1.08,1.05,1]]},
+      {"src":"noise","dur":0.012,"gain":9.47,"res":[[900,26,1],[2070,30,0.5]],"hits":[[0,1,1],[0.36,1,1],[0.72,1,1],[1.08,1,1]]}
+    ] },
+    "phan_roi": { "gain":0.319,"prio":1, "layers": [
+      {"src":"crackle","dur":0.9,"gain":0.808,"h":0.2,"a":0.05,"filter":{"type":"highpass","f":3600,"q":0.7}},
+      {"src":"noise","dur":0.012,"gain":4.08,"res":[[1500,26,1],[3450,30,0.5]],"hits":[[0.05,1,1],[0.21,1.2,0.6],[0.3,1.1,0.4]]}
+    ] },
+    "xoa_bang": { "gain":0.161,"prio":1, "layers": [
+      {"src":"noise","dur":0.26,"gain":1.7,"a":0.12,"h":0.05,"filter":{"type":"bandpass","f":[700,1300],"q":1.2},"hits":[[0,1,1],[0.34,1.15,0.9],[0.68,0.95,1]]}
+    ] },
+    "cao": { "gain":0.402,"prio":1, "layers": [
+      {"src":"crackle","dur":0.2,"gain":6.87,"a":0.008,"h":0.1,"res":[[2900,18,1],[4700,22,0.7],[900,6,0.3]],"trem":[31,0.8],"hits":[[0,0.8,1],[0.3,0.85,0.9],[0.55,0.75,1]]}
+    ] },
+    "dao": { "gain":0.253,"prio":1, "layers": [
+      {"src":"noise","dur":0.6,"gain":1.65,"a":0.1,"h":0.4,"res":[[3400,9,1],[5200,12,0.6]]},
+      {"src":"noise","dur":0.01,"gain":11.3,"res":[[2000,60,1],[3040,70,0.7],[5420,80,0.5]],"at":0.6}
+    ] },
+    "choi": { "gain":0.142,"prio":1, "layers": [
+      {"src":"noise","dur":0.22,"gain":1.11,"a":0.1,"filter":{"type":"bandpass","f":[2600,4200],"q":1},"hits":[[0,1,1],[0.3,1,1],[0.6,1,1],[0.9,1,1]]}
+    ] },
+    "ran_tran": { "gain":0.286,"prio":1, "layers": [
+      {"src":"noise","dur":0.012,"gain":73.7,"res":[[260,26,1],[598,30,0.5]],"hits":[[0,1,1],[0.05,1.3,0.6],[0.3,0.85,0.9],[0.33,1.1,0.7],[0.62,0.95,0.5]]},
+      {"src":"crackle","dur":0.6,"gain":6.35,"filter":{"type":"bandpass","f":700,"q":2}}
+    ] },
+    "keo_day": { "gain":0.183,"prio":1, "layers": [
+      {"src":"noise","dur":0.7,"gain":1.7,"a":0.2,"h":0.3,"trem":[8,0.6],"filter":{"type":"bandpass","f":[900,1500],"q":1.2}},
+      {"src":"noise","dur":0.012,"gain":11.8,"res":[[600,26,1],[1380,30,0.5]],"at":0.7}
+    ] },
+    "rut_day": { "gain":0.445,"prio":2,"duck":1.4, "layers": [
+      {"src":"noise","dur":0.008,"gain":4.41,"res":[[1900,9,1],[4300,12,0.7]]},
+      {"src":"sine","f":[90,36],"dur":0.14,"gain":0.829},
+      {"src":"noise","dur":0.6,"gain":0.105,"at":0.05,"h":0.2,"a":0.02,"filter":{"type":"bandpass","f":3000,"q":0.7}}
+    ] },
+    "tu_do": { "gain":0.256,"prio":1, "layers": [
+      {"src":"noise","dur":0.7,"gain":1.28,"a":0.1,"h":0.4,"trem":[24,0.6],"filter":{"type":"bandpass","f":[700,1500],"q":1}},
+      {"src":"noise","dur":0.012,"gain":44.7,"res":[[450,26,1],[1035,30,0.5]],"at":0.72},
+      {"src":"noise","dur":0.008,"gain":4.65,"res":[[1900,9,1],[4300,12,0.7]],"at":0.72}
+    ] }
+  },
+  "story": {
+    "cue.a.may_quet_bat": "quet",
+    "cue.a.giay_can": "giay",
+    "cue.a.may_thu_quay": "bang_quay",
+    "cue.a.but_do": "but_do",
+    "cue.a.bang_diem": "tit_lien",
+    "cue.a.bang_tat": "tit_ngat",
+    "cue.a.cao_son": "cao",
+    "cue.a.dao_cat": "dao",
+    "cue.a.den_phoi": "u_deu",
+    "cue.a.sap_lai": "sap_lai",
+    "cue.a.but_chi": "but_chi",
+    "cue.a1.dao_cat": "dao",
+    "cue.a1.o_khoa": "o_khoa",
+    "cue.a1.ngan_sap": "ngan_keo",
+    "cue.a1.giay_chia": "giay_xe",
+    "cue.a1.boc_giay": "boc_giay",
+    "cue.a1.banh_xe": "lan",
+    "cue.a1.go_hut": "go_hut",
+    "cue.a1.tuong_rong": "tuong_rong",
+    "cue.a1.tam_man": "tam_giay",
+    "cue.a1.kim_giay": "kim_nhich",
+    "cue.a1.keo_ghe": "ghe",
+    "cue.a1.sap_lai": "sap_lai",
+    "cue.a2.den_phoi": "u_deu",
+    "cue.a2.giay_vun": "giay_vo",
+    "cue.a2.cua_khep": "cua_khep",
+    "cue.a2.may_in": "may_in",
+    "cue.a2.tuong_do": "do_vach",
+    "cue.a2.tay_xuyen": "im",
+    "cue.a2.quet_vun": "choi",
+    "cue.a2.quat_say": "quat",
+    "cue.a2.xe_giay": "tam_giay",
+    "cue.a2.con_lan": "con_lan",
+    "cue.a2.kim_giay": "kim_nhich",
+    "cue.a2.photo": "photo",
+    "cue.a2.dong_dau": "dau_go",
+    "cue.a2.go_cua": "go_cua",
+    "cue.a2.sap_lai": "sap_lai",
+    "cue.b.quat_tan": "quat",
+    "cue.b.den_tu": "bat_den",
+    "cue.b.cuoi_truoc": "lop_dong",
+    "cue.b.lop_bong": "boc_giay",
+    "cue.b.tieng_tho": "hoi_bang",
+    "cue.b.go_moc": "go_ban",
+    "cue.b.hai_bang_keo": "bang_truot",
+    "cue.b.may_thu_tach": "bang_quay",
+    "cue.b.len_cot": "len_cot",
+    "cue.b.doc_bai": "bang_vong",
+    "cue.b.dien_thoai": "dien_thoai",
+    "cue.b.bang_tua": "bang_tua",
+    "cue.b.bang_quay": "bang_quay",
+    "cue.b.nuoc_giot": "nuoc_giot",
+    "cue.b.go_cua": "go_cua_hai_lan",
+    "cue.b.go_deu": "go_cua",
+    "cue.b.go_lech": "go_lech",
+    "cue.b.ro_le": "ro_le",
+    "cue.b1.kim_cong_suat": "ru_may",
+    "cue.b1.xo_ghe": "ghe",
+    "cue.b1.den_dinh": "den_nhay",
+    "cue.b1.khe_khoa": "o_khoa",
+    "cue.b1.bang_het": "rut_day",
+    "cue.b1.cua_sap": "cua_khep",
+    "cue.b1.len_song": "bat_den",
+    "cue.b1.loa_tu_keu": "nhieu",
+    "cue.b1.pin_het": "tut_dan",
+    "cue.b1.dien_thoai": "dien_thoai",
+    "cue.b1.bang_tua": "bang_tua",
+    "cue.b2.san_khau_tat": "den_tat_dan",
+    "cue.b2.robot_ra": "lan",
+    "cue.b2.bang_dem": "so_lat",
+    "cue.b2.cua_sap": "cua_khep",
+    "cue.b2.chuyen_mach": "ro_le",
+    "cue.b2.xoa_xong": "tut_dan",
+    "cue.b2.dien_thoai": "dien_thoai",
+    "cue.b2.tieng_ghe": "ghe",
+    "cue.b2.bang_tua": "bang_tua",
+    "cue.b2.dem_bac": "dem_bac",
+    "cue.c.den_sang": "den_nhay",
+    "cue.c.phan_roi": "phan_roi",
+    "cue.c.bang_nhay": "tach",
+    "cue.c.giay_truot": "giay",
+    "cue.c.gio_lua": "gio",
+    "cue.c.so_dem": "so_lat",
+    "cue.c.den_tat": "mat_tieng",
+    "cue.c.bang_tua": "bang_tua",
+    "cue.c1.oc_roi": "oc_lan",
+    "cue.c1.may_in": "in_giay",
+    "cue.c1.kim_nhich": "kim_nhich",
+    "cue.c1.phan_viet": "phan",
+    "cue.c1.bang_tua": "bang_tua",
+    "cue.c2.dong_dinh": "bua",
+    "cue.c2.cua_sap": "cua_dap",
+    "cue.c2.may_in": "in_giay",
+    "cue.c2.man_tat": "tu_do",
+    "cue.c2.tat_den": "tat_den",
+    "cue.c2.bang_tua": "bang_tua",
+    "cue.pro.quat_may": "quat",
+    "cue.pro.tin_den": "dien_thoai",
+    "cue.pro.go_ten": "bip",
+    "cue.pro.tin_don": "tin_don",
+    "cue.pro.kim_dung": "kim_dung",
+    "cue.pro.vao_ban_dung": "giay_lat",
+    "cue.pro.giay_dung_day": "giay",
+    "cue.pro.tia_quet": "quet",
+    "cue.pro.ghe_lan": "lan",
+    "cue.pro.ghe_dung": "lan_dung",
+    "cue.pro.nho_giot": "nuoc_giot",
+    "cue.pro.cua_mo": "cua_mo",
+    "cue.pro.cua_bat": "cua_dap",
+    "cue.pro.tran_ken": "ran_tran",
+    "cue.pro.chan_vong": "chan_vong",
+    "cue.pro.cuoi_truoc": "lop_dong",
+    "cue.pro.cuoi_cham": "bang_meo",
+    "cue.pro.giay_can": "giay",
+    "cue.pro.den_tuyp": "den_nhay",
+    "cue.pro.mat_tieng": "mat_tieng",
+    "cue.pro.xoa_bang": "xoa_bang",
+    "cue.pro.xe_dap": "xe_dap",
+    "cue.pro.xuyen_qua": "nhieu",
+    "cue.pro.muc_dong": "but_dung",
+    "cue.pro.dat_xe": "xe_dap_xa",
+    "cue.pro.gap_giay": "giay_gap",
+    "cue.pro.tia_dut": "quet_dut",
+    "cue.pro.giay_chia_doi": "giay_gap_don",
+    "cue.pro.giay_rut": "giay_rut",
+    "cue.pro.khoi_dong": "khoi_dong",
+    "cue.pro.cau_dao": "cau_dao",
+    "cue.pro.vac_nguon": "keo_day",
+    "cue.pro.rot_tra": "rot_nuoc",
+    "cue.pro.may_bay_giay": "giay_vut",
+    "cue.pro.dem_bac": "chan_len_xuong"
+  }
+}

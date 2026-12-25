@@ -1,0 +1,27 @@
+{
+  "_note": "Chiêu và vật của Quyên (Nhà Khép). Bóng diễn lại dùng đúng khung của đòn đã ghi. Số cân bằng bằng AI vs AI, chưa đo với người chơi thật. Bản trong phòng truyện suy ra ở src/sim/rival.ts.",
+  "moves": {
+    "move.quyen.attack": { "kind": "normal", "startup": 6, "active": 3, "recovery": 10, "next": "move.quyen.attack2", "motion": [{ "at": 4, "vx": 1.8 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 8, 29, 16], "damage": 34, "hitstun": 17, "kb": [1.1, 0], "hitstop": 3, "poise": 8, "energy": 4 }] },
+    "move.quyen.attack2": { "kind": "normal", "startup": 6, "active": 3, "recovery": 12, "next": "move.quyen.attack3", "motion": [{ "at": 4, "vx": 1.8 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 6, 32, 18], "damage": 38, "hitstun": 20, "kb": [1.1, 0], "hitstop": 3, "poise": 8, "energy": 4 }] },
+    "move.quyen.attack3": { "kind": "normal", "startup": 10, "active": 4, "recovery": 17, "motion": [{ "at": 7, "vx": 2.4 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 4, 37, 28], "damage": 60, "hitstun": 25, "kb": [2, 3.4], "hitstop": 5, "poise": 16, "energy": 7 }] },
+    "move.quyen.air": { "kind": "air", "startup": 6, "active": 4, "recovery": 9, "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [-4, -6, 32, 25], "damage": 38, "hitstun": 18, "kb": [1.4, 0.8], "hitstop": 3, "energy": 4 }] },
+    "move.quyen.skill1": { "kind": "skill", "startup": 7, "active": 2, "recovery": 10, "cooldown": 260, "special": "quyen.replay", "params": { "scale": 0.8 }, "cue": "cue.sim.echo", "hits": [],
+      "cancel": [{ "into": "tag", "from": "active", "on": "always" }, { "into": "skill", "from": "recovery", "on": "always" }, { "into": "normal", "from": "recovery", "on": "always" }, { "into": "dodge", "from": "recovery", "on": "always" }] },
+    "move.quyen.skill2": { "kind": "skill", "startup": 3, "active": 20, "recovery": 16, "cooldown": 300, "groundOnly": true, "cue": "cue.sim.stance", "hits": [], "cancel": [] },
+    "move.quyen.recite": { "kind": "counter", "startup": 3, "active": 2, "recovery": 14, "inv": [0, 8], "special": "quyen.recite", "params": { "scale": 1.1 }, "cue": "cue.sim.counter", "hits": [],
+      "cancel": [{ "into": "skill", "from": "recovery", "on": "always" }, { "into": "normal", "from": "recovery", "on": "always" }] },
+    "move.quyen.ultimate": { "kind": "ultimate", "startup": 18, "active": 40, "recovery": 22, "inv": [0, 20], "special": "quyen.ultimate", "params": { "base": 0.8, "perTape": 0.08, "gap": 6, "scale": 0.5 }, "cue": "cue.sim.ultimate",
+      "hits": [
+        { "at": 0, "len": 4, "box": [-70, 0, 140, 60], "damage": 45, "hitstun": 30, "kb": [0, 2.2], "pull": 0.8, "energy": 0, "chip": 0.2 },
+        { "at": 16, "len": 4, "box": [-70, 0, 140, 60], "damage": 45, "hitstun": 30, "kb": [0, 2.2], "pull": 0.8, "energy": 0, "chip": 0.2 },
+        { "at": 34, "len": 5, "box": [-70, 0, 140, 70], "damage": 95, "hitstun": 32, "kb": [3, 5], "hitstop": 9, "poise": 34, "energy": 0, "chip": 0.2 }] },
+    "move.quyen.assist": { "kind": "assist", "startup": 8, "active": 2, "recovery": 16, "special": "quyen.assist", "params": { "ahead": 14, "scale": 0.85 }, "cue": "cue.sim.echo", "hits": [] }
+  },
+  "objects": {
+    "obj.quyen_image": { "kind": "projectile", "colorKey": "c.quyen", "w": 14, "h": 29, "life": 360, "ghost": true, "tags": [] }
+  }
+}

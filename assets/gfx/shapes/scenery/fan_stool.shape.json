@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "key": "scenery/fan_stool",
+  "note": "Quạt bàn cũ đặt trên ghế nhựa, lồng sắt tròn, dây điện thả xuống.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","m3":"c.scene.wood:2","p1":"c.prop.a.to_goc:0","g0":"c.scene.pane:0","gr2":"theme.hamic.accent","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"poly","c":"rd","p":[21,87,43,87,45,104,41,104,39,92,25,92,23,104,19,104]},
+    {"t":"rect","c":"p1","x":21,"y":87,"w":22,"h":1},
+    {"t":"rect","c":"w0","x":24,"y":97,"w":16,"h":2},
+    {"t":"rect","c":"m1","x":26,"y":83,"w":12,"h":4},
+    {"t":"rect","c":"m2","x":26,"y":83,"w":12,"h":1},
+    {"t":"rect","c":"m1","x":31,"y":76,"w":3,"h":8},
+    {"t":"ellipse","c":"m1","x":32,"y":68,"rx":11,"ry":11},
+    {"t":"ellipse","c":"g0","x":32,"y":68,"rx":9.6,"ry":9.6},
+    {"t":"ellipse","c":"gr2","x":32,"y":62,"rx":4,"ry":3.4},
+    {"t":"ellipse","c":"m3","x":31,"y":61,"rx":2,"ry":1.4},
+    {"t":"ellipse","c":"gr2","x":37,"y":71,"rx":4,"ry":3.4},
+    {"t":"ellipse","c":"m3","x":36,"y":70,"rx":2,"ry":1.4},
+    {"t":"ellipse","c":"gr2","x":27,"y":71,"rx":4,"ry":3.4},
+    {"t":"ellipse","c":"m3","x":26,"y":70,"rx":2,"ry":1.4},
+    {"t":"ellipse","c":"m2","x":32,"y":68,"rx":11,"ry":11,"line":1},
+    {"t":"ellipse","c":"m2","x":32,"y":68,"rx":6,"ry":6,"line":1},
+    {"t":"ellipse","c":"m3","x":32,"y":68,"rx":2,"ry":2},
+    {"t":"line","c":"m0","p":[38,85,46,90,47,102,53,103]}
+  ]
+}

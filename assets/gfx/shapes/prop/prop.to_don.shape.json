@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "key": "prop/prop.to_don",
+  "note": "Đơn điền gần kín trên bìa kẹp: một ô bôi đen, một ô giá để trống.",
+  "render": "strip",
+  "size": [30,34],
+  "anchor": [15,32],
+  "outline": true,
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","p1":"c.prop.tem_khep:0","p0":"c.prop.tem_khep:1","pl":"c.prop.tem_khep:2"},
+  "shapes": [
+    {"t":"rect","c":"p0","x":3,"y":4,"w":24,"h":28},
+    {"t":"rect","c":"p1","x":3,"y":4,"w":23,"h":27},
+    {"t":"rect","c":"pd","x":5,"y":7,"w":20,"h":24},
+    {"t":"rect","c":"pa","x":5,"y":7,"w":19,"h":23},
+    {"t":"rect","c":"pw","x":5,"y":7,"w":19,"h":1},
+    {"t":"rect","c":"s0","x":10,"y":2,"w":10,"h":5},
+    {"t":"rect","c":"s2","x":10,"y":2,"w":10,"h":1},
+    {"t":"rect","c":"s1","x":11,"y":4,"w":8,"h":2},
+    {"t":"rect","c":"p0","x":17,"y":9,"w":2,"h":1},
+    {"t":"rect","c":"pl","x":17,"y":10,"w":2,"h":5},
+    {"t":"rect","c":"p0","x":19,"y":9,"w":2,"h":3},
+    {"t":"rect","c":"pl","x":19,"y":12,"w":2,"h":3},
+    {"t":"rect","c":"p0","x":21,"y":9,"w":2,"h":5},
+    {"t":"rect","c":"pl","x":21,"y":14,"w":2,"h":1},
+    {"t":"rect","c":"pk","x":7,"y":10,"w":8,"h":1},
+    {"t":"rect","c":"pk","x":7,"y":12,"w":6,"h":1},
+    {"t":"rect","c":"ink","x":7,"y":16,"w":15,"h":4},
+    {"t":"rect","c":"pk","x":7,"y":22,"w":15,"h":1},
+    {"t":"rect","c":"p0","x":7,"y":24,"w":15,"h":6},
+    {"t":"rect","c":"pw","x":8,"y":25,"w":13,"h":4}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "key": "prop/prop.loa",
+  "note": "Thùng loa gỗ, màng lớn, màng nhỏ, bốn ốc.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","wk":"c.scene.t5_wood:1","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":5,"y":6,"w":22,"h":26},
+    {"t":"rect","c":"w1","x":5,"y":6,"w":20,"h":25},
+    {"t":"rect","c":"w2","x":5,"y":6,"w":22,"h":1},
+    {"t":"rect","c":"wk","x":7,"y":8,"w":17,"h":22},
+    {"t":"ellipse","c":"s0","x":15.5,"y":23,"rx":7.4,"ry":7.4},
+    {"t":"ellipse","c":"sk","x":15.5,"y":23,"rx":6.4,"ry":6.4},
+    {"t":"ellipse","c":"s0","x":15.5,"y":23,"rx":4.2,"ry":4.2,"line":1},
+    {"t":"ellipse","c":"s1","x":15.5,"y":23,"rx":2.2,"ry":2.2},
+    {"t":"rect","c":"s2","x":14,"y":21,"w":1,"h":1},
+    {"t":"ellipse","c":"s0","x":15.5,"y":12,"rx":3.6,"ry":3.6},
+    {"t":"ellipse","c":"ink","x":15.5,"y":12,"rx":2.4,"ry":2.4},
+    {"t":"rect","c":"s2","x":15,"y":11,"w":1,"h":1},
+    {"t":"rect","c":"y0","x":8,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"y0","x":22,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"y0","x":8,"y":28,"w":1,"h":1},
+    {"t":"rect","c":"y0","x":22,"y":28,"w":1,"h":1}
+  ]
+}

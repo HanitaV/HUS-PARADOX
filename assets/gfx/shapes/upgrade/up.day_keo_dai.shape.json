@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "upgrade/up.day_keo_dai",
+  "note": "Cuộn dây điện, phích cắm hai chấu thò ra.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"s2":"c.scene.metal:2","s0":"c.scene.glass:1","sk":"c.scene.metal:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","r0":"c.paradox:1","y1":"c.son:2","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"ellipse","c":"r0","x":10,"y":12.5,"rx":8.5,"ry":8,"line":3},
+    {"t":"ellipse","c":"r1","x":9.5,"y":12,"rx":8.5,"ry":8,"line":2},
+    {"t":"ellipse","c":"r0","x":10,"y":12.5,"rx":4.5,"ry":4,"line":2},
+    {"t":"ellipse","c":"r2","x":9.5,"y":12,"rx":6,"ry":5.5,"line":1},
+    {"t":"line","c":"r1","p":[15,17,17,20],"w":2},
+    {"t":"poly","c":"sk","p":[15,17,19,16,21,20,17,22]},
+    {"t":"poly","c":"s0","p":[15,17,18,16,19,18,16,19]},
+    {"t":"line","c":"s2","p":[20,18,22,17]},
+    {"t":"line","c":"s2","p":[21,20,23,19]},
+    {"t":"rect","c":"y1","x":8,"y":3,"w":3,"h":4},
+    {"t":"rect","c":"y0","x":10,"y":3,"w":1,"h":4}
+  ]
+}

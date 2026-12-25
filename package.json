@@ -1,0 +1,41 @@
+{
+  "name": "hus-paradox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:content": "tsx tools/check-content.ts",
+    "check:strings": "tsx tools/check-strings.ts",
+    "check:zones": "tsx tools/check-zones.ts",
+    "check:assets": "tsx tools/check-assets.ts",
+    "gfx:inventory": "tsx tools/gfx/inventory.ts",
+    "gfx:manifest": "tsx tools/gfx/build-manifest.ts",
+    "gfx:export": "tsx tools/gfx/export-png.ts",
+    "gfx:gen": "tsx tools/gfx/gen.ts",
+    "gfx:atlas": "tsx tools/gfx/review/run.ts atlas",
+    "gfx:maps": "tsx tools/gfx/review/run.ts maps",
+    "gfx:sample": "tsx tools/gfx/make-samples.ts",
+    "measure:skills": "tsx tools/measure-skills.ts",
+    "report:clb": "tsx tools/build-club-report.ts",
+    "report:docx": "tsx tools/build-club-docx.ts",
+    "check": "npm run typecheck && npm run check:strings && npm run check:content && npm run check:zones && npm run test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  }
+}

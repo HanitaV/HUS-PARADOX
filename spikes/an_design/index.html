@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>An — bản thử thiết kế bằng mã</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --ink:#141a33; --paper:#f3ead7; --blue:#d8392b; --red:#e2533a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0f1428; color:#e9e4d6; font:15px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width:1080px; margin:0 auto; padding:28px 20px 60px; }
+  h1 { font-size:22px; margin:0 0 4px; letter-spacing:.02em; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.14em; color:#9aa6d6; margin:34px 0 10px; }
+  p { margin:0 0 10px; color:#c5c9dc; max-width:70ch; }
+  canvas { image-rendering: pixelated; image-rendering: crisp-edges; display:block; width:100%; height:auto; }
+  .scene canvas { width:960px; max-width:none; }
+  .hero { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+  .card { border-radius:10px; padding:14px; }
+  .dark { background:#182045; }
+  .light { background:var(--paper); color:var(--ink); }
+  .row { display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; }
+  .lab { font-size:12px; letter-spacing:.08em; text-transform:uppercase; opacity:.75; margin-top:8px; }
+  .sw { display:flex; gap:8px; flex-wrap:wrap; }
+  .sw div { width:92px; border-radius:8px; overflow:hidden; background:#182045; font-size:11px; }
+  .sw i { display:block; height:38px; }
+  .sw span { display:block; padding:5px 7px; color:#c5c9dc; }
+  .scene { background:#182045; border-radius:10px; padding:14px; overflow:auto; }
+  ul { margin:0; padding-left:18px; color:#c5c9dc; max-width:72ch; }
+  li { margin:3px 0; }
+  @media (max-width:760px){ .hero{grid-template-columns:1fr} .row{grid-template-columns:1fr 1fr} }
+</style>
+</head>
+<body>
+<main>
+  <h1>An — bản thử thiết kế, vẽ hoàn toàn bằng mã</h1>
+  <p>Không có tệp ảnh nào. Mỗi khung hình được dựng từ các bộ phận pixel rồi tự viền mực. Cỡ thật trong game là ô 64×56 trên màn 480×270; các ô dưới đây chỉ phóng to nguyên lần.</p>
+
+  <div class="hero">
+    <div class="card dark"><canvas id="heroD" width="640" height="560"></canvas><div class="lab">Đứng chờ · nền tối</div></div>
+    <div class="card light"><canvas id="heroL" width="640" height="560"></canvas><div class="lab">Chạy · nền giấy</div></div>
+  </div>
+
+  <h2>Bốn hoạt ảnh</h2>
+  <div class="row">
+    <div class="card dark"><canvas id="a0" width="256" height="224"></canvas><div class="lab">Đứng chờ</div></div>
+    <div class="card dark"><canvas id="a1" width="256" height="224"></canvas><div class="lab">Chạy</div></div>
+    <div class="card dark"><canvas id="a2" width="256" height="224"></canvas><div class="lab">Đòn thước · 10 / 4 / 16 tick</div></div>
+    <div class="card dark"><canvas id="a3" width="256" height="224"></canvas><div class="lab">Lướt · dư ảnh</div></div>
+  </div>
+
+  <h2>Trong cảnh, cỡ thật ×2</h2>
+  <div class="scene"><canvas id="scene" width="960" height="320"></canvas></div>
+
+  <h2>Bóng dáng và bảng màu</h2>
+  <div class="row">
+    <div class="card light"><canvas id="sil" width="256" height="224"></canvas><div class="lab">Bóng đen: vẫn nhận ra</div></div>
+    <div class="card dark" style="grid-column: span 3">
+      <div class="sw" id="sw"></div>
+    </div>
+  </div>
+
+  <h2>Ý đồ</h2>
+  <ul>
+    <li><b>Dải giấy can</b> quàng cổ, gấp khúc từng đoạn: mô-típ nếp gấp của truyện, và là thứ chuyển động trễ nhịp theo người.</li>
+    <li><b>Bút chì vàng</b> cài sau tai, <b>tai nghe</b> quanh cổ (bản thu), <b>thước thép</b> là vũ khí. Ba vật đều thuộc phòng CLB.</li>
+    <li>Áo khoác CLB <b>đỏ, lấy theo màu nhận diện của HAMIC</b>; nhấn bằng kem và một điểm vàng ở bút chì. Không vẽ logo lên người.</li>
+    <li>Trên nền tối, mép trên của hình có một đường viền sáng 1 px để không chìm vào nền.</li>
+    <li>Tóc bob cắt ngang: bóng đầu khác hẳn ba đồng đội dù chỉ còn hình đen.</li>
+  </ul>
+</main>
+<script>
+(() => {
+  const C = {
+    ink:'#0b0e1f', hair:'#4a2530', hairHi:'#8a4638', skin:'#f6d2ae', skinSh:'#dba380', blush:'#ee8f7c', eye:'#2a1420', eyeHi:'#7a3b32',
+    jacket:'#d8392b', jacketSh:'#a02318', jacketHi:'#f4705a', shirt:'#fbf6ea', hem:'#f3ead7',
+    skirt:'#34407e', skirtHi:'#5c6cc0', tights:'#fbf6ea', sockSh:'#cfc7b4', shoe:'#d8392b', red:'#f2b63c', redSh:'#b8801c',
+    paper:'#f3ead7', paperSh:'#d8cbb0', steel:'#e6ecf3', steelSh:'#8e9bb3', phone:'#1b2147'
+  };
+  const W = 64, H = 56, OX = 30, GY = 52;
+  const off = document.createElement('canvas'); off.width = W; off.height = H;
+  const g = off.getContext('2d', { willReadFrequently: true });
+  const R = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), w, h); };
+  const L = (x0, y0, x1, y1, c, th = 1) => {
+    x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
+    const dx = Math.abs(x1 - x0), dy = Math.abs(y1 - y0), sx = x0 < x1 ? 1 : -1, sy = y0 < y1 ? 1 : -1;
+    let e = dx - dy;
+    for (;;) { R(x0, y0, th, th, c); if (x0 === x1 && y0 === y1) break; const e2 = 2 * e; if (e2 > -dy) { e -= dy; x0 += sx; } if (e2 < dx) { e += dx; y0 += sy; } }
+  };
+
+  /** Dựng một khung của An (nhìn sang phải) vào `off`. */
+  function drawAn(p) {
+    g.clearRect(0, 0, W, H);
+    const by = p.by | 0, lean = p.lean | 0, t = p.t;
+    const hipY = 40 + by, hipX = OX + Math.round(lean * 0.4);
+    const tx = OX - 4 + lean, ty = hipY - 13;       // thân áo: 8×9
+    const hx = tx - 1 + (lean > 1 ? 1 : 0), hy = ty - 12; // đầu: 12×11
+    const shF = { x: tx + 6, y: ty + 2 }, shB = { x: tx + 1, y: ty + 2 };
+    const hand = (s, a, len = 7) => ({ x: s.x + Math.sin(a) * len, y: s.y + Math.cos(a) * len });
+    const hF = hand(shF, p.af), hB = hand(shB, p.ab);
+
+    // tay sau
+    L(shB.x, shB.y, hB.x, hB.y, C.jacketSh, 2); R(hB.x, hB.y, 2, 2, C.skinSh);
+
+    // dải giấy can: buộc ở cổ, bay ra sau, mỗi đoạn một nếp gấp
+    const stream = p.stream || 0;
+    let sx = tx, sy = ty + 1;
+    for (let i = 0; i < 8; i++) {
+      const wav = Math.sin(t * 0.21 - i * 0.85);
+      const nx = sx - 2 - stream * 0.6;
+      const ny = sy + (1 - stream) * 1.35 + wav * (0.5 + stream * 0.9) + (stream ? -0.15 * i : 0);
+      L(sx, sy, nx, ny, i % 2 ? C.paperSh : C.paper, 2);
+      sx = nx; sy = ny;
+    }
+
+    // chân sau, chân trước
+    const leg = (hx0, f, c) => {
+      const fx = hx0 + f.x, fy = GY - 2 - f.y;
+      const kx = (hx0 + fx) / 2 + (f.k || 0), ky = (hipY + fy) / 2;
+      L(hx0, hipY, kx, ky, c === C.tights ? C.skin : C.skinSh, 2); L(kx, ky, fx, fy, c, 2);
+      R(fx - 1, fy + 1, 4, 2, C.shoe); R(fx - 1, fy + 2, 4, 1, C.shirt); R(fx + 2, fy + 1, 1, 1, C.jacketHi);
+    };
+    leg(hipX - 3, p.bl, C.sockSh);
+    leg(hipX, p.fl, C.tights);
+
+    // váy xếp ly
+    const sway = p.sway | 0;
+    [[7, 0], [8, 0], [9, 0], [10, -sway], [10, -sway]].forEach(([w, sh], i) => {
+      const x0 = hipX - 4 - (i > 1 ? 1 : 0) + sh;
+      R(x0, hipY - 4 + i, w, 1, C.skirt);
+      if (i > 0) for (let k = 2; k < w; k += 3) R(x0 + k, hipY - 4 + i, 1, 1, C.skirtHi);
+      if (i === 4) R(x0, hipY - 4 + i, w, 1, C.skirtHi);
+    });
+
+    // thân: áo khoác CLB, nẹp trắng, gấu kem
+    R(tx, ty, 8, 9, C.jacket); R(tx, ty, 2, 9, C.jacketSh); R(tx + 5, ty, 1, 7, C.jacketHi);
+    R(tx + 6, ty, 1, 8, C.shirt); R(tx, ty + 8, 8, 1, C.hem); R(tx + 3, ty + 5, 2, 1, C.jacketSh);
+    R(tx + 7, ty + 1, 1, 6, C.jacketSh);
+
+    // tai nghe quanh cổ + nút buộc dải giấy
+    R(tx + 1, ty - 1, 6, 1, C.phone); R(tx, ty - 1, 1, 2, C.shirt); R(tx + 7, ty - 1, 1, 2, C.shirt);
+    R(tx, ty, 2, 2, C.paper);
+
+    // đầu
+    R(hx + 2, hy + 2, 9, 8, C.skin); R(hx + 3, hy + 10, 7, 1, C.skin); 
+    R(hx + 3, hy + 10, 2, 1, C.skinSh);
+    const blink = p.blink;
+    R(hx + 6, hy + 5 + (blink ? 1 : 0), 1, blink ? 1 : 2, C.ink);
+    R(hx + 9, hy + 5 + (blink ? 1 : 0), 1, blink ? 1 : 2, C.ink);
+    R(hx + 5, hy + 4, 2, 1, C.skinSh); R(hx + 8, hy + 4, 2, 1, C.skinSh);
+    R(hx + 11, hy + 6, 1, 2, C.skin);
+    g.clearRect(hx + 10, hy + 9, 1, 1); g.clearRect(hx + 2, hy + 9, 1, 1);
+    if (!blink) { R(hx + 6, hy + 5, 1, 2, C.eye); R(hx + 9, hy + 5, 1, 2, C.eye); R(hx + 6, hy + 5, 1, 1, C.eyeHi); R(hx + 9, hy + 5, 1, 1, C.eyeHi); R(hx + 5, hy + 5, 1, 1, C.shirt); }
+    R(hx + 4, hy + 7, 2, 1, C.blush); R(hx + 10, hy + 7, 1, 1, C.blush);
+    if (p.mouth) R(hx + 9, hy + 9, 1, 1, C.redSh);
+
+    // tóc bob
+    const hs = p.hair | 0;
+    R(hx + 1, hy, 10, 3, C.hair); R(hx + 2, hy - 1, 8, 1, C.hair); R(hx, hy + 1, 1, 2, C.hair); R(hx + 11, hy + 1, 1, 3, C.hair);
+    R(hx + 4, hy + 3, 7, 1, C.hair); R(hx + 7, hy + 4, 1, 1, C.hair); R(hx + 10, hy + 4, 2, 1, C.hair);
+    R(hx + 11, hy + 4, 1, 3, C.hair);
+    R(hx - 1 - hs, hy + 2, 4, 8, C.hair); R(hx - hs, hy + 10, 3, 1, C.hair); R(hx - 2 - hs * 2, hy + 8, 1, 2, C.hair);
+    R(hx + 3, hy + 1, 4, 1, C.hairHi); R(hx + 8, hy + 1, 1, 1, C.hairHi); R(hx - hs, hy + 5, 1, 3, C.hairHi);
+    // bút chì đỏ cài sau tai
+    L(hx + 3, hy + 2, hx - 1, hy - 2, C.red, 1); R(hx - 2, hy - 3, 1, 1, C.paper); R(hx + 3, hy + 2, 1, 1, C.redSh);
+
+    // tay trước + băng tay + thước thép
+    L(shF.x, shF.y, hF.x, hF.y, C.jacket, 2);
+    R((shF.x + hF.x) / 2, (shF.y + hF.y) / 2, 2, 2, C.shirt);
+    const rx = hF.x + Math.cos(p.r) * 16, ry = hF.y + Math.sin(p.r) * 16;
+    L(hF.x - Math.cos(p.r) * 2, hF.y - Math.sin(p.r) * 2, rx, ry, C.steelSh, 2);
+    L(hF.x, hF.y, rx, ry, C.steel, 1);
+    for (let k = 3; k < 16; k += 3) R(hF.x + Math.cos(p.r) * k, hF.y + Math.sin(p.r) * k + (Math.abs(Math.cos(p.r)) > 0.5 ? 1 : 0), 1, 1, C.ink);
+    R(hF.x, hF.y, 2, 2, C.skin);
+
+    outline();
+    return { shF, hF, rx, ry };
+  }
+
+  /** Viền mực 1 px quanh mặt nạ alpha. */
+  function outline() {
+    const im = g.getImageData(0, 0, W, H), d = im.data, a = new Uint8Array(W * H);
+    for (let i = 0; i < W * H; i++) a[i] = d[i * 4 + 3] > 0 ? 1 : 0;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x; if (a[i]) continue;
+      if ((x > 0 && a[i - 1]) || (x < W - 1 && a[i + 1]) || (y > 0 && a[i - W]) || (y < H - 1 && a[i + W])) {
+        d[i * 4] = 0x0b; d[i * 4 + 1] = 0x0e; d[i * 4 + 2] = 0x1f; d[i * 4 + 3] = 255;
+      }
+    }
+    if (RIM) for (let y = 1; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = y * W + x, up = i - W;
+      if (a[i] && !a[up]) { d[up * 4] = 0x5c; d[up * 4 + 1] = 0x6c; d[up * 4 + 2] = 0xc0; d[up * 4 + 3] = 255; }
+    }
+    g.putImageData(im, 0, 0);
+  }
+  let RIM = false;
+
+  const tint = document.createElement('canvas'); tint.width = W; tint.height = H;
+  const tg = tint.getContext('2d');
+  function ghost(color) { tg.clearRect(0, 0, W, H); tg.globalCompositeOperation = 'source-over'; tg.drawImage(off, 0, 0); tg.globalCompositeOperation = 'source-in'; tg.fillStyle = color; tg.fillRect(0, 0, W, H); return tint; }
+
+  // ---- tư thế theo tick (60 Hz), lượng tử về ~15 khung/giây cho ra chất pixel
+  const q = (t, n) => Math.floor(t / n) * n;
+  const lerp = (a, b, k) => a + (b - a) * Math.max(0, Math.min(1, k));
+  const ease = k => 1 - (1 - k) * (1 - k);
+  const ST = { x: 0, y: 0 };
+
+  function idle(t) {
+    const s = Math.sin(q(t, 6) / 96 * Math.PI * 2);
+    return { t, by: s > 0.25 ? 1 : 0, lean: 0, fl: { x: 2, y: 0 }, bl: { x: -1, y: 0 }, af: 0.25 + s * 0.05, ab: -0.2, r: 1.15,
+      stream: 0, hair: 0, sway: 0, blink: (t % 210) < 7 };
+  }
+  function run(t) {
+    const k = Math.floor(t / 4) % 8, ph = k / 8 * Math.PI * 2, s = Math.sin(ph), c = Math.cos(ph);
+    return { t, by: [1, -1, -2, -1][k % 4], lean: k % 4 === 0 ? 3 : 2, dust: k % 4 === 0, hairUp: k % 4 === 3 || k % 4 === 0,
+      fl: { x: Math.round(6 * s), y: Math.max(0, Math.round(3 * c)), k: 1 }, bl: { x: Math.round(-6 * s), y: Math.max(0, Math.round(-3 * c)), k: 1 },
+      af: -1.25 * s - 0.2, ab: 1.25 * s, r: 2.75 + s * 0.18, stream: 1, hair: (k % 4 === 1) ? 2 : 1, sway: (k % 4 < 2) ? 2 : 1, blink: false };
+  }
+  function attack(t) {
+    const u = t % 70;
+    if (u < 10) { const k = ease(u / 10); return { t, by: 0, lean: Math.round(lerp(0, -2, k)), fl: { x: 1, y: 0 }, bl: { x: -2, y: 0 }, af: lerp(0.25, -2.5, k), ab: lerp(-0.2, 0.7, k), r: lerp(1.15, -2.3, k), stream: 0.3, hair: 0, sway: 0 }; }
+    if (u < 14) { const k = (u - 10) / 3; return { t, by: 1, lean: 3, fl: { x: 5, y: 0 }, bl: { x: -4, y: 0 }, af: lerp(0.4, 1.75, k), ab: -1.1, r: lerp(-1.2, 0.75, k), stream: 1, hair: 1, sway: 1, mouth: true, slash: k }; }
+    if (u < 30) { const k = ease((u - 14) / 16); return { t, by: k < 0.5 ? 1 : 0, lean: Math.round(lerp(3, 0, k)), fl: { x: Math.round(lerp(5, 2, k)), y: 0 }, bl: { x: Math.round(lerp(-4, -1, k)), y: 0 }, af: lerp(1.75, 0.25, k), ab: lerp(-1.1, -0.2, k), r: lerp(0.75, 1.15, k), stream: lerp(1, 0, k), hair: k < 0.4 ? 1 : 0, sway: 0, fade: 1 - k }; }
+    return idle(t);
+  }
+  function dash(t) {
+    const u = t % 64;
+    if (u < 14) return { t, by: 2, lean: 4, fl: { x: 7, y: 0, k: 1 }, bl: { x: -7, y: 1, k: -1 }, af: -1.9, ab: -1.5, r: 3.0, stream: 1, hair: 1, sway: 1, ghosts: 3, mouth: false };
+    if (u < 22) { const k = (u - 14) / 8; return { t, by: Math.round(lerp(2, 0, k)), lean: Math.round(lerp(4, 0, k)), fl: { x: Math.round(lerp(7, 2, k)), y: 0 }, bl: { x: Math.round(lerp(-7, -1, k)), y: 0 }, af: lerp(-1.9, 0.25, k), ab: lerp(-1.5, -0.2, k), r: lerp(3.0, 1.15, k), stream: 1 - k, hair: 0, sway: 0, ghosts: k < 0.5 ? 1 : 0 }; }
+    return idle(t);
+  }
+
+  /** Vẽ một ô 64×56 lên canvas đích với hệ số phóng nguyên. */
+  function blit(ctx, pose, dx, dy, s, flip, sil) {
+    const info = drawAn(pose);
+    ctx.imageSmoothingEnabled = false;
+    const put = (img, ox, alpha) => {
+      ctx.globalAlpha = alpha;
+      if (flip) { ctx.save(); ctx.translate(dx + W * s, dy); ctx.scale(-1, 1); ctx.drawImage(img, -ox * s, 0, W * s, H * s); ctx.restore(); }
+      else ctx.drawImage(img, dx + ox * s, dy, W * s, H * s);
+      ctx.globalAlpha = 1;
+    };
+    if (sil) { put(ghost('#0b0e1f'), 0, 1); return; }
+    for (let i = pose.ghosts | 0; i > 0; i--) put(ghost('#f4705a'), -i * 6, 0.08 + 0.07 * (4 - i));
+    put(off, 0, 1);
+    if (pose.slash !== undefined || pose.fade) {
+      const a = pose.slash !== undefined ? 1 : pose.fade * 0.6;
+      const cx = info.shF.x, cy = info.shF.y;
+      const px = (x, y, c, al) => { ctx.globalAlpha = al * a; ctx.fillStyle = c; const X = flip ? dx + (W - 1 - Math.round(x)) * s : dx + Math.round(x) * s; ctx.fillRect(X, dy + Math.round(y) * s, s, s); };
+      for (let k = 0; k <= 26; k++) {
+        const ang = -1.55 + k / 26 * 2.5, fall = k / 26;
+        px(cx + Math.cos(ang) * 22, cy + Math.sin(ang) * 21, C.jacketHi, 0.25 + fall * 0.7);
+        px(cx + Math.cos(ang) * 21, cy + Math.sin(ang) * 20, C.shirt, 0.2 + fall * 0.8);
+        if (k > 9) px(cx + Math.cos(ang) * 20, cy + Math.sin(ang) * 19, C.shirt, fall * 0.9);
+        if (k > 18) px(cx + Math.cos(ang) * 19, cy + Math.sin(ang) * 18, C.paper, fall * 0.7);
+      }
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  const ctxOf = id => document.getElementById(id).getContext('2d');
+  const shadow = (ctx, dx, dy, s, w = 16) => { ctx.fillStyle = 'rgba(10,14,32,.35)'; ctx.fillRect(dx + (OX - w / 2) * s, dy + (GY + 1) * s, w * s, s); ctx.fillRect(dx + (OX - w / 2 + 2) * s, dy + (GY + 2) * s, (w - 4) * s, s); };
+  const cells = [['a0', idle], ['a1', run], ['a2', attack], ['a3', dash]];
+
+  // bảng màu
+  [['Mực viền', C.ink], ['Đỏ HAMIC', C.jacket], ['Đỏ sáng', C.jacketHi], ['Giấy can', C.paper], ['Vàng bút chì', C.red], ['Tóc', C.hair], ['Váy', C.skirt], ['Thép thước', C.steel]]
+    .forEach(([n, c]) => { const d = document.createElement('div'); d.innerHTML = `<i style="background:${c}"></i><span>${n}<br>${c}</span>`; document.getElementById('sw').appendChild(d); });
+
+  // cảnh mẫu: kệ lưu trữ, sàn, hai địch giả
+  const sc = ctxOf('scene');
+  function scene(t) {
+    const s = 2, w = 480, h = 160; sc.imageSmoothingEnabled = false;
+    const P = (x, y, ww, hh, c) => { sc.fillStyle = c; sc.fillRect(x * s, y * s, ww * s, hh * s); };
+    P(0, 0, w, h, '#151b3a');
+    for (let i = 0; i < 7; i++) { const x = 18 + i * 68; P(x, 26, 46, 96, '#1c2450'); for (let r = 0; r < 4; r++) { P(x + 3, 32 + r * 22, 40, 2, '#2a3570'); for (let b = 0; b < 7; b++) P(x + 4 + b * 5 + ((i + r) % 2), 34 + r * 22 - ((b * 7 + i * 3 + r) % 5) - 9 + 9, 4, 12 - ((b * 7 + i * 3 + r) % 5) + 0, ['#33407f', '#2c6a8a', '#7a4a5c', '#3a56b8', '#56608f'][(b + i + r) % 5]); } }
+    for (let i = 0; i < 4; i++) { P(40 + i * 120, 8, 30, 3, '#f3ead7'); sc.globalAlpha = 0.06; P(28 + i * 120, 11, 54, 110, '#f3ead7'); sc.globalAlpha = 1; }
+    P(0, 122, w, 38, '#0f1428'); P(0, 122, w, 2, '#3a4686'); for (let x = 0; x < w; x += 24) P(x, 124, 1, 36, '#182045');
+    // tín hiệu nguy hiểm + địch giả
+    const ex = 330, pulse = (Math.floor(t / 8) % 2);
+    P(ex - 40, 118, 34, 4, pulse ? '#e2533a' : '#b83a26'); for (let k = 0; k < 34; k += 6) P(ex - 40 + k, 114, 3, 3, '#e2533a');
+    P(ex, 96, 16, 26, '#f3ead7'); P(ex + 2, 100, 12, 2, '#141a33'); P(ex + 2, 106, 8, 1, '#8e9bb3'); P(ex + 2, 110, 10, 1, '#8e9bb3'); P(ex + 3, 92, 3, 4, '#f3ead7'); P(ex + 10, 92, 3, 4, '#f3ead7');
+    // An chạy qua lại
+    const span = 250, u = (t * 0.9) % (span * 2), right = u < span, x = right ? 20 + u : 20 + span * 2 - u;
+    shadow(sc, (x - OX) * s, (122 - GY - 1) * s, s);
+    blit(sc, run(t), (x - OX) * s, (122 - GY - 1) * s, s, !right);
+  }
+
+  let t0 = performance.now();
+  function frame(now) {
+    const t = Math.floor((now - t0) / 1000 * 60);
+    const hd = ctxOf('heroD'), hl = ctxOf('heroL');
+    hd.clearRect(0, 0, 640, 560); shadow(hd, 0, 0, 10); RIM = true; blit(hd, idle(t), 0, 0, 10);
+    hl.clearRect(0, 0, 640, 560); hl.fillStyle = 'rgba(20,26,51,.18)'; hl.fillRect((OX - 8) * 10, (GY + 1) * 10, 160, 10); RIM = false; blit(hl, run(t), 0, 0, 10); RIM = true;
+    for (const [id, fn] of cells) { const c = ctxOf(id); c.clearRect(0, 0, 256, 224); shadow(c, 0, 0, 4); blit(c, fn(t), 0, 0, 4); }
+    const sl = ctxOf('sil'); sl.clearRect(0, 0, 256, 224); RIM = false; blit(sl, idle(t), 0, 0, 4, false, true); RIM = true;
+    scene(t);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "zones": [
+    {
+      "id": "zone.b2.ham_cap",
+      "theme": "signal",
+      "nodes": [
+        {"id": "entry", "role": "entry", "labelKey": "zone.b2.ham_cap.entry", "chunkId": "chunk.signal.ham_loi_vao"},
+        {"id": "ong_truot", "role": "path", "chunkId": "chunk.signal.ham_ong_truot"},
+        {"id": "bo_dem", "role": "landmark", "outcome": "door.bo_dem", "labelKey": "zone.b2.ham_cap.bo_dem", "hideFlag": "b2.khu.bo_dem", "gap": [0, 1], "chunkId": "chunk.signal.ham_mieng_tu"},
+        {"id": "gieng_cap", "role": "path", "chunkId": "chunk.signal.ham_gieng_cap"},
+        {"id": "khuc_van", "role": "landmark", "outcome": "door.khuc_van", "labelKey": "zone.b2.ham_cap.khuc_van", "needFlag": "b2.khu.bo_dem", "lockedKey": "zone.b2.ham_cap.khuc_van.khoa", "hideFlag": "b2.khu.khuc_van", "gap": [0, 1], "chunkId": "chunk.signal.ham_khuc_van"},
+        {"id": "exit", "role": "exit", "outcome": "exit.trum", "labelKey": "zone.b2.ham_cap.exit", "needFlag": "b2.khu.khuc_van", "lockedKey": "zone.b2.ham_cap.exit.khoa", "gap": [1, 2], "chunkId": "chunk.signal.ham_cua_sat"},
+        {"id": "ham_cap", "role": "landmark", "outcome": "door.ham_cap", "labelKey": "zone.b2.ham_cap.ham_cap", "from": "entry", "gap": [1, 1], "optional": true, "chunkId": "chunk.signal.ham_chan_thang"},
+        {"id": "banh_xe", "role": "landmark", "outcome": "door.banh_xe", "labelKey": "zone.b2.ham_cap.banh_xe", "needFlag": "b2.khu.ham_cap", "lockedKey": "zone.b2.ham_cap.banh_xe.khoa", "hideFlag": "b2.khu.banh_xe", "from": "ham_cap", "gap": [0, 1], "optional": true, "chunkId": "chunk.signal.ham_tu_roi"},
+        {"id": "secret_nam_ten", "role": "secret", "labelKey": "zone.b2.ham_cap.secret_nam_ten", "from": "banh_xe", "optional": true, "chunkId": "chunk.signal.ham_ngan_day"},
+        {"id": "shop", "role": "shop", "outcome": "door.shop", "labelKey": "zone.b2.ham_cap.shop", "from": "bo_dem", "gap": [1, 1], "optional": true, "chunkId": "chunk.signal.ham_ke_do_nghe"},
+        {"id": "secret_xo_muc", "role": "secret", "outcome": "door.xo_muc", "labelKey": "zone.b2.ham_cap.secret_xo_muc", "needFlag": "b2.khu.bo_dem", "lockedKey": "zone.b2.ham_cap.secret_xo_muc.khoa", "hideFlag": "b2.side.cai_xo", "from": "shop", "gap": [0, 1], "optional": true, "chunkId": "chunk.signal.ham_hoc_ong"},
+        {"id": "shortcut", "role": "shortcut", "labelKey": "zone.b2.ham_cap.shortcut", "from": "khuc_van", "gap": [2, 3], "optional": true, "chunkId": "chunk.signal.ham_ong_tat"}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.mau_lap", "weight": 2}, {"defId": "enemy.day_chuyen", "weight": 3}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.mau_lap", "weight": 1}, {"defId": "enemy.day_chuyen", "weight": 3}, {"defId": "enemy.te_te", "weight": 2}, {"defId": "enemy.gian_doan", "weight": 2}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 3}, {"defId": "enemy.vi_phan", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 2}, {"defId": "enemy.vi_phan", "weight": 3}]}
+      ],
+      "loot": [
+        {"tag": "path", "pool": [{"id": "currency", "weight": 8, "amount": [3, 5]}, {"id": "tool.thuoc_dai", "weight": 0.6}, {"id": "tool.gie_lau", "weight": 0.6}, {"id": "tool.hop_phan", "weight": 0.6}, {"id": "tool.ghim_bam", "weight": 0.6}, {"id": "tool.e_ke", "weight": 0.6}, {"id": "tool.giay_can", "weight": 0.6}, {"id": "tool.den_pin", "weight": 0.6}, {"id": "tool.tui_bi", "weight": 0.6}]},
+        {"tag": "secret", "pool": [{"id": "currency", "weight": 3, "amount": [8, 12]}, {"id": "tool.phich_nuoc", "weight": 0.5}, {"id": "tool.com_pa", "weight": 0.5}, {"id": "tool.thuoc_cuon", "weight": 0.5}, {"id": "tool.kep_buom", "weight": 0.5}, {"id": "tool.ghe_nhua", "weight": 0.5}, {"id": "tool.but_bam", "weight": 0.5}, {"id": "tool.bang_trong", "weight": 0.5}, {"id": "tool.chuong_tay", "weight": 0.5}, {"id": "up.thuoc_chia_khoang", "weight": 0.8}, {"id": "up.nhip_go_hut", "weight": 0.8}, {"id": "up.muc_chua_kho", "weight": 0.8}, {"id": "up.tra_da", "weight": 0.8}, {"id": "up.day_keo_dai", "weight": 0.8}, {"id": "up.lam_het", "weight": 0.8}]}
+      ],
+      "prompts": {"crankKey": "zone.b.prompt.crank", "shortcutOpenKey": "zone.prompt.shortcut_open", "shortcutGoKey": "zone.prompt.shortcut_go", "shortcutLockedKey": "zone.prompt.shortcut_locked"},
+      "loopScale": 0.15
+    },
+    {
+      "id": "zone.b2.mang_chuyen",
+      "theme": "signal",
+      "nodes": [
+        {"id": "entry", "role": "entry", "labelKey": "zone.b2.mang_chuyen.entry", "chunkId": "chunk.signal.ham_loi_vao"},
+        {"id": "day_tu", "role": "path", "chunkId": "chunk.signal.ham_day_dem"},
+        {"id": "co_lap", "role": "landmark", "outcome": "door.co_lap", "labelKey": "zone.b2.mang_chuyen.co_lap", "hideFlag": "b2.khu.co_lap", "gap": [0, 1], "chunkId": "chunk.signal.ham_tu_roi"},
+        {"id": "tang_mot", "role": "landmark", "outcome": "door.tang_mot", "labelKey": "zone.b2.mang_chuyen.tang_mot", "needFlag": "b2.khu.co_lap", "lockedKey": "zone.b2.mang_chuyen.tang_mot.khoa", "hideFlag": "b2.khu.tang_mot", "gap": [1, 1], "chunkId": "chunk.signal.ham_chan_thang"},
+        {"id": "mach", "role": "landmark", "outcome": "door.mach", "labelKey": "zone.b2.mang_chuyen.mach", "needFlag": "b2.khu.tang_mot", "lockedKey": "zone.b2.mang_chuyen.mach.khoa", "hideFlag": "b2.khu.mach", "gap": [0, 1], "chunkId": "chunk.signal.ham_mieng_tu"},
+        {"id": "exit", "role": "exit", "outcome": "exit.trum", "labelKey": "zone.b2.mang_chuyen.exit", "needFlag": "b2.khu.mach", "lockedKey": "zone.b2.mang_chuyen.exit.khoa", "gap": [0, 1], "chunkId": "chunk.signal.ham_cua_sat"},
+        {"id": "shop", "role": "shop", "outcome": "door.shop", "labelKey": "zone.b2.mang_chuyen.shop", "from": "co_lap", "gap": [1, 1], "optional": true, "chunkId": "chunk.signal.ham_ke_do_nghe"},
+        {"id": "secret_gie_lau", "role": "secret", "labelKey": "zone.b2.mang_chuyen.secret_gie_lau", "from": "shop", "gap": [0, 1], "optional": true, "chunkId": "chunk.signal.ham_hoc_ong"},
+        {"id": "secret_bang_dem", "role": "secret", "outcome": "door.bang_dem", "labelKey": "zone.b2.mang_chuyen.secret_bang_dem", "needFlag": "b2.co.dat", "lockedKey": "zone.b2.mang_chuyen.secret_bang_dem.khoa", "hideFlag": "b2.side.truoc_nhip", "from": "entry", "gap": [2, 3], "optional": true, "chunkId": "chunk.signal.ham_ngan_day"},
+        {"id": "shortcut", "role": "shortcut", "labelKey": "zone.b2.mang_chuyen.shortcut", "from": "mach", "gap": [2, 3], "optional": true, "chunkId": "chunk.signal.ham_ong_tat"}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.ban_nhap", "weight": 3}, {"defId": "enemy.oc_vach", "weight": 2}, {"defId": "enemy.day_chuyen", "weight": 1}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.chuyen_vi", "weight": 3}, {"defId": "enemy.oc_vach", "weight": 2}, {"defId": "enemy.nam_san", "weight": 2}, {"defId": "enemy.day_chuyen", "weight": 2}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.hang_phu", "weight": 3}, {"defId": "enemy.tia_quet", "weight": 2}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.hang_phu", "weight": 4}, {"defId": "enemy.tia_quet", "weight": 1}]}
+      ],
+      "loot": [
+        {"tag": "path", "pool": [{"id": "currency", "weight": 8, "amount": [3, 5]}, {"id": "tool.thuoc_dai", "weight": 0.6}, {"id": "tool.gie_lau", "weight": 0.6}, {"id": "tool.hop_phan", "weight": 0.6}, {"id": "tool.ghim_bam", "weight": 0.6}, {"id": "tool.e_ke", "weight": 0.6}, {"id": "tool.giay_can", "weight": 0.6}, {"id": "tool.den_pin", "weight": 0.6}, {"id": "tool.tui_bi", "weight": 0.6}]},
+        {"tag": "secret", "pool": [{"id": "currency", "weight": 3, "amount": [8, 12]}, {"id": "tool.phich_nuoc", "weight": 0.5}, {"id": "tool.com_pa", "weight": 0.5}, {"id": "tool.thuoc_cuon", "weight": 0.5}, {"id": "tool.kep_buom", "weight": 0.5}, {"id": "tool.ghe_nhua", "weight": 0.5}, {"id": "tool.but_bam", "weight": 0.5}, {"id": "tool.bang_trong", "weight": 0.5}, {"id": "tool.chuong_tay", "weight": 0.5}, {"id": "up.kinh_doi_co_so", "weight": 0.8}, {"id": "up.hai_be_lech_nhip", "weight": 0.8}, {"id": "up.but_chi_hai_dau", "weight": 0.8}, {"id": "up.giay_than", "weight": 0.8}, {"id": "up.cuc_tay", "weight": 0.8}, {"id": "up.ca_phe_2359", "weight": 0.8}]}
+      ],
+      "prompts": {"crankKey": "zone.b.prompt.crank", "shortcutOpenKey": "zone.prompt.shortcut_open", "shortcutGoKey": "zone.prompt.shortcut_go", "shortcutLockedKey": "zone.prompt.shortcut_locked"},
+      "loopScale": 0.15
+    }
+  ]
+}

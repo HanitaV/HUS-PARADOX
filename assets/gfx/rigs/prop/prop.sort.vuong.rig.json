@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "prop/prop.sort.vuong",
+  "note": "Miếng ghép dày có vành nổi; khóa rồi thì đeo ổ khóa đồng.",
+  "size": [32,24],
+  "anchor": [16,24],
+  "hitbox": [18,18],
+  "palette": {"d":"c.prop.sort.vuong:1","a":"c.prop.sort.vuong:0","wh":"c.prop.ds.lens:2","s2":"c.scene.metal:2","ink":"ink","y1":"c.son:2","y2":"c.scene.t5_light:2"},
+  "parts": [
+    {"id":"base_0","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-17,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-16,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-14,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-12,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-16,"w":3,"h":1}]},
+    {"id":"locked_0","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-17,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-16,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-14,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-12,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-16,"w":3,"h":1},{"t":"ellipse","c":"s2","x":0,"y":-10,"rx":3,"ry":3,"line":1.4},{"t":"rect","c":"ink","x":-5,"y":-10,"w":10,"h":8},{"t":"rect","c":"y1","x":-4,"y":-9,"w":8,"h":6},{"t":"rect","c":"y2","x":-4,"y":-9,"w":8,"h":1},{"t":"rect","c":"ink","x":-1,"y":-7,"w":2,"h":2}]},
+    {"id":"run_0","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-17,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-16,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-14,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-12,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-16,"w":3,"h":1}]},
+    {"id":"run_1","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-18,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-17,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-15,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-13,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-17,"w":3,"h":1}]},
+    {"id":"run_2","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-19,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-18,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-16,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-14,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-18,"w":3,"h":1}]},
+    {"id":"run_3","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"d","x":-8,"y":-18,"w":16,"h":16},{"t":"rect","c":"a","x":-7,"y":-17,"w":14,"h":14},{"t":"rect","c":"d","x":-5,"y":-15,"w":10,"h":10},{"t":"rect","c":"a","x":-3,"y":-13,"w":6,"h":6},{"t":"rect","c":"wh","x":-5,"y":-17,"w":3,"h":1}]}
+  ],
+  "anims": {
+    "base": {"ticks":60,"loop":true,"step":60,"keys":[{"t":0,"ease":"step","parts":{"base_0":{"show":true}}}]},
+    "locked": {"ticks":60,"loop":true,"step":60,"keys":[{"t":0,"ease":"step","parts":{"locked_0":{"show":true}}}]},
+    "run": {"ticks":24,"loop":true,"step":6,"keys":[{"t":0,"ease":"step","parts":{"run_0":{"show":true},"run_1":{"show":false},"run_2":{"show":false},"run_3":{"show":false}}},{"t":6,"ease":"step","parts":{"run_0":{"show":false},"run_1":{"show":true},"run_2":{"show":false},"run_3":{"show":false}}},{"t":12,"ease":"step","parts":{"run_0":{"show":false},"run_1":{"show":false},"run_2":{"show":true},"run_3":{"show":false}}},{"t":18,"ease":"step","parts":{"run_0":{"show":false},"run_1":{"show":false},"run_2":{"show":false},"run_3":{"show":true}}}]}
+  }
+}

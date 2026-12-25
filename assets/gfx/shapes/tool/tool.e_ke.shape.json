@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "tool/tool.e_ke",
+  "note": "Ê-ke nhựa trong, lỗ tam giác ở giữa, vạch ở cạnh đáy.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","gl":"c.prop.ds.lens:0","gd":"c.prop.ds.lens:1","wh":"c.prop.ds.lens:2"},
+  "shapes": [
+    {"t":"poly","c":"gd","p":[3,3,22,22,3,22]},
+    {"t":"poly","c":"gl","p":[3,4,20,21,3,21]},
+    {"t":"line","c":"wh","p":[3,3,3,20]},
+    {"t":"line","c":"wh","p":[4,5,19,20]},
+    {"t":"poly","c":"gd","p":[7,12,14,19,7,19]},
+    {"t":"poly","c":"ink","p":[8,14,13,19,8,19]},
+    {"t":"repeat","nx":5,"ny":1,"dx":3,"dy":0,"shapes":[{"t":"rect","c":"ink","x":5,"y":21,"w":1,"h":1}]},
+    {"t":"rect","c":"ink","x":4,"y":8,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":4,"y":11,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":4,"y":14,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":4,"y":17,"w":1,"h":1}
+  ]
+}

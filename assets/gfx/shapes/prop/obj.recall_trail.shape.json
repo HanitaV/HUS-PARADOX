@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "key": "prop/obj.recall_trail",
+  "note": "Vệt quay về: ba dải giấy can thuôn, đầu dải đỏ.",
+  "render": "strip",
+  "size": [36,32],
+  "anchor": [18,32],
+  "palette": {"r1":"c.prop.a.to_goc:2","c":"c.obj.anchor:0","cd":"c.obj.anchor:1"},
+  "shapes": [
+    {"t":"poly","c":"cd","p":[7,11,24,9,27,11,24,13]},
+    {"t":"poly","c":"c","p":[7,10,24,8,27,10,24,11]},
+    {"t":"poly","c":"cd","p":[3,20,27,18,30,20,27,22]},
+    {"t":"poly","c":"r1","p":[3,19,27,17,30,19,27,20]},
+    {"t":"poly","c":"cd","p":[9,29,25,27,28,29,25,31]},
+    {"t":"poly","c":"c","p":[9,28,25,26,28,28,25,29]}
+  ]
+}

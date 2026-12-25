@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "key": "prop/prop.a2.ban_thu",
+  "note": "Bản in thử kẹp trên dây, dấu chữ thập canh góc, bốn ô thử mực.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","sk":"c.scene.metal:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","r1":"c.prop.a.to_goc:2","y1":"c.son:2","b1":"c.minh:0"},
+  "shapes": [
+    {"t":"rect","c":"w1","x":1,"y":9,"w":30,"h":1},
+    {"t":"poly","c":"pd","p":[5,11,28,11,29,39,6,40]},
+    {"t":"poly","c":"pw","p":[4,11,27,11,28,38,5,39]},
+    {"t":"rect","c":"w2","x":7,"y":7,"w":3,"h":7},
+    {"t":"rect","c":"w0","x":9,"y":7,"w":1,"h":7},
+    {"t":"rect","c":"w2","x":22,"y":7,"w":3,"h":7},
+    {"t":"rect","c":"w0","x":24,"y":7,"w":1,"h":7},
+    {"t":"rect","c":"ink","x":7,"y":16,"w":3,"h":1},
+    {"t":"rect","c":"ink","x":8,"y":15,"w":1,"h":3},
+    {"t":"rect","c":"ink","x":23,"y":16,"w":3,"h":1},
+    {"t":"rect","c":"ink","x":24,"y":15,"w":1,"h":3},
+    {"t":"rect","c":"ink","x":7,"y":35,"w":3,"h":1},
+    {"t":"rect","c":"ink","x":8,"y":34,"w":1,"h":3},
+    {"t":"rect","c":"ink","x":23,"y":35,"w":3,"h":1},
+    {"t":"rect","c":"ink","x":24,"y":34,"w":1,"h":3},
+    {"t":"rect","c":"b1","x":8,"y":21,"w":4,"h":5},
+    {"t":"rect","c":"r1","x":12,"y":21,"w":4,"h":5},
+    {"t":"rect","c":"y1","x":16,"y":21,"w":4,"h":5},
+    {"t":"rect","c":"sk","x":20,"y":21,"w":4,"h":5},
+    {"t":"rect","c":"pk","x":8,"y":29,"w":16,"h":1},
+    {"t":"rect","c":"pk","x":8,"y":31,"w":11,"h":1}
+  ]
+}

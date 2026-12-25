@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "key": "prop/prop.den_cuoi",
+  "note": "Máng treo ba ống đèn: hai ống tắt, ống cuối còn sáng.",
+  "render": "strip",
+  "size": [62,38],
+  "anchor": [31,30],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","y2":"c.scene.t5_light:2","y1":"c.son:2"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":14,"y":8,"w":2,"h":5},
+    {"t":"rect","c":"s0","x":46,"y":8,"w":2,"h":5},
+    {"t":"rect","c":"s0","x":8,"y":12,"w":46,"h":5},
+    {"t":"rect","c":"s1","x":8,"y":12,"w":46,"h":3},
+    {"t":"rect","c":"s2","x":8,"y":12,"w":46,"h":1},
+    {"t":"rect","c":"sk","x":9,"y":17,"w":14,"h":4},
+    {"t":"rect","c":"s0","x":10,"y":17,"w":12,"h":3},
+    {"t":"rect","c":"s1","x":10,"y":17,"w":12,"h":1},
+    {"t":"rect","c":"sk","x":24,"y":17,"w":14,"h":4},
+    {"t":"rect","c":"s0","x":25,"y":17,"w":12,"h":3},
+    {"t":"rect","c":"s1","x":25,"y":17,"w":12,"h":1},
+    {"t":"rect","c":"sk","x":39,"y":17,"w":14,"h":4},
+    {"t":"rect","c":"y2","x":40,"y":17,"w":12,"h":3},
+    {"t":"rect","c":"pw","x":40,"y":17,"w":12,"h":1},
+    {"t":"poly","c":"y1","p":[40,21,52,21,54,25,38,25]},
+    {"t":"poly","c":"y2","p":[41,21,51,21,52,24,40,24]}
+  ]
+}

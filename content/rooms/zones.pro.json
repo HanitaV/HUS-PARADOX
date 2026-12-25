@@ -1,0 +1,7 @@
+{
+  "rooms": [
+    {"id":"room.pro.zone_t1","titleKey":"zone.pro.t1.title","template":"corridor","theme":"t1","objective":{"type":"none"},"outcomes":["door.t1_di","door.chieu_nghi","door.cho_loa","door.giu_vom","door.tieng_cuoi","door.nep_gap","exit.trum","door.tra_cho","door.loi_sau","door.shop","door.doi_nguoi"],"zone":"zone.pro.t1"},
+    {"id":"room.pro.zone_hamic","titleKey":"zone.pro.hamic.title","template":"corridor","theme":"hamic","objective":{"type":"none"},"outcomes":["door.nga_ba","exit.cau_dao","door.shop","door.tiep","door.goc"],"zone":"zone.pro.hamic"},
+    {"id":"room.pro.zone_t5","titleKey":"zone.pro.t5.title","template":"corridor","theme":"t5","objective":{"type":"none"},"outcomes":["door.shop","exit.ve","exit.mai","door.phong_may","door.giang_duong","door.mau_da","door.hoi_truong","door.ban_thi_nghiem","door.thu_vien","door.thang_may"],"zone":"zone.pro.t5"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "scenery/cover",
+  "note": "Bìa sổ dựng nghiêng, mặt bìa trống, gáy vải.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w1":"c.scene.oak:0","w2":"c.scene.oak:2","m0":"c.scene.tone.hamic.a:0","p1":"c.prop.a.to_goc:0"},
+  "shapes": [
+    {"t":"poly","c":"m0","p":[19,104,22,73,47,76,45,104]},
+    {"t":"poly","c":"w2","p":[22,102,25,76,44,78,42,102]},
+    {"t":"poly","c":"w1","p":[22,102,25,76,29,76,26,102]},
+    {"t":"poly","c":"p1","p":[32,84,40,85,39,91,31,90]}
+  ]
+}

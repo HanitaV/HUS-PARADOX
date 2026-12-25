@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "prop/prop.khan_am",
+  "note": "Khăn ấm vắt trên thanh gỗ, còn nhỏ nước.",
+  "render": "strip",
+  "size": [34,32],
+  "anchor": [17,30],
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","b2":"c.scene.paper:2","b1":"c.minh:0","p1":"c.prop.tem_khep:0","p0":"c.prop.tem_khep:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":3,"y":3,"w":28,"h":3},
+    {"t":"rect","c":"w2","x":3,"y":3,"w":28,"h":1},
+    {"t":"poly","c":"p0","p":[15,4,28,4,29,20,24,23,16,21]},
+    {"t":"poly","c":"pd","p":[7,2,24,2,25,24,20,22,14,25,7,22]},
+    {"t":"poly","c":"pa","p":[7,2,22,2,23,23,20,21,14,24,7,21]},
+    {"t":"rect","c":"pw","x":7,"y":2,"w":15,"h":1},
+    {"t":"rect","c":"p1","x":7,"y":16,"w":16,"h":1},
+    {"t":"rect","c":"p1","x":7,"y":19,"w":16,"h":1},
+    {"t":"line","c":"pd","p":[12,4,12,21]},
+    {"t":"line","c":"pd","p":[18,4,18,20]},
+    {"t":"poly","c":"b1","p":[11,25,13,28,11,30,9,28]},
+    {"t":"rect","c":"b2","x":10,"y":28,"w":1,"h":1},
+    {"t":"poly","c":"b1","p":[21,23,23,26,21,28,19,26]},
+    {"t":"rect","c":"b2","x":20,"y":26,"w":1,"h":1}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "Kẻ địch của lõi. Đợt sau thêm vào enemies_ext.json / boss_*.json. Số liệu là giả thuyết để playtest.",
+  "enemies": {
+    "enemy.ban_nhap": { "nameKey": "enemy.ban_nhap.name", "colorKey": "c.enemy.ban_nhap", "w": 16, "h": 28, "hp": 170, "speed": 1.2, "range": 34, "cooldown": 80, "moves": { "attack": "move.ban_nhap.swipe" } },
+    "enemy.vi_phan": { "nameKey": "enemy.vi_phan.name", "colorKey": "c.enemy.vi_phan", "w": 16, "h": 16, "hp": 130, "speed": 1.6, "fly": true, "range": 130, "cooldown": 95, "moves": { "attack": "move.vi_phan.dash" }, "params": { "halfHp": 50, "dash": 6, "lead": 16 } },
+    "enemy.tia_quet": { "nameKey": "enemy.tia_quet.name", "colorKey": "c.enemy.tia_quet", "w": 20, "h": 18, "hp": 140, "speed": 1, "fly": true, "range": 170, "cooldown": 130, "moves": { "attack": "move.tia_quet.scan" }, "params": { "hover": 66, "beamSpeed": 3.2 } }
+  }
+}

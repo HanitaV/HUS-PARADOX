@@ -1,0 +1,64 @@
+{
+  "zones": [
+    {
+      "id": "zone.c2.ba_lop",
+      "theme": "class1993",
+      "nodes": [
+        {"id":"entry","role":"entry","labelKey":"zone.c2.ba_lop.entry"},
+        {"id":"lich_truc","role":"landmark","outcome":"door.lich_truc","labelKey":"zone.c2.ba_lop.lich_truc","hideFlag":"c2.khu.lich_truc","gap":[1,1]},
+        {"id":"vang_giu_cua","role":"landmark","outcome":"door.vang_giu_cua","labelKey":"zone.c2.ba_lop.vang_giu_cua","needFlag":"c2.khu.lich_truc","lockedKey":"zone.c2.ba_lop.vang_giu_cua.khoa","hideFlag":"c2.khu.vang_giu_cua","gap":[0,1]},
+        {"id":"vang_chep_bang","role":"landmark","outcome":"door.vang_chep_bang","labelKey":"zone.c2.ba_lop.vang_chep_bang","needFlag":"c2.khu.vang_giu_cua","lockedKey":"zone.c2.ba_lop.vang_chep_bang.khoa","hideFlag":"c2.khu.vang_chep_bang","gap":[0,1]},
+        {"id":"vang_nguoi_hoi","role":"landmark","outcome":"door.vang_nguoi_hoi","labelKey":"zone.c2.ba_lop.vang_nguoi_hoi","needFlag":"c2.khu.vang_chep_bang","lockedKey":"zone.c2.ba_lop.vang_nguoi_hoi.khoa","hideFlag":"c2.khu.vang_nguoi_hoi","gap":[0,1]},
+        {"id":"exit","role":"exit","outcome":"exit.trum","labelKey":"zone.c2.ba_lop.exit","needFlag":"c2.khu.vang_nguoi_hoi","lockedKey":"zone.c2.ba_lop.exit.khoa"},
+        {"id":"hien_day","role":"secret","outcome":"door.hien_day","labelKey":"zone.c2.ba_lop.hien_day","needFlag":"c2.khu.lich_truc","lockedKey":"zone.c2.ba_lop.hien_day.khoa","hideFlag":"c2.side.cay_the","from":"lich_truc","chunkId":"chunk.class1993.hien_day","optional":true},
+        {"id":"ghe_cho","role":"secret","labelKey":"zone.c2.ba_lop.ghe_cho","from":"hien_day","chunkId":"chunk.class1993.ghe_nghi","optional":true},
+        {"id":"shortcut","role":"shortcut","labelKey":"zone.c2.ba_lop.shortcut","from":"ghe_cho","optional":true},
+        {"id":"secret_mieng_bia","role":"secret","labelKey":"zone.c2.ba_lop.secret_mieng_bia","from":"vang_giu_cua","gap":[1,1],"optional":true},
+        {"id":"shop","role":"shop","outcome":"door.shop","labelKey":"zone.c2.ba_lop.shop","hideFlag":"c2.khu.shop_lop","from":"secret_mieng_bia","gap":[0,1],"optional":true},
+        {"id":"secret_ban_phan","role":"secret","labelKey":"zone.c2.ba_lop.secret_ban_phan","from":"vang_nguoi_hoi","gap":[2,2],"optional":true}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.ban_nhap", "weight": 3}, {"defId": "enemy.cuon_chieu", "weight": 1}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.ban_nhap", "weight": 1}, {"defId": "enemy.cuon_chieu", "weight": 2}, {"defId": "enemy.chuyen_vi", "weight": 2}, {"defId": "enemy.phan_bao", "weight": 2}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 3}, {"defId": "enemy.hang_phu", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 2}, {"defId": "enemy.hang_phu", "weight": 3}]}
+      ],
+      "loot": [
+        {"tag":"path","pool":[{"id":"currency","weight":8,"amount":[3,5]},{"id":"tool.thuoc_dai","weight":0.6},{"id":"tool.gie_lau","weight":0.6},{"id":"tool.hop_phan","weight":0.6},{"id":"tool.ghim_bam","weight":0.6},{"id":"tool.e_ke","weight":0.6},{"id":"tool.giay_can","weight":0.6},{"id":"tool.den_pin","weight":0.6},{"id":"tool.tui_bi","weight":0.6}]},
+        {"tag":"secret","pool":[{"id":"currency","weight":3,"amount":[8,12]},{"id":"tool.e_ke","weight":0.5},{"id":"tool.giay_can","weight":0.5},{"id":"tool.kep_buom","weight":0.5},{"id":"tool.phich_nuoc","weight":0.5},{"id":"tool.ghe_nhua","weight":0.5},{"id":"tool.com_pa","weight":0.5},{"id":"tool.but_bam","weight":0.5},{"id":"up.kinh_doi_co_so","weight":0.8},{"id":"up.giay_than","weight":0.8},{"id":"up.chuong_het_tiet","weight":0.8},{"id":"up.thoi_khoa_bieu","weight":0.8},{"id":"up.tra_da","weight":0.8},{"id":"up.hai_be_lech_nhip","weight":0.8},{"id":"up.cuc_tay","weight":0.8},{"id":"up.day_keo_dai","weight":0.8}]}
+      ],
+      "prompts": {"crankKey":"zone.c.prompt.crank","shortcutOpenKey":"zone.c.prompt.shortcut_open","shortcutGoKey":"zone.c.prompt.shortcut_go","shortcutLockedKey":"zone.c.prompt.shortcut_locked"},
+      "loopScale": 0.15
+    },
+    {
+      "id": "zone.c2.phieu_trang",
+      "theme": "farewell1995",
+      "nodes": [
+        {"id":"entry","role":"entry","labelKey":"zone.c2.phieu_trang.entry"},
+        {"id":"hom_phieu","role":"landmark","outcome":"door.hom_phieu","labelKey":"zone.c2.phieu_trang.hom_phieu","hideFlag":"c2.khu.hom_phieu","gap":[1,1]},
+        {"id":"nhat_phieu","role":"landmark","outcome":"door.nhat_phieu","labelKey":"zone.c2.phieu_trang.nhat_phieu","needFlag":"c2.khu.hom_phieu","lockedKey":"zone.c2.phieu_trang.nhat_phieu.khoa","hideFlag":"c2.khu.nhat_phieu","gap":[0,1]},
+        {"id":"giang_duong","role":"landmark","outcome":"door.giang_duong","labelKey":"zone.c2.phieu_trang.giang_duong","needFlag":"c2.khu.nhat_phieu","lockedKey":"zone.c2.phieu_trang.giang_duong.khoa","hideFlag":"c2.khu.giang_duong","gap":[1,1]},
+        {"id":"exit","role":"exit","outcome":"exit.trum","labelKey":"zone.c2.phieu_trang.exit","needFlag":"c2.khu.giang_duong","lockedKey":"zone.c2.phieu_trang.exit.khoa","gap":[0,1]},
+        {"id":"hien_day","role":"secret","labelKey":"zone.c2.phieu_trang.hien_day","from":"hom_phieu","chunkId":"chunk.farewell1995.hien_day","optional":true},
+        {"id":"ghe_cho","role":"secret","labelKey":"zone.c2.phieu_trang.ghe_cho","from":"hien_day","chunkId":"chunk.farewell1995.ghe_cho","optional":true},
+        {"id":"shortcut","role":"shortcut","labelKey":"zone.c2.phieu_trang.shortcut","from":"ghe_cho","optional":true},
+        {"id":"secret_khe_cua","role":"secret","labelKey":"zone.c2.phieu_trang.secret_khe_cua","from":"nhat_phieu","gap":[1,1],"optional":true},
+        {"id":"shop","role":"shop","outcome":"door.shop","labelKey":"zone.c2.phieu_trang.shop","hideFlag":"c2.khu.shop_phieu","from":"secret_khe_cua","gap":[0,1],"optional":true},
+        {"id":"giu_cho","role":"landmark","outcome":"door.giu_cho","labelKey":"zone.c2.phieu_trang.giu_cho","needFlag":"c2.khu.nhat_phieu","lockedKey":"zone.c2.phieu_trang.giu_cho.khoa","hideFlag":"c2.khu.giu_cho","from":"giang_duong","gap":[1,1],"optional":true},
+        {"id":"secret_hang_ba","role":"secret","outcome":"door.hang_ba","labelKey":"zone.c2.phieu_trang.secret_hang_ba","needFlag":"c2.khu.giu_cho","lockedKey":"zone.c2.phieu_trang.secret_hang_ba.khoa","hideFlag":"c2.side.ghe_ba","from":"giu_cho","gap":[0,1],"optional":true}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.mau_lap", "weight": 2}, {"defId": "enemy.phan_bao", "weight": 2}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.mau_lap", "weight": 2}, {"defId": "enemy.ngoai_lai", "weight": 2}, {"defId": "enemy.nam_san", "weight": 2}, {"defId": "enemy.phan_bao", "weight": 2}, {"defId": "mini.xich_ba", "weight": 0.35}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 2}, {"defId": "enemy.sua_chuong", "weight": 2}]}
+      ],
+      "loot": [
+        {"tag":"path","pool":[{"id":"currency","weight":8,"amount":[3,5]},{"id":"tool.thuoc_dai","weight":0.6},{"id":"tool.gie_lau","weight":0.6},{"id":"tool.hop_phan","weight":0.6},{"id":"tool.ghim_bam","weight":0.6},{"id":"tool.e_ke","weight":0.6},{"id":"tool.giay_can","weight":0.6},{"id":"tool.den_pin","weight":0.6},{"id":"tool.tui_bi","weight":0.6}]},
+        {"tag":"secret","pool":[{"id":"currency","weight":3,"amount":[8,12]},{"id":"tool.tui_bi","weight":0.5},{"id":"tool.den_pin","weight":0.5},{"id":"tool.bang_trong","weight":0.5},{"id":"tool.phich_nuoc","weight":0.5},{"id":"tool.ghe_nhua","weight":0.5},{"id":"tool.com_pa","weight":0.5},{"id":"tool.but_bam","weight":0.5},{"id":"up.hop_phieu","weight":0.8},{"id":"up.phieu_trang","weight":0.8},{"id":"up.nhip_go_hut","weight":0.8},{"id":"up.ca_phe_2359","weight":0.8},{"id":"up.bai_sach","weight":0.8},{"id":"up.lam_het","weight":0.8},{"id":"up.tra_da","weight":0.8},{"id":"up.day_keo_dai","weight":0.8}]}
+      ],
+      "prompts": {"crankKey":"zone.c.prompt.crank","shortcutOpenKey":"zone.c.prompt.shortcut_open","shortcutGoKey":"zone.c.prompt.shortcut_go","shortcutLockedKey":"zone.c.prompt.shortcut_locked"},
+      "loopScale": 0.15
+    }
+  ]
+}

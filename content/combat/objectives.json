@@ -1,0 +1,9 @@
+{
+  "_note": "Số liệu các mục tiêu ở src/sim/ext/objectives.ts, escort.ts, sort.ts. Tick (1/60 giây) và pixel. MỌI SỐ LÀ GIẢ THUYẾT CHỜ PLAYTEST. RoomSpec quyết định hp/seconds/zones/lanes/pairs; ở đây là phần RoomSpec không khai được.",
+  "objectives": {
+    "protect": { "calm": 180, "stopBefore": 420, "mercy": 90 },
+    "hold": { "zoneW": 64, "zoneH": 46, "minPeriod": 300, "maxPeriod": 720, "warn": 90, "grace": 60 },
+    "escort": { "hp": 200, "speed": 0.7, "idleMul": 0.45, "wheelMul": 1.2, "pushMul": 0.45, "near": 70, "rail": 84, "tagHelp": 420, "assistHelp": 240, "drainEvery": 90, "drain": 5 },
+    "sort": { "zoneW": 46, "zoneH": 34, "size": 18, "edge": 30, "wrongTicks": 30, "doorTicks": 40, "miniFollow": 150 }
+  }
+}

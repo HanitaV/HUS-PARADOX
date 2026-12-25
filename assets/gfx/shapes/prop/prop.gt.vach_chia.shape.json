@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "prop/prop.gt.vach_chia",
+  "note": "Cột chia khoảng: các nấc hẹp nửa dần lên trên.",
+  "render": "strip",
+  "size": [24,48],
+  "anchor": [12,48],
+  "palette": {"b":"c.boss.gt:0","bd":"c.boss.gt:1","bl":"c.boss.gt:2"},
+  "shapes": [
+    {"t":"rect","c":"bd","x":10,"y":7,"w":4,"h":41},
+    {"t":"rect","c":"b","x":10,"y":7,"w":2,"h":41},
+    {"t":"rect","c":"bd","x":6,"y":45,"w":13,"h":3},
+    {"t":"rect","c":"bl","x":6,"y":45,"w":13,"h":1},
+    {"t":"rect","c":"bd","x":8,"y":25,"w":9,"h":3},
+    {"t":"rect","c":"b","x":8,"y":25,"w":9,"h":1},
+    {"t":"rect","c":"bd","x":6,"y":15,"w":13,"h":3},
+    {"t":"rect","c":"bl","x":6,"y":15,"w":13,"h":1},
+    {"t":"rect","c":"bd","x":8,"y":10,"w":9,"h":3},
+    {"t":"rect","c":"b","x":8,"y":10,"w":9,"h":1},
+    {"t":"rect","c":"bd","x":6,"y":8,"w":13,"h":3},
+    {"t":"rect","c":"bl","x":6,"y":8,"w":13,"h":1},
+    {"t":"rect","c":"bd","x":8,"y":6,"w":9,"h":3},
+    {"t":"rect","c":"b","x":8,"y":6,"w":9,"h":1},
+    {"t":"rect","c":"bl","x":7,"y":6,"w":11,"h":1}
+  ]
+}

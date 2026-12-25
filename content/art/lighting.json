@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "default": { "tint": "#fffdf8", "recede": 0.07, "air": "#e6f5ff" },
+  "themes": {
+    "archive": { "air": "#eef6ff" },
+    "hamic": { "tint": "#fff8ee", "recede": 0.04, "air": "#f0e4dc" },
+    "farewell1995": { "tint": "#fffaf0", "air": "#fff0dc" },
+    "gt": { "tint": "#fffefb", "air": "#e0f6ff" },
+    "ds": { "tint": "#fffefc", "air": "#ece8ff" }
+  },
+  "moods": {
+    "hamic.dawn": { "tint": "#fffaf4" },
+    "signal.dawn": { "tint": "#fff8ee", "air": "#ffeee0" }
+  },
+  "rooms": {
+    "room.c1.tuan_sau": "dawn",
+    "room.b2.hanh_lang_lich": "dawn",
+    "room.b1.san_khau_sang": "dawn"
+  }
+}

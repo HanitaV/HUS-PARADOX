@@ -1,0 +1,546 @@
+{
+  "rooms": [
+    {
+      "id": "room.b.bo_noi",
+      "titleKey": "room.b.bo_noi.title",
+      "template": "arena",
+      "theme": "signal",
+      "objective": {
+        "type": "protect",
+        "propId": "prop.bo_noi_am",
+        "hp": 120,
+        "seconds": 45,
+        "labelKey": "obj.b.bo_noi"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 12
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 3,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 28
+          },
+          "enemies": [
+            {
+              "defId": "enemy.mau_lap",
+              "count": 2,
+              "side": "right"
+            },
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "left"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.b.tim_tho",
+      "titleKey": "room.b.tim_tho.title",
+      "template": "corridor",
+      "theme": "signal",
+      "screens": 2,
+      "noKillWin": true,
+      "objective": {
+        "type": "hold",
+        "zones": 3,
+        "seconds": 24,
+        "labelKey": "obj.b.tim_tho"
+      },
+      "waves": [
+        {
+          "at": {
+            "second": 8
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.b.tach_ma",
+      "titleKey": "room.b.tach_ma.title",
+      "template": "hall",
+      "theme": "signal",
+      "objective": {
+        "type": "sort",
+        "pairs": 4,
+        "labelKey": "obj.b.tach_ma"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.vi_phan",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 15
+          },
+          "enemies": [
+            {
+              "defId": "enemy.vi_phan",
+              "count": 2,
+              "side": "right"
+            },
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "left"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.b.hanh_lang",
+      "titleKey": "room.b.hanh_lang.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 3,
+      "objective": {
+        "type": "defeat"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.mau_lap",
+              "count": 3,
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            },
+            {
+              "defId": "enemy.mau_lap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 1
+          },
+          "enemies": [
+            {
+              "defId": "mini.thien_lech",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.b.phong_may",
+      "titleKey": "room.b.phong_may.title",
+      "template": "hub",
+      "theme": "signal",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.b.may_so",
+          "at": 0.16,
+          "promptKey": "ix.b.may_so",
+          "outcome": "look.so"
+        },
+        {
+          "id": "ix.b.may_giay",
+          "at": 0.3,
+          "promptKey": "ix.b.may_giay",
+          "outcome": "look.bang_giay"
+        },
+        {
+          "id": "ix.b.may_thu",
+          "at": 0.44,
+          "promptKey": "ix.b.may_thu",
+          "outcome": "look.may_thu"
+        },
+        {
+          "id": "ix.b.may_phich",
+          "at": 0.58,
+          "promptKey": "ix.b.may_phich",
+          "outcome": "look.phich"
+        },
+        {
+          "id": "ix.b.may_tai_nghe",
+          "at": 0.72,
+          "promptKey": "ix.b.may_tai_nghe",
+          "outcome": "look.tai_nghe"
+        },
+        {
+          "id": "ix.b.may_ra",
+          "at": 0.9,
+          "promptKey": "ix.b.may_ra",
+          "outcome": "leave"
+        }
+      ],
+      "outcomes": [
+        "look.so",
+        "look.bang_giay",
+        "look.may_thu",
+        "look.phich",
+        "look.tai_nghe",
+        "leave"
+      ]
+    },
+    {
+      "id": "room.b.sau_cua",
+      "titleKey": "room.b.sau_cua.title",
+      "template": "corridor",
+      "theme": "signal",
+      "screens": 2,
+      "objective": {
+        "type": "none"
+      },
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.b.cua_quat",
+          "at": 0.14,
+          "promptKey": "ix.b.cua_quat",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_quat"
+          ]
+        },
+        {
+          "id": "ix.b.cua_loa",
+          "at": 0.29,
+          "promptKey": "ix.b.cua_loa",
+          "outcome": "cua.loa",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_loa"
+          ]
+        },
+        {
+          "id": "ix.b.cua_nuoc",
+          "at": 0.44,
+          "promptKey": "ix.b.cua_nuoc",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_nuoc"
+          ]
+        },
+        {
+          "id": "ix.b.cua_trong",
+          "at": 0.59,
+          "promptKey": "ix.b.cua_trong",
+          "outcome": "cua.trong",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_trong"
+          ]
+        },
+        {
+          "id": "ix.b.cua_duy",
+          "at": 0.74,
+          "promptKey": "ix.b.cua_duy",
+          "outcome": "cua.duy",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_duy"
+          ]
+        },
+        {
+          "id": "ix.b.cua_dong_ho",
+          "at": 0.89,
+          "promptKey": "ix.b.cua_dong_ho",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_dong_ho"
+          ]
+        }
+      ],
+      "outcomes": [
+        "cua.duy",
+        "cua.may",
+        "cua.loa",
+        "cua.trong"
+      ]
+    },
+    {
+      "id": "room.b.sau_cua_doi",
+      "titleKey": "room.b.sau_cua.title",
+      "template": "corridor",
+      "theme": "signal",
+      "screens": 2,
+      "objective": {
+        "type": "none"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": {
+            "second": 4
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.b.cua_trong",
+          "at": 0.14,
+          "promptKey": "ix.b.cua_trong",
+          "outcome": "cua.trong",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_trong"
+          ]
+        },
+        {
+          "id": "ix.b.cua_duy",
+          "at": 0.29,
+          "promptKey": "ix.b.cua_duy",
+          "outcome": "cua.duy",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_duy"
+          ]
+        },
+        {
+          "id": "ix.b.cua_dong_ho",
+          "at": 0.44,
+          "promptKey": "ix.b.cua_dong_ho",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_dong_ho"
+          ]
+        },
+        {
+          "id": "ix.b.cua_quat",
+          "at": 0.59,
+          "promptKey": "ix.b.cua_quat",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_quat"
+          ]
+        },
+        {
+          "id": "ix.b.cua_nuoc",
+          "at": 0.74,
+          "promptKey": "ix.b.cua_nuoc",
+          "outcome": "cua.may",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_nuoc"
+          ]
+        },
+        {
+          "id": "ix.b.cua_loa",
+          "at": 0.89,
+          "promptKey": "ix.b.cua_loa",
+          "outcome": "cua.loa",
+          "holdSeconds": 1,
+          "previewKeys": [
+            "preview.b.cua_loa"
+          ]
+        }
+      ],
+      "outcomes": [
+        "cua.duy",
+        "cua.may",
+        "cua.loa",
+        "cua.trong"
+      ]
+    },
+    {
+      "id": "room.b.ban_dau_day",
+      "titleKey": "room.b.ban_dau_day.title",
+      "template": "hub",
+      "theme": "signal",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "ix.b.day_phat",
+          "at": 0.14,
+          "promptKey": "ix.b.day_phat",
+          "outcome": "look.phat"
+        },
+        {
+          "id": "ix.b.day_kien",
+          "at": 0.32,
+          "promptKey": "ix.b.day_kien",
+          "outcome": "look.kien"
+        },
+        {
+          "id": "ix.b.day_thu",
+          "at": 0.5,
+          "promptKey": "ix.b.day_thu",
+          "outcome": "look.thu"
+        },
+        {
+          "id": "ix.b.day_ai",
+          "at": 0.68,
+          "promptKey": "ix.b.day_ai",
+          "outcome": "look.ai"
+        },
+        {
+          "id": "ix.b.day_chon",
+          "at": 0.88,
+          "promptKey": "ix.b.day_chon",
+          "outcome": "leave"
+        }
+      ],
+      "outcomes": [
+        "look.phat",
+        "look.kien",
+        "look.thu",
+        "look.ai",
+        "leave"
+      ]
+    },
+    {
+      "id": "room.b.chong_tu",
+      "titleKey": "room.b.chong_tu.title",
+      "template": "arena",
+      "theme": "signal",
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 25
+      },
+      "interacts": [
+        {
+          "id": "tu",
+          "at": 0.5,
+          "promptKey": "ix.b.do_cung",
+          "holdSeconds": 1,
+          "outcome": "do_cung"
+        }
+      ],
+      "outcomes": [
+        "do_cung"
+      ],
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 12
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.b.chong_tu_2",
+      "titleKey": "room.b.chong_tu_2.title",
+      "template": "arena",
+      "theme": "signal",
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 20
+      },
+      "interacts": [
+        {
+          "id": "tu",
+          "at": 0.5,
+          "promptKey": "ix.b.do_cung",
+          "holdSeconds": 1,
+          "outcome": "do_cung"
+        }
+      ],
+      "outcomes": [
+        "do_cung"
+      ],
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            },
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

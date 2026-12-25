@@ -1,0 +1,21 @@
+{
+  "_note": "resonance: mang từ `need` nâng cấp có pool.<group> thì params ghi đè tham số chiêu (chung: scale, cooldown).",
+  "tools": [
+    {"id":"tool.thuoc_dai","nameKey":"tool.thuoc_dai.name","descKey":"tool.thuoc_dai.desc","moveId":"move.tool.thuoc_dai","cooldownTicks":90,"group":"basic"},
+    {"id":"tool.gie_lau","nameKey":"tool.gie_lau.name","descKey":"tool.gie_lau.desc","moveId":"move.tool.gie_lau","cooldownTicks":240,"group":"basic"},
+    {"id":"tool.chuong_tay","nameKey":"tool.chuong_tay.name","descKey":"tool.chuong_tay.desc","moveId":"move.tool.chuong_tay","cooldownTicks":420,"group":"basic"},
+    {"id":"tool.phich_nuoc","nameKey":"tool.phich_nuoc.name","descKey":"tool.phich_nuoc.desc","moveId":"move.tool.phich_nuoc","cooldownTicks":600,"group":"basic","unlock":"unlock.tool_phich_nuoc"},
+    {"id":"tool.hop_phan","nameKey":"tool.hop_phan.name","descKey":"tool.hop_phan.desc","moveId":"move.tool.hop_phan","cooldownTicks":300,"group":"gt","resonance":{"need":2,"descKey":"tool.hop_phan.res","params":{"width":130}}},
+    {"id":"tool.ghim_bam","nameKey":"tool.ghim_bam.name","descKey":"tool.ghim_bam.desc","moveId":"move.tool.ghim_bam","cooldownTicks":200,"group":"gt","resonance":{"need":2,"descKey":"tool.ghim_bam.res","params":{"extra":2}}},
+    {"id":"tool.com_pa","nameKey":"tool.com_pa.name","descKey":"tool.com_pa.desc","moveId":"move.tool.com_pa","cooldownTicks":360,"group":"gt","unlock":"unlock.tool_com_pa","resonance":{"need":2,"descKey":"tool.com_pa.res","params":{"radius":58,"beats":5}}},
+    {"id":"tool.thuoc_cuon","nameKey":"tool.thuoc_cuon.name","descKey":"tool.thuoc_cuon.desc","moveId":"move.tool.thuoc_cuon","cooldownTicks":300,"group":"gt","unlock":"unlock.tool_thuoc_cuon","resonance":{"need":2,"descKey":"tool.thuoc_cuon.res","params":{"targets":3}}},
+    {"id":"tool.e_ke","nameKey":"tool.e_ke.name","descKey":"tool.e_ke.desc","moveId":"move.tool.e_ke","cooldownTicks":220,"group":"ds","resonance":{"need":2,"descKey":"tool.e_ke.res","params":{"scale":1.6,"split":1}}},
+    {"id":"tool.giay_can","nameKey":"tool.giay_can.name","descKey":"tool.giay_can.desc","moveId":"move.tool.giay_can","cooldownTicks":420,"group":"ds","resonance":{"need":2,"descKey":"tool.giay_can.res","params":{"copies":2}}},
+    {"id":"tool.kep_buom","nameKey":"tool.kep_buom.name","descKey":"tool.kep_buom.desc","moveId":"move.tool.kep_buom","cooldownTicks":480,"group":"ds","unlock":"unlock.tool_kep_buom","resonance":{"need":2,"descKey":"tool.kep_buom.res","params":{"links":3,"share":0.5}}},
+    {"id":"tool.ghe_nhua","nameKey":"tool.ghe_nhua.name","descKey":"tool.ghe_nhua.desc","moveId":"move.tool.ghe_nhua","cooldownTicks":540,"group":"ds","unlock":"unlock.tool_ghe_nhua","resonance":{"need":2,"descKey":"tool.ghe_nhua.res","params":{"burst":60}}},
+    {"id":"tool.den_pin","nameKey":"tool.den_pin.name","descKey":"tool.den_pin.desc","moveId":"move.tool.den_pin","cooldownTicks":180,"group":"xs","resonance":{"need":2,"descKey":"tool.den_pin.res","params":{"uses":2}}},
+    {"id":"tool.tui_bi","nameKey":"tool.tui_bi.name","descKey":"tool.tui_bi.desc","moveId":"move.tool.tui_bi","cooldownTicks":260,"group":"xs","resonance":{"need":2,"descKey":"tool.tui_bi.res","params":{"count":10,"spread":130}}},
+    {"id":"tool.but_bam","nameKey":"tool.but_bam.name","descKey":"tool.but_bam.desc","moveId":"move.tool.but_bam","cooldownTicks":60,"group":"xs","unlock":"unlock.tool_but_bam","resonance":{"need":2,"descKey":"tool.but_bam.res","params":{"need":2}}},
+    {"id":"tool.bang_trong","nameKey":"tool.bang_trong.name","descKey":"tool.bang_trong.desc","moveId":"move.tool.bang_trong","cooldownTicks":600,"group":"xs","unlock":"unlock.tool_bang_trong","resonance":{"need":2,"descKey":"tool.bang_trong.res","params":{"shots":3}}}
+  ]
+}

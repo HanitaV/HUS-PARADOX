@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "key": "scenery/tube_spare",
+  "note": "Hộp bìa đứng đựng bóng tuýp dự phòng, một bóng dựng tường, một đầu bóng đen vì cháy.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w":"c.scene.t5_wood:0","wd":"c.scene.t5_wood:1","wl":"c.scene.t5_wood:2","cr":"c.scene.t5_cream:0","st":"c.scene.metal:0","sh":"c.scene.metal:2","sd":"c.scene.metal:1","pa":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"rect","c":"pa","x":24,"y":56,"w":3,"h":24},
+    {"t":"rect","c":"sh","x":24,"y":56,"w":1,"h":24},
+    {"t":"rect","c":"st","x":24,"y":54,"w":3,"h":2},
+    {"t":"rect","c":"sd","x":25,"y":53,"w":1,"h":1},
+    {"t":"rect","c":"pa","x":29,"y":60,"w":3,"h":24},
+    {"t":"rect","c":"sh","x":29,"y":60,"w":1,"h":24},
+    {"t":"rect","c":"st","x":29,"y":58,"w":3,"h":2},
+    {"t":"rect","c":"sd","x":30,"y":57,"w":1,"h":1},
+    {"t":"rect","c":"pa","x":34,"y":54,"w":3,"h":24},
+    {"t":"rect","c":"sh","x":34,"y":54,"w":1,"h":24},
+    {"t":"rect","c":"st","x":34,"y":52,"w":3,"h":2},
+    {"t":"rect","c":"sd","x":35,"y":51,"w":1,"h":1},
+    {"t":"rect","c":"w","x":20,"y":76,"w":21,"h":28},
+    {"t":"rect","c":"wl","x":20,"y":76,"w":21,"h":2},
+    {"t":"rect","c":"wd","x":38,"y":78,"w":3,"h":26},
+    {"t":"rect","c":"cr","x":24,"y":86,"w":10,"h":7},
+    {"t":"line","c":"pa","p":[47,102,53,54],"w":3},
+    {"t":"rect","c":"st","x":45,"y":101,"w":4,"h":3},
+    {"t":"rect","c":"sd","x":50,"y":56,"w":4,"h":5},
+    {"t":"rect","c":"st","x":51,"y":53,"w":4,"h":3}
+  ]
+}

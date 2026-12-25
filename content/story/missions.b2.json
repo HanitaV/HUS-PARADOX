@@ -1,0 +1,388 @@
+{
+  "missions": [
+    {
+      "id": "M-B2-01",
+      "titleKey": "mission.b2.01.title",
+      "summaryKey": "mission.b2.01.summary",
+      "entryNode": "b2.start",
+      "exitNodes": [
+        "b2.dem.01"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.rut"
+      ],
+      "rooms": [
+        "room.b2.dau_day"
+      ],
+      "failNode": "b2.nga.01",
+      "checkpointNodes": [
+        "b2.start",
+        "b2.rut.20"
+      ],
+      "targetMinutesFull": 20,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-B2-02",
+      "titleKey": "mission.b2.02.title",
+      "summaryKey": "mission.b2.02.summary",
+      "entryNode": "b2.dem.01",
+      "exitNodes": [
+        "b2.khu.01"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.dem"
+      ],
+      "rooms": [
+        "room.b2.bo_dem_tat",
+        "room.b2.bo_dem"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.dem.01",
+        "b2.khu.01",
+        "b2.dem.27",
+        "b2.dem.28"
+      ],
+      "targetMinutesFull": 25,
+      "targetMinutesBuild": 3.5,
+      "changes": [
+        "action",
+        "relation"
+      ]
+    },
+    {
+      "id": "M-B2-03",
+      "titleKey": "mission.b2.03.title",
+      "summaryKey": "mission.b2.03.summary",
+      "entryNode": "b2.van.01",
+      "exitNodes": [
+        "b2.khu.03"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.van"
+      ],
+      "rooms": [
+        "room.b2.van_xoay"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.van.01",
+        "b2.khu.01",
+        "b2.van.17"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 2.5,
+      "changes": [
+        "knowledge",
+        "action"
+      ]
+    },
+    {
+      "id": "M-B2-04",
+      "titleKey": "mission.b2.04.title",
+      "summaryKey": "mission.b2.04.summary",
+      "entryNode": "b2.tach.01",
+      "exitNodes": [
+        "b2.khu.03"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.tach"
+      ],
+      "rooms": [
+        "room.b2.co_lap"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.khu.03",
+        "b2.tach.42"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 2.5,
+      "changes": [
+        "action",
+        "relation"
+      ]
+    },
+    {
+      "id": "M-B2-05",
+      "titleKey": "mission.b2.05.title",
+      "summaryKey": "mission.b2.05.summary",
+      "entryNode": "b2.tangmot.01",
+      "exitNodes": [
+        "b2.khu.03"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.tangmot",
+        "scene.b2.dungkhi",
+        "scene.b2.mat",
+        "scene.b2.lang"
+      ],
+      "rooms": [
+        "room.b2.tieng_chan",
+        "room.b2.tieng_chan_den"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.khu.03",
+        "b2.tangmot.50"
+      ],
+      "targetMinutesFull": 10,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "knowledge",
+        "relation"
+      ]
+    },
+    {
+      "id": "M-B2-06",
+      "titleKey": "mission.b2.06.title",
+      "summaryKey": "mission.b2.06.summary",
+      "entryNode": "b2.mach.01",
+      "exitNodes": [
+        "b2.ket.33"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.mach",
+        "scene.b2.ket",
+        "scene.b2.hetbang",
+        "scene.b2.thinh",
+        "scene.b2.tiep",
+        "scene.b2.han",
+        "scene.b2.dat",
+        "scene.b2.tcc"
+      ],
+      "rooms": [
+        "room.b2.ba_bong",
+        "room.b2.mach_chuyen",
+        "room.b2.hanh_lang_lich",
+        "room.b2.tcc_1",
+        "room.b2.tcc_2"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.mach.01",
+        "b2.khu.03",
+        "b2.mach.25",
+        "b2.ket.01",
+        "b2.tcc.09",
+        "b2.tcc.17"
+      ],
+      "targetMinutesFull": 35,
+      "targetMinutesBuild": 4,
+      "changes": [
+        "action",
+        "relation"
+      ]
+    },
+    {
+      "id": "M-B2-07",
+      "titleKey": "mission.b2.07.title",
+      "summaryKey": "mission.b2.07.summary",
+      "entryNode": "b2.ham.02",
+      "exitNodes": [
+        "b2.khu.01"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.ham"
+      ],
+      "rooms": [
+        "room.b2.ham_cap"
+      ],
+      "checkpointNodes": [
+        "b2.khu.01"
+      ],
+      "targetMinutesFull": 5,
+      "targetMinutesBuild": 1.5,
+      "changes": [
+        "knowledge",
+        "action"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-B2-08",
+      "titleKey": "mission.b2.08.title",
+      "summaryKey": "mission.b2.08.summary",
+      "entryNode": "b2.banh.02",
+      "exitNodes": [
+        "b2.khu.01"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.banh"
+      ],
+      "rooms": [
+        "room.b2.banh_xe"
+      ],
+      "checkpointNodes": [
+        "b2.khu.01"
+      ],
+      "targetMinutesFull": 6,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "relation",
+        "action"
+      ],
+      "optional": true,
+      "failNode": "b2.ve.01"
+    },
+    {
+      "id": "M-B2-11",
+      "titleKey": "mission.b2.11.title",
+      "summaryKey": "mission.b2.11.summary",
+      "entryNode": "b2.khep.01",
+      "exitNodes": [
+        "b2.mach.01"
+      ],
+      "scenes": [
+        "scene.b2.khep"
+      ],
+      "rooms": [
+        "room.b2.cai_hop"
+      ],
+      "checkpointNodes": [
+        "b2.khep.01",
+        "b2.khep.20",
+        "b2.khep.25",
+        "b2.khep.43"
+      ],
+      "targetMinutesFull": 8,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "action",
+        "knowledge"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "failNode": "b2.ve.01"
+    },
+    {
+      "id": "M-B2-09",
+      "titleKey": "mission.b2.09.title",
+      "summaryKey": "mission.b2.09.summary",
+      "entryNode": "b2.xo.01",
+      "exitNodes": [
+        "b2.khu.01"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.xo"
+      ],
+      "rooms": [
+        "room.b2.mang_xo"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.xo.01",
+        "b2.xo.18"
+      ],
+      "targetMinutesFull": 4,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "relation",
+        "action"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-B2-10",
+      "titleKey": "mission.b2.10.title",
+      "summaryKey": "mission.b2.10.summary",
+      "entryNode": "b2.nhip.01",
+      "exitNodes": [
+        "b2.khu.03"
+      ],
+      "enterCond": {
+        "eq": [
+          "$d2",
+          "B2"
+        ]
+      },
+      "scenes": [
+        "scene.b2.nhip"
+      ],
+      "rooms": [
+        "room.b2.nhip_mot",
+        "room.b2.nhip_hai",
+        "room.b2.nhip_ba"
+      ],
+      "failNode": "b2.ve.01",
+      "checkpointNodes": [
+        "b2.nhip.01",
+        "b2.nhip.07",
+        "b2.nhip.11",
+        "b2.nhip.23"
+      ],
+      "targetMinutesFull": 5,
+      "targetMinutesBuild": 2.5,
+      "changes": [
+        "relation",
+        "knowledge",
+        "action"
+      ],
+      "optional": true
+    }
+  ]
+}

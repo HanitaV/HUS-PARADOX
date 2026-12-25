@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "prop/prop.fold",
+  "note": "Tấm giấy khổng lồ gập đứng thành vách, nếp gấp sáng, mép đỏ.",
+  "render": "strip",
+  "size": [40,48],
+  "anchor": [20,48],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","r1":"c.prop.a.to_goc:2"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[21,9,33,18,33,48,17,48]},
+    {"t":"poly","c":"pk","p":[29,15,33,18,33,48,29,48]},
+    {"t":"poly","c":"pa","p":[7,48,15,7,21,9,17,48]},
+    {"t":"poly","c":"pw","p":[7,48,15,7,17,8,11,48]},
+    {"t":"line","c":"r1","p":[21,9,17,47]},
+    {"t":"line","c":"pd","p":[12,24,18,26]},
+    {"t":"line","c":"pd","p":[11,34,17,35]},
+    {"t":"line","c":"pk","p":[21,26,32,32]},
+    {"t":"line","c":"pk","p":[20,36,32,41]}
+  ]
+}

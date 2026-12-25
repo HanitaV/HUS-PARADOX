@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "key": "prop/prop.gt.thuoc_chan",
+  "note": "Thước dựng làm chốt chặn, vạch dài ngắn xen kẽ, đế sắt.",
+  "render": "strip",
+  "size": [16,56],
+  "anchor": [8,56],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","s1":"c.scene.metal:0","sk":"c.scene.metal:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":4,"y":11,"w":8,"h":45},
+    {"t":"rect","c":"w2","x":4,"y":11,"w":6,"h":44},
+    {"t":"rect","c":"pw","x":4,"y":11,"w":1,"h":44},
+    {"t":"rect","c":"ink","x":5,"y":13,"w":5,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":16,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":19,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":22,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":25,"w":5,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":28,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":31,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":34,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":37,"w":5,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":40,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":43,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":46,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":5,"y":49,"w":5,"h":1},
+    {"t":"rect","c":"sk","x":2,"y":52,"w":12,"h":4},
+    {"t":"rect","c":"s1","x":2,"y":52,"w":12,"h":1},
+    {"t":"ellipse","c":"ink","x":8,"y":12,"rx":1,"ry":1}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/obj.beast.long_vu",
+  "note": "Lông vũ giấy lao tới: lá dài thuôn, sống lông tối, hai khía ở mép, cuống trơ phía sau.",
+  "render": "strip",
+  "size": [28,16],
+  "anchor": [14,16],
+  "palette": {"ink":"ink","v0":"c.obj.beast.long_vu:0","v1":"c.obj.beast.long_vu:1","v2":"c.obj.beast.long_vu:2"},
+  "shapes": [
+    {"t":"poly","c":"v1","p":[7,14,10,10,16,8,24,11,17,15,10,16]},
+    {"t":"poly","c":"v0","p":[7,13,10,10,16,8,24,11]},
+    {"t":"poly","c":"v2","p":[10,16,9,13,17,13,17,15]},
+    {"t":"line","c":"v1","p":[3,14,7,13,22,11]},
+    {"t":"line","c":"ink","p":[11,15,13,13]},
+    {"t":"line","c":"ink","p":[15,15,17,13]},
+    {"t":"line","c":"ink","p":[12,9,13,11]}
+  ]
+}

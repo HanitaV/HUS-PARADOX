@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "scenery/fan",
+  "note": "Quạt trần cánh sắt, cần dài. Ba cánh quay đều.",
+  "size": [64,104],
+  "anchor": [32,104],
+  "flip": false,
+  "outline": true,
+  "palette": {"m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","gr":"c.scene.tone.t1.a:1","gr2":"theme.hamic.accent"},
+  "parts": [
+    {"id":"rod","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"m1","x":-1,"y":-102,"w":2,"h":13}]},
+    {"id":"disk","pivot":[0,-86],"z":2,"shapes":[]},
+    {"id":"blade0","parent":"disk","pivot":[0,0],"z":2,"shapes":[{"t":"poly","c":"gr","p":[5,-5,27,-6,27,6,5,5]}]},
+    {"id":"blade1","parent":"disk","pivot":[0,0],"z":2,"shapes":[{"t":"poly","c":"gr2","p":[5,-5,27,-6,27,6,5,5]}]},
+    {"id":"blade2","parent":"disk","pivot":[0,0],"z":2,"shapes":[{"t":"poly","c":"gr","p":[5,-5,27,-6,27,6,5,5]}]},
+    {"id":"hub","pivot":[0,0],"z":3,"shapes":[{"t":"ellipse","c":"m2","x":0,"y":-87,"rx":6,"ry":3},{"t":"rect","c":"m1","x":-3,"y":-84,"w":6,"h":2}]}
+  ],
+  "anims": {
+    "base": { "ticks":128,"loop":true,"step":4, "keys": [
+      {"t":0,"parts":{"blade0":{"r":0},"blade1":{"r":120},"blade2":{"r":240},"disk":{"sy":0.35}}},
+      {"t":127,"parts":{"blade0":{"r":357.188},"blade1":{"r":477.188},"blade2":{"r":597.188},"disk":{"sy":0.35}}}
+    ] }
+  }
+}

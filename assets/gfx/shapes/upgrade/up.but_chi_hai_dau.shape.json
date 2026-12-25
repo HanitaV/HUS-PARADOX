@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "upgrade/up.but_chi_hai_dau",
+  "note": "Bút chì gọt nhọn hai đầu, đai vàng ở giữa.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","w2":"c.prop.a1.nua_muc_luc:0","r2":"c.kien:2","m1":"c.prop.c.phich_nuoc:0","y2":"c.scene.t5_light:2","y1":"c.son:2","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"poly","c":"ink","p":[1,22,3,17,6,20]},
+    {"t":"poly","c":"w2","p":[2,20,4,15,8,19,3,21]},
+    {"t":"poly","c":"ink","p":[22,1,20,6,17,3]},
+    {"t":"poly","c":"w2","p":[21,3,19,8,15,4,20,2]},
+    {"t":"poly","c":"y0","p":[4,15,15,4,19,8,8,19]},
+    {"t":"poly","c":"y1","p":[4,15,15,4,17,6,6,17]},
+    {"t":"line","c":"y2","p":[5,14,14,5]},
+    {"t":"poly","c":"m1","p":[9,10,11,8,15,12,13,14]},
+    {"t":"line","c":"r2","p":[9,10,11,8]},
+    {"t":"rect","c":"ink","x":1,"y":21,"w":2,"h":2},
+    {"t":"rect","c":"ink","x":21,"y":1,"w":2,"h":2}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "key": "prop/prop.c.cho_doi/wait.filling",
+  "note": "Chỗ chờ đang có người tới: cặp sách đã đặt, viền liền nửa dưới.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"pw":"c.prop.c.cho_doi:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","m1":"c.prop.c.phich_nuoc:0","m0":"c.prop.c.phich_nuoc:1","y1":"c.son:2"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":4,"y":21,"w":24,"h":4},
+    {"t":"rect","c":"w1","x":4,"y":20,"w":24,"h":3},
+    {"t":"rect","c":"w2","x":4,"y":20,"w":24,"h":1},
+    {"t":"rect","c":"w0","x":6,"y":25,"w":3,"h":7},
+    {"t":"rect","c":"w0","x":23,"y":25,"w":3,"h":7},
+    {"t":"rect","c":"w1","x":6,"y":25,"w":1,"h":7},
+    {"t":"rect","c":"w1","x":23,"y":25,"w":1,"h":7},
+    {"t":"repeat","nx":3,"ny":1,"dx":4,"dy":0,"shapes":[{"t":"rect","c":"pw","x":11,"y":5,"w":2,"h":1}]},
+    {"t":"rect","c":"pw","x":9,"y":9,"w":1,"h":2},
+    {"t":"rect","c":"pw","x":22,"y":9,"w":1,"h":2},
+    {"t":"rect","c":"pw","x":9,"y":13,"w":1,"h":7},
+    {"t":"rect","c":"pw","x":22,"y":13,"w":1,"h":7},
+    {"t":"line","c":"w0","p":[14,13,16,11,18,13]},
+    {"t":"rect","c":"m0","x":11,"y":13,"w":10,"h":7},
+    {"t":"rect","c":"m1","x":11,"y":13,"w":9,"h":6},
+    {"t":"rect","c":"y1","x":15,"y":15,"w":2,"h":2}
+  ]
+}

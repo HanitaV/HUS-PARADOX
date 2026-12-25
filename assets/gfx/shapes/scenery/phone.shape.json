@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "scenery/phone",
+  "note": "Điện thoại dựng trên bàn, màn sáng trống.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","m1":"c.scene.tone.hamic.a:2","m3":"c.scene.wood:2","g2":"c.scene.tone.signal.a:2"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":20,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w0","x":41,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w1","x":20,"y":89,"w":24,"h":3},
+    {"t":"rect","c":"w2","x":17,"y":86,"w":30,"h":3},
+    {"t":"rect","c":"w3","x":17,"y":86,"w":30,"h":1},
+    {"t":"rect","c":"m1","x":27,"y":84,"w":10,"h":2},
+    {"t":"rect","c":"ink","x":26,"y":67,"w":11,"h":18},
+    {"t":"rect","c":"g2","x":27,"y":69,"w":9,"h":14},
+    {"t":"rect","c":"m3","x":27,"y":69,"w":9,"h":2}
+  ]
+}

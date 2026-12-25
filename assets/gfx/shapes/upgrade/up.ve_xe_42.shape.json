@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "upgrade/up.ve_xe_42",
+  "note": "Vé xe buýt để trống, răng cưa hai đầu, một lỗ bấm.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","pa":"c.prop.fold:0","pd":"c.prop.fold:1","g2":"c.linh:2","g1":"c.scene.t5_roof:0"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[2,11,18,4,22,13,6,20]},
+    {"t":"poly","c":"pa","p":[2,10,18,3,21,11,5,18]},
+    {"t":"poly","c":"g1","p":[2,10,7,8,10,16,5,18]},
+    {"t":"poly","c":"g2","p":[3,10,6,9,7,11,4,12]},
+    {"t":"rect","c":"ink","x":8,"y":8,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":9,"y":10,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":10,"y":12,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":10,"y":14,"w":1,"h":1},
+    {"t":"line","c":"pd","p":[11,9,17,6]},
+    {"t":"line","c":"pd","p":[12,12,16,10]},
+    {"t":"ellipse","c":"ink","x":17,"y":10.5,"rx":1.6,"ry":1.6}
+  ]
+}

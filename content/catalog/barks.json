@@ -1,0 +1,1653 @@
+{
+  "_note": "Bark trận, app đọc bằng src/app/barks.ts. key = locale key; cùng fighterId và when thì các câu thay phiên nhau; when = lúc gọi, chỉ nhận các giá trị khai trong RANK của tệp đó hoặc move:<moveId>. Hai câu cách nhau ít nhất 6 giây; hp.low tối đa một lần mỗi người mỗi trận.",
+  "barks": [
+    {
+      "fighterId": "dat",
+      "when": "match.start",
+      "key": "fighter.dat.bark.start"
+    },
+    {
+      "fighterId": "dat",
+      "when": "tag.in",
+      "key": "fighter.dat.bark.tag_in"
+    },
+    {
+      "fighterId": "dat",
+      "when": "move:move.dat.toan",
+      "key": "fighter.dat.bark.toan"
+    },
+    {
+      "fighterId": "dat",
+      "when": "move:move.dat.ly",
+      "key": "fighter.dat.bark.ly"
+    },
+    {
+      "fighterId": "dat",
+      "when": "move:move.dat.hoa",
+      "key": "fighter.dat.bark.hoa"
+    },
+    {
+      "fighterId": "dat",
+      "when": "move:move.dat.sinh",
+      "key": "fighter.dat.bark.sinh"
+    },
+    {
+      "fighterId": "dat",
+      "when": "sheets.chain",
+      "key": "fighter.dat.bark.chain"
+    },
+    {
+      "fighterId": "dat",
+      "when": "sheets.full",
+      "key": "fighter.dat.bark.full"
+    },
+    {
+      "fighterId": "dat",
+      "when": "sheets.read",
+      "key": "fighter.dat.bark.read"
+    },
+    {
+      "fighterId": "dat",
+      "when": "sheets.miss",
+      "key": "fighter.dat.bark.miss"
+    },
+    {
+      "fighterId": "dat",
+      "when": "ultimate",
+      "key": "fighter.dat.bark.ultimate"
+    },
+    {
+      "fighterId": "dat",
+      "when": "assist",
+      "key": "fighter.dat.bark.assist"
+    },
+    {
+      "fighterId": "dat",
+      "when": "hp.low",
+      "key": "fighter.dat.bark.low"
+    },
+    {
+      "fighterId": "dat",
+      "when": "match.win",
+      "key": "fighter.dat.bark.win"
+    },
+    {
+      "fighterId": "dat",
+      "when": "ko",
+      "key": "fighter.dat.bark.ko"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "match.start",
+      "key": "fighter.quyen.bark.start"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "tag.in",
+      "key": "fighter.quyen.bark.tag_in"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "move:move.quyen.skill1",
+      "key": "fighter.quyen.bark.replay"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "move:move.quyen.recite",
+      "key": "fighter.quyen.bark.recite"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "tape.empty",
+      "key": "fighter.quyen.bark.empty"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "ultimate",
+      "key": "fighter.quyen.bark.ultimate"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "assist",
+      "key": "fighter.quyen.bark.assist"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "hp.low",
+      "key": "fighter.quyen.bark.low"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "match.win",
+      "key": "fighter.quyen.bark.win"
+    },
+    {
+      "fighterId": "quyen",
+      "when": "ko",
+      "key": "fighter.quyen.bark.ko"
+    },
+    {
+      "fighterId": "lang",
+      "when": "match.start",
+      "key": "fighter.lang.bark.start"
+    },
+    {
+      "fighterId": "lang",
+      "when": "tag.in",
+      "key": "fighter.lang.bark.tag_in"
+    },
+    {
+      "fighterId": "lang",
+      "when": "wipe.hit",
+      "key": "fighter.lang.bark.wipe"
+    },
+    {
+      "fighterId": "lang",
+      "when": "wipe.nothing",
+      "key": "fighter.lang.bark.nothing"
+    },
+    {
+      "fighterId": "lang",
+      "when": "move:move.lang.skill2",
+      "key": "fighter.lang.bark.absent"
+    },
+    {
+      "fighterId": "lang",
+      "when": "ultimate",
+      "key": "fighter.lang.bark.ultimate"
+    },
+    {
+      "fighterId": "lang",
+      "when": "assist",
+      "key": "fighter.lang.bark.assist"
+    },
+    {
+      "fighterId": "lang",
+      "when": "hp.low",
+      "key": "fighter.lang.bark.low"
+    },
+    {
+      "fighterId": "lang",
+      "when": "match.win",
+      "key": "fighter.lang.bark.win"
+    },
+    {
+      "fighterId": "lang",
+      "when": "ko",
+      "key": "fighter.lang.bark.ko"
+    },
+    {
+      "fighterId": "huan",
+      "when": "match.start",
+      "key": "fighter.huan.bark.start"
+    },
+    {
+      "fighterId": "huan",
+      "when": "tag.in",
+      "key": "fighter.huan.bark.tag_in"
+    },
+    {
+      "fighterId": "huan",
+      "when": "move:move.huan.skill1",
+      "key": "fighter.huan.bark.stamp"
+    },
+    {
+      "fighterId": "huan",
+      "when": "stamp.seal",
+      "key": "fighter.huan.bark.seal"
+    },
+    {
+      "fighterId": "huan",
+      "when": "stamp.peel",
+      "key": "fighter.huan.bark.peel"
+    },
+    {
+      "fighterId": "huan",
+      "when": "move:move.huan.skill2",
+      "key": "fighter.huan.bark.collect"
+    },
+    {
+      "fighterId": "huan",
+      "when": "ultimate",
+      "key": "fighter.huan.bark.ultimate"
+    },
+    {
+      "fighterId": "huan",
+      "when": "assist",
+      "key": "fighter.huan.bark.assist"
+    },
+    {
+      "fighterId": "huan",
+      "when": "hp.low",
+      "key": "fighter.huan.bark.low"
+    },
+    {
+      "fighterId": "huan",
+      "when": "match.win",
+      "key": "fighter.huan.bark.win"
+    },
+    {
+      "fighterId": "huan",
+      "when": "ko",
+      "key": "fighter.huan.bark.ko"
+    },
+    {
+      "fighterId": "kien",
+      "when": "match.start",
+      "key": "fighter.kien.bark.start"
+    },
+    {
+      "fighterId": "kien",
+      "when": "tag.in",
+      "key": "fighter.kien.bark.tag_in"
+    },
+    {
+      "fighterId": "kien",
+      "when": "move:move.kien.skill1",
+      "key": "fighter.kien.bark.horn"
+    },
+    {
+      "fighterId": "kien",
+      "when": "move:move.kien.skill2",
+      "key": "fighter.kien.bark.signal"
+    },
+    {
+      "fighterId": "kien",
+      "when": "ultimate",
+      "key": "fighter.kien.bark.ultimate"
+    },
+    {
+      "fighterId": "kien",
+      "when": "assist",
+      "key": "fighter.kien.bark.assist"
+    },
+    {
+      "fighterId": "kien",
+      "when": "hp.low",
+      "key": "fighter.kien.bark.low"
+    },
+    {
+      "fighterId": "kien",
+      "when": "match.win",
+      "key": "fighter.kien.bark.win"
+    },
+    {
+      "fighterId": "kien",
+      "when": "ko",
+      "key": "fighter.kien.bark.ko"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "match.start",
+      "key": "fighter.ngu.bark.start"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "tag.in",
+      "key": "fighter.ngu.bark.tag_in"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "move:move.ngu.skill1",
+      "key": "fighter.ngu.bark.card"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "move:move.ngu.swap",
+      "key": "fighter.ngu.bark.swap"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "move:move.ngu.skill2",
+      "key": "fighter.ngu.bark.clause"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "ultimate",
+      "key": "fighter.ngu.bark.ultimate"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "assist",
+      "key": "fighter.ngu.bark.assist"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "hp.low",
+      "key": "fighter.ngu.bark.low"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "match.win",
+      "key": "fighter.ngu.bark.win"
+    },
+    {
+      "fighterId": "ngu",
+      "when": "ko",
+      "key": "fighter.ngu.bark.ko"
+    },
+    {
+      "fighterId": "thu",
+      "when": "match.start",
+      "key": "fighter.thu.bark.start"
+    },
+    {
+      "fighterId": "thu",
+      "when": "tag.in",
+      "key": "fighter.thu.bark.tag_in"
+    },
+    {
+      "fighterId": "thu",
+      "when": "move:move.thu.skill1",
+      "key": "fighter.thu.bark.hold"
+    },
+    {
+      "fighterId": "thu",
+      "when": "move:move.thu.skill2",
+      "key": "fighter.thu.bark.mend"
+    },
+    {
+      "fighterId": "thu",
+      "when": "ultimate",
+      "key": "fighter.thu.bark.ultimate"
+    },
+    {
+      "fighterId": "thu",
+      "when": "assist",
+      "key": "fighter.thu.bark.assist"
+    },
+    {
+      "fighterId": "thu",
+      "when": "hp.low",
+      "key": "fighter.thu.bark.low"
+    },
+    {
+      "fighterId": "thu",
+      "when": "match.win",
+      "key": "fighter.thu.bark.win"
+    },
+    {
+      "fighterId": "thu",
+      "when": "ko",
+      "key": "fighter.thu.bark.ko"
+    },
+    {
+      "fighterId": "giang",
+      "when": "match.start",
+      "key": "fighter.giang.bark.start"
+    },
+    {
+      "fighterId": "giang",
+      "when": "tag.in",
+      "key": "fighter.giang.bark.tag_in"
+    },
+    {
+      "fighterId": "giang",
+      "when": "move:move.giang.skill1",
+      "key": "fighter.giang.bark.grab"
+    },
+    {
+      "fighterId": "giang",
+      "when": "move:move.giang.skill2",
+      "key": "fighter.giang.bark.slide"
+    },
+    {
+      "fighterId": "giang",
+      "when": "ultimate",
+      "key": "fighter.giang.bark.ultimate"
+    },
+    {
+      "fighterId": "giang",
+      "when": "assist",
+      "key": "fighter.giang.bark.assist"
+    },
+    {
+      "fighterId": "giang",
+      "when": "hp.low",
+      "key": "fighter.giang.bark.low"
+    },
+    {
+      "fighterId": "giang",
+      "when": "match.win",
+      "key": "fighter.giang.bark.win"
+    },
+    {
+      "fighterId": "giang",
+      "when": "ko",
+      "key": "fighter.giang.bark.ko"
+    },
+    {
+      "fighterId": "an",
+      "when": "match.start",
+      "key": "fighter.an.bark.start"
+    },
+    {
+      "fighterId": "an",
+      "when": "match.start",
+      "key": "fighter.an.bark.start_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "tag.in",
+      "key": "fighter.an.bark.tag_in"
+    },
+    {
+      "fighterId": "an",
+      "when": "tag.in",
+      "key": "fighter.an.bark.tag_in_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill1",
+      "key": "fighter.an.bark.skill1"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill1",
+      "key": "fighter.an.bark.skill1_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill2",
+      "key": "fighter.an.bark.skill2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill2",
+      "key": "fighter.an.bark.skill2_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.recall",
+      "key": "fighter.an.bark.recall"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.recall",
+      "key": "fighter.an.bark.recall_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "ultimate",
+      "key": "fighter.an.bark.ultimate"
+    },
+    {
+      "fighterId": "an",
+      "when": "ultimate",
+      "key": "fighter.an.bark.ultimate_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "assist",
+      "key": "fighter.an.bark.assist"
+    },
+    {
+      "fighterId": "an",
+      "when": "assist",
+      "key": "fighter.an.bark.assist_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "hp.low",
+      "key": "fighter.an.bark.low"
+    },
+    {
+      "fighterId": "an",
+      "when": "hp.low",
+      "key": "fighter.an.bark.low_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "match.win",
+      "key": "fighter.an.bark.win"
+    },
+    {
+      "fighterId": "an",
+      "when": "match.win",
+      "key": "fighter.an.bark.win_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "ko",
+      "key": "fighter.an.bark.ko"
+    },
+    {
+      "fighterId": "an",
+      "when": "ko",
+      "key": "fighter.an.bark.ko_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.start",
+      "key": "fighter.quang.bark.start"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.start",
+      "key": "fighter.quang.bark.start_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "tag.in",
+      "key": "fighter.quang.bark.tag_in"
+    },
+    {
+      "fighterId": "quang",
+      "when": "tag.in",
+      "key": "fighter.quang.bark.tag_in_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill1",
+      "key": "fighter.quang.bark.skill1"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill1",
+      "key": "fighter.quang.bark.skill1_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill2",
+      "key": "fighter.quang.bark.skill2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill2",
+      "key": "fighter.quang.bark.skill2_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ultimate",
+      "key": "fighter.quang.bark.ultimate"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ultimate",
+      "key": "fighter.quang.bark.ultimate_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "assist",
+      "key": "fighter.quang.bark.assist"
+    },
+    {
+      "fighterId": "quang",
+      "when": "assist",
+      "key": "fighter.quang.bark.assist_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "hp.low",
+      "key": "fighter.quang.bark.low"
+    },
+    {
+      "fighterId": "quang",
+      "when": "hp.low",
+      "key": "fighter.quang.bark.low_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.win",
+      "key": "fighter.quang.bark.win"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.win",
+      "key": "fighter.quang.bark.win_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ko",
+      "key": "fighter.quang.bark.ko"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ko",
+      "key": "fighter.quang.bark.ko_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.start",
+      "key": "fighter.linh.bark.start"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.start",
+      "key": "fighter.linh.bark.start_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "tag.in",
+      "key": "fighter.linh.bark.tag_in"
+    },
+    {
+      "fighterId": "linh",
+      "when": "tag.in",
+      "key": "fighter.linh.bark.tag_in_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill1",
+      "key": "fighter.linh.bark.skill1"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill1",
+      "key": "fighter.linh.bark.skill1_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill2",
+      "key": "fighter.linh.bark.skill2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill2",
+      "key": "fighter.linh.bark.skill2_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ultimate",
+      "key": "fighter.linh.bark.ultimate"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ultimate",
+      "key": "fighter.linh.bark.ultimate_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "assist",
+      "key": "fighter.linh.bark.assist"
+    },
+    {
+      "fighterId": "linh",
+      "when": "assist",
+      "key": "fighter.linh.bark.assist_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "hp.low",
+      "key": "fighter.linh.bark.low"
+    },
+    {
+      "fighterId": "linh",
+      "when": "hp.low",
+      "key": "fighter.linh.bark.low_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.win",
+      "key": "fighter.linh.bark.win"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.win",
+      "key": "fighter.linh.bark.win_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ko",
+      "key": "fighter.linh.bark.ko"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ko",
+      "key": "fighter.linh.bark.ko_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.start",
+      "key": "fighter.son.bark.start"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.start",
+      "key": "fighter.son.bark.start_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "tag.in",
+      "key": "fighter.son.bark.tag_in"
+    },
+    {
+      "fighterId": "son",
+      "when": "tag.in",
+      "key": "fighter.son.bark.tag_in_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill1",
+      "key": "fighter.son.bark.skill1"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill1",
+      "key": "fighter.son.bark.skill1_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill2",
+      "key": "fighter.son.bark.skill2"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill2",
+      "key": "fighter.son.bark.skill2_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "ultimate",
+      "key": "fighter.son.bark.ultimate"
+    },
+    {
+      "fighterId": "son",
+      "when": "ultimate",
+      "key": "fighter.son.bark.ultimate_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "assist",
+      "key": "fighter.son.bark.assist"
+    },
+    {
+      "fighterId": "son",
+      "when": "assist",
+      "key": "fighter.son.bark.assist_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "hp.low",
+      "key": "fighter.son.bark.low"
+    },
+    {
+      "fighterId": "son",
+      "when": "hp.low",
+      "key": "fighter.son.bark.low_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.win",
+      "key": "fighter.son.bark.win"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.win",
+      "key": "fighter.son.bark.win_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "ko",
+      "key": "fighter.son.bark.ko"
+    },
+    {
+      "fighterId": "son",
+      "when": "ko",
+      "key": "fighter.son.bark.ko_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.start",
+      "key": "fighter.minh.bark.start"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.start",
+      "key": "fighter.minh.bark.start_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "tag.in",
+      "key": "fighter.minh.bark.tag_in"
+    },
+    {
+      "fighterId": "minh",
+      "when": "tag.in",
+      "key": "fighter.minh.bark.tag_in_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill1",
+      "key": "fighter.minh.bark.skill1"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill1",
+      "key": "fighter.minh.bark.skill1_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill2",
+      "key": "fighter.minh.bark.skill2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill2",
+      "key": "fighter.minh.bark.skill2_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ultimate",
+      "key": "fighter.minh.bark.ultimate"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ultimate",
+      "key": "fighter.minh.bark.ultimate_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "assist",
+      "key": "fighter.minh.bark.assist"
+    },
+    {
+      "fighterId": "minh",
+      "when": "assist",
+      "key": "fighter.minh.bark.assist_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "hp.low",
+      "key": "fighter.minh.bark.low"
+    },
+    {
+      "fighterId": "minh",
+      "when": "hp.low",
+      "key": "fighter.minh.bark.low_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.win",
+      "key": "fighter.minh.bark.win"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.win",
+      "key": "fighter.minh.bark.win_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ko",
+      "key": "fighter.minh.bark.ko"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ko",
+      "key": "fighter.minh.bark.ko_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.start",
+      "key": "fighter.vy.bark.start"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.start",
+      "key": "fighter.vy.bark.start_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "tag.in",
+      "key": "fighter.vy.bark.tag_in"
+    },
+    {
+      "fighterId": "vy",
+      "when": "tag.in",
+      "key": "fighter.vy.bark.tag_in_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill1",
+      "key": "fighter.vy.bark.skill1"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill1",
+      "key": "fighter.vy.bark.skill1_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill2",
+      "key": "fighter.vy.bark.skill2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill2",
+      "key": "fighter.vy.bark.skill2_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ultimate",
+      "key": "fighter.vy.bark.ultimate"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ultimate",
+      "key": "fighter.vy.bark.ultimate_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "assist",
+      "key": "fighter.vy.bark.assist"
+    },
+    {
+      "fighterId": "vy",
+      "when": "assist",
+      "key": "fighter.vy.bark.assist_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "hp.low",
+      "key": "fighter.vy.bark.low"
+    },
+    {
+      "fighterId": "vy",
+      "when": "hp.low",
+      "key": "fighter.vy.bark.low_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.win",
+      "key": "fighter.vy.bark.win"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.win",
+      "key": "fighter.vy.bark.win_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ko",
+      "key": "fighter.vy.bark.ko"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ko",
+      "key": "fighter.vy.bark.ko_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.start",
+      "key": "fighter.duong.bark.start"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.start",
+      "key": "fighter.duong.bark.start_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "tag.in",
+      "key": "fighter.duong.bark.tag_in"
+    },
+    {
+      "fighterId": "duong",
+      "when": "tag.in",
+      "key": "fighter.duong.bark.tag_in_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill1",
+      "key": "fighter.duong.bark.skill1"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill1",
+      "key": "fighter.duong.bark.skill1_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill2",
+      "key": "fighter.duong.bark.skill2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill2",
+      "key": "fighter.duong.bark.skill2_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ultimate",
+      "key": "fighter.duong.bark.ultimate"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ultimate",
+      "key": "fighter.duong.bark.ultimate_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "assist",
+      "key": "fighter.duong.bark.assist"
+    },
+    {
+      "fighterId": "duong",
+      "when": "assist",
+      "key": "fighter.duong.bark.assist_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "hp.low",
+      "key": "fighter.duong.bark.low"
+    },
+    {
+      "fighterId": "duong",
+      "when": "hp.low",
+      "key": "fighter.duong.bark.low_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.win",
+      "key": "fighter.duong.bark.win"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.win",
+      "key": "fighter.duong.bark.win_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ko",
+      "key": "fighter.duong.bark.ko"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ko",
+      "key": "fighter.duong.bark.ko_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.start",
+      "key": "fighter.lam.bark.start"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.start",
+      "key": "fighter.lam.bark.start_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "tag.in",
+      "key": "fighter.lam.bark.tag_in"
+    },
+    {
+      "fighterId": "lam",
+      "when": "tag.in",
+      "key": "fighter.lam.bark.tag_in_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill1",
+      "key": "fighter.lam.bark.skill1"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill1",
+      "key": "fighter.lam.bark.skill1_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill2",
+      "key": "fighter.lam.bark.skill2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill2",
+      "key": "fighter.lam.bark.skill2_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ultimate",
+      "key": "fighter.lam.bark.ultimate"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ultimate",
+      "key": "fighter.lam.bark.ultimate_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "assist",
+      "key": "fighter.lam.bark.assist"
+    },
+    {
+      "fighterId": "lam",
+      "when": "assist",
+      "key": "fighter.lam.bark.assist_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "hp.low",
+      "key": "fighter.lam.bark.low"
+    },
+    {
+      "fighterId": "lam",
+      "when": "hp.low",
+      "key": "fighter.lam.bark.low_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.win",
+      "key": "fighter.lam.bark.win"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.win",
+      "key": "fighter.lam.bark.win_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ko",
+      "key": "fighter.lam.bark.ko"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ko",
+      "key": "fighter.lam.bark.ko_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.start",
+      "key": "fighter.phong.bark.start"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.start",
+      "key": "fighter.phong.bark.start_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "tag.in",
+      "key": "fighter.phong.bark.tag_in"
+    },
+    {
+      "fighterId": "phong",
+      "when": "tag.in",
+      "key": "fighter.phong.bark.tag_in_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill1",
+      "key": "fighter.phong.bark.skill1"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill1",
+      "key": "fighter.phong.bark.skill1_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill2",
+      "key": "fighter.phong.bark.skill2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill2",
+      "key": "fighter.phong.bark.skill2_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ultimate",
+      "key": "fighter.phong.bark.ultimate"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ultimate",
+      "key": "fighter.phong.bark.ultimate_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "assist",
+      "key": "fighter.phong.bark.assist"
+    },
+    {
+      "fighterId": "phong",
+      "when": "assist",
+      "key": "fighter.phong.bark.assist_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "hp.low",
+      "key": "fighter.phong.bark.low"
+    },
+    {
+      "fighterId": "phong",
+      "when": "hp.low",
+      "key": "fighter.phong.bark.low_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.win",
+      "key": "fighter.phong.bark.win"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.win",
+      "key": "fighter.phong.bark.win_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ko",
+      "key": "fighter.phong.bark.ko"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ko",
+      "key": "fighter.phong.bark.ko_2"
+    }
+  ],
+  "_altsNote": "Câu thứ hai cho cùng người, cùng lúc gọi. src/app/barks.ts hiện chỉ giữ một câu mỗi lúc gọi nên CHƯA phát các câu này; cần mã chọn giữa barks và alts.",
+  "alts": [
+    {
+      "fighterId": "an",
+      "when": "match.start",
+      "key": "fighter.an.bark.start_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "tag.in",
+      "key": "fighter.an.bark.tag_in_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill1",
+      "key": "fighter.an.bark.skill1_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.skill2",
+      "key": "fighter.an.bark.skill2_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "move:move.an.recall",
+      "key": "fighter.an.bark.recall_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "ultimate",
+      "key": "fighter.an.bark.ultimate_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "assist",
+      "key": "fighter.an.bark.assist_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "hp.low",
+      "key": "fighter.an.bark.low_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "match.win",
+      "key": "fighter.an.bark.win_2"
+    },
+    {
+      "fighterId": "an",
+      "when": "ko",
+      "key": "fighter.an.bark.ko_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.start",
+      "key": "fighter.quang.bark.start_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "tag.in",
+      "key": "fighter.quang.bark.tag_in_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill1",
+      "key": "fighter.quang.bark.skill1_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "move:move.quang.skill2",
+      "key": "fighter.quang.bark.skill2_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ultimate",
+      "key": "fighter.quang.bark.ultimate_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "assist",
+      "key": "fighter.quang.bark.assist_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "hp.low",
+      "key": "fighter.quang.bark.low_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "match.win",
+      "key": "fighter.quang.bark.win_2"
+    },
+    {
+      "fighterId": "quang",
+      "when": "ko",
+      "key": "fighter.quang.bark.ko_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.start",
+      "key": "fighter.linh.bark.start_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "tag.in",
+      "key": "fighter.linh.bark.tag_in_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill1",
+      "key": "fighter.linh.bark.skill1_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "move:move.linh.skill2",
+      "key": "fighter.linh.bark.skill2_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ultimate",
+      "key": "fighter.linh.bark.ultimate_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "assist",
+      "key": "fighter.linh.bark.assist_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "hp.low",
+      "key": "fighter.linh.bark.low_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "match.win",
+      "key": "fighter.linh.bark.win_2"
+    },
+    {
+      "fighterId": "linh",
+      "when": "ko",
+      "key": "fighter.linh.bark.ko_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.start",
+      "key": "fighter.son.bark.start_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "tag.in",
+      "key": "fighter.son.bark.tag_in_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill1",
+      "key": "fighter.son.bark.skill1_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "move:move.son.skill2",
+      "key": "fighter.son.bark.skill2_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "ultimate",
+      "key": "fighter.son.bark.ultimate_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "assist",
+      "key": "fighter.son.bark.assist_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "hp.low",
+      "key": "fighter.son.bark.low_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "match.win",
+      "key": "fighter.son.bark.win_2"
+    },
+    {
+      "fighterId": "son",
+      "when": "ko",
+      "key": "fighter.son.bark.ko_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.start",
+      "key": "fighter.minh.bark.start_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "tag.in",
+      "key": "fighter.minh.bark.tag_in_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill1",
+      "key": "fighter.minh.bark.skill1_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "move:move.minh.skill2",
+      "key": "fighter.minh.bark.skill2_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ultimate",
+      "key": "fighter.minh.bark.ultimate_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "assist",
+      "key": "fighter.minh.bark.assist_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "hp.low",
+      "key": "fighter.minh.bark.low_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "match.win",
+      "key": "fighter.minh.bark.win_2"
+    },
+    {
+      "fighterId": "minh",
+      "when": "ko",
+      "key": "fighter.minh.bark.ko_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.start",
+      "key": "fighter.vy.bark.start_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "tag.in",
+      "key": "fighter.vy.bark.tag_in_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill1",
+      "key": "fighter.vy.bark.skill1_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "move:move.vy.skill2",
+      "key": "fighter.vy.bark.skill2_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ultimate",
+      "key": "fighter.vy.bark.ultimate_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "assist",
+      "key": "fighter.vy.bark.assist_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "hp.low",
+      "key": "fighter.vy.bark.low_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "match.win",
+      "key": "fighter.vy.bark.win_2"
+    },
+    {
+      "fighterId": "vy",
+      "when": "ko",
+      "key": "fighter.vy.bark.ko_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.start",
+      "key": "fighter.duong.bark.start_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "tag.in",
+      "key": "fighter.duong.bark.tag_in_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill1",
+      "key": "fighter.duong.bark.skill1_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "move:move.duong.skill2",
+      "key": "fighter.duong.bark.skill2_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ultimate",
+      "key": "fighter.duong.bark.ultimate_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "assist",
+      "key": "fighter.duong.bark.assist_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "hp.low",
+      "key": "fighter.duong.bark.low_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "match.win",
+      "key": "fighter.duong.bark.win_2"
+    },
+    {
+      "fighterId": "duong",
+      "when": "ko",
+      "key": "fighter.duong.bark.ko_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.start",
+      "key": "fighter.lam.bark.start_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "tag.in",
+      "key": "fighter.lam.bark.tag_in_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill1",
+      "key": "fighter.lam.bark.skill1_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "move:move.lam.skill2",
+      "key": "fighter.lam.bark.skill2_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ultimate",
+      "key": "fighter.lam.bark.ultimate_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "assist",
+      "key": "fighter.lam.bark.assist_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "hp.low",
+      "key": "fighter.lam.bark.low_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "match.win",
+      "key": "fighter.lam.bark.win_2"
+    },
+    {
+      "fighterId": "lam",
+      "when": "ko",
+      "key": "fighter.lam.bark.ko_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.start",
+      "key": "fighter.phong.bark.start_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "tag.in",
+      "key": "fighter.phong.bark.tag_in_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill1",
+      "key": "fighter.phong.bark.skill1_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "move:move.phong.skill2",
+      "key": "fighter.phong.bark.skill2_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ultimate",
+      "key": "fighter.phong.bark.ultimate_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "assist",
+      "key": "fighter.phong.bark.assist_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "hp.low",
+      "key": "fighter.phong.bark.low_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "match.win",
+      "key": "fighter.phong.bark.win_2"
+    },
+    {
+      "fighterId": "phong",
+      "when": "ko",
+      "key": "fighter.phong.bark.ko_2"
+    }
+  ]
+}

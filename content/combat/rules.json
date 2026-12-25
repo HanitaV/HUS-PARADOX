@@ -1,0 +1,61 @@
+{
+  "_note": "MỌI SỐ LIỆU LÀ GIẢ THUYẾT ĐỂ PLAYTEST, chưa đo với người chơi thật. Đơn vị: tick (1/60 giây) và pixel/tick.",
+  "physics": { "gravity": 0.38, "fallMul": 1.15, "maxFall": 7, "accel": 0.6, "friction": 0.7, "airAccel": 0.34, "stunFriction": 0.18, "coyote": 6, "jumpBuffer": 6, "jumpCut": 0.45, "pitDamage": 60 },
+  "input": { "buffer": 6 },
+  "dodge": { "total": 22, "invFrom": 1, "invTo": 14, "speed": 5.4, "cooldown": 26, "perfect": 9 },
+  "slow": { "window": 9, "ticks": 150, "cooldown": 900, "rate": 30, "rateBoss": 55, "duel": 0 },
+  "threat": { "ticks": 24, "duel": 0 },
+  "counter": { "need": 3, "chainWindow": 300, "window": 45, "mult": 2, "startup": 6, "speed": 14, "reach": 130, "reachY": 70, "boxW": 56, "boxH": 60, "stun": 40, "same": 30, "energy": 10, "duel": 0 },
+  "guard": { "poise": 100, "regen": 0.5, "regenDelay": 50, "minTicks": 7, "breakStun": 48, "moveSpeed": 0, "parryWindow": 7, "parryLockout": 24, "parryStun": 30, "parryEnergy": 12, "parryRange": 72, "parryInv": 10 },
+  "energy": { "max": 100, "start": 25, "ultimate": 75, "onHurt": 2, "onReaction": 5, "echoMul": 0.5 },
+  "tag": { "cooldown": 360, "inv": 12, "comboCost": 25, "emergencyCost": 50, "emergencyInv": 28, "exitMax": 34, "koDelay": 40, "forcedInv": 60 },
+  "assist": { "cooldown": 720 },
+  "grey": { "share": 0.4, "cap": 0.25, "regenPerTick": 0.4 },
+  "combo": { "scale": [1, 1, 1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.42, 0.35], "minScale": 0.3, "stunDecay": 0.055, "minStun": 6, "maxHits": 14, "maxTicks": 300, "resetTicks": 8, "breakInv": 45 },
+  "stall": { "ticks": 600, "drainPerTick": 0.08 },
+  "duel": { "seconds": 120 },
+  "reaction": { "maxChain": 2, "window": 300, "maxInWindow": 5, "auraTicks": 150 },
+  "enemy": { "attackTokens": 2, "spawnTicks": 24, "maxAlive": 10 },
+  "carry": { "speed": 0.85 },
+  "story": { "soloTaken": 0.37 },
+  "protect": { "perHit": 10 },
+  "corrode": { "taken": 1.2 },
+  "wrapped": { "taken": 0.5 },
+  "cancel": {
+    "normal": [
+      { "into": "normal", "from": "active", "on": "contact" },
+      { "into": "normal", "from": "recovery", "on": "always" },
+      { "into": "skill", "from": "active", "on": "contact" },
+      { "into": "ultimate", "from": "active", "on": "contact" },
+      { "into": "tag", "from": "active", "on": "hit" },
+      { "into": "dodge", "from": "recovery", "on": "contact" },
+      { "into": "jump", "from": "recovery", "on": "hit" }
+    ],
+    "air": [
+      { "into": "skill", "from": "active", "on": "contact" },
+      { "into": "ultimate", "from": "active", "on": "contact" },
+      { "into": "tag", "from": "active", "on": "hit" }
+    ],
+    "skill": [
+      { "into": "tag", "from": "active", "on": "contact" },
+      { "into": "ultimate", "from": "active", "on": "contact" }
+    ],
+    "counter": [{ "into": "skill", "from": "active", "on": "hit" }],
+    "ultimate": [],
+    "assist": [],
+    "enemy": []
+  },
+  "edgeCases": {
+    "_note": "Luật ca biên đã chốt trong code (mô tả cho dev/QA, sim không đọc khối này).",
+    "order": "Thứ tự một tick: input → Tag/hành động → di chuyển → gom MỌI đòn trúng → áp dụng → KO → phán kết quả.",
+    "doubleKo": "Đòn cùng tick đều được áp dụng, kể cả của người vừa bị hạ trong tick đó. Hai đội cùng hết người trong một tick = 'draw' / double_ko. KO xét trước hết giờ.",
+    "storyDoubleKo": "Story: xong mục tiêu cùng tick với KO cuối thì tính người chơi thắng.",
+    "tagSameTick": "Tag xử lý trước khi gom đòn, người vào sân có i-frame tag.inv: đòn trúng đúng tick Tag bị trượt. Đòn đã trúng từ tick trước thì Tag thường bị từ chối, chỉ còn Emergency Tag.",
+    "tagCooldown": "Tag thường cần hồi xong. Combo/Emergency Tag trả năng lượng để bỏ qua hồi, rồi đặt lại hồi 6 giây.",
+    "assist": "Người hỗ trợ có thể bị đánh trúng và bị hạ. Không Tag được khi dự bị đang ở trên sân. Người chính bị hạ lúc đó thì người hỗ trợ thành người chính tại chỗ.",
+    "infinite": "Sát thương và hitstun giảm theo số đòn; đủ maxHits đòn hoặc maxTicks tick thì nạn nhân bật ra, bất tử breakInv tick. Bộ đếm chỉ về 0 sau resetTicks tick tự do liên tục.",
+    "stall": "Quá stall.ticks không chạm nhau: đội dẫn máu bị rút năng lượng và ngừng hồi máu xám (bằng máu thì cả hai).",
+    "protect": "Vật cần bảo vệ (boss.protect, objective protect) mất protect.perHit máu mỗi đòn địch trúng, không theo sát thương đòn: hp 120 = chịu 12 đòn. Đòn có propDamage thì dùng số đó.",
+    "timer": "Đồng hồ và các bộ hồi Tag/Assist chạy cả trong hitstop, nên 6 giây luôn là 360 tick."
+  }
+}

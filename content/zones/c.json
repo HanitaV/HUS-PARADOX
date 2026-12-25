@@ -1,0 +1,34 @@
+{
+  "zones": [
+    {
+      "id": "zone.c.lop_hoc",
+      "theme": "class1993",
+      "nodes": [
+        {"id":"entry","role":"entry","labelKey":"zone.c.lop_hoc.entry"},
+        {"id":"nen_dau","role":"landmark","outcome":"door.nen_dau","labelKey":"zone.c.lop_hoc.nen_dau","hideFlag":"c.khu.nen_dau","gap":[1,1]},
+        {"id":"giu_nen","role":"landmark","outcome":"door.giu_nen","labelKey":"zone.c.lop_hoc.giu_nen","needFlag":"c.khu.nen_dau","lockedKey":"zone.c.lop_hoc.giu_nen.khoa","hideFlag":"c.khu.giu_nen"},
+        {"id":"lop_1993","role":"landmark","outcome":"door.lop_1993","labelKey":"zone.c.lop_hoc.lop_1993","needFlag":"c.khu.giu_nen","lockedKey":"zone.c.lop_hoc.lop_1993.khoa","hideFlag":"c.khu.lop_1993","gap":[0,1]},
+        {"id":"hanh_lang_thu","role":"landmark","outcome":"door.hanh_lang_thu","labelKey":"zone.c.lop_hoc.hanh_lang_thu","needFlag":"c.khu.lop_1993","lockedKey":"zone.c.lop_hoc.hanh_lang_thu.khoa","hideFlag":"c.khu.hanh_lang_thu","gap":[0,1]},
+        {"id":"ba_hang_den","role":"landmark","outcome":"door.ba_hang_den","labelKey":"zone.c.lop_hoc.ba_hang_den","needFlag":"c.khu.hanh_lang_thu","lockedKey":"zone.c.lop_hoc.ba_hang_den.khoa","hideFlag":"c.khu.ba_hang_den"},
+        {"id":"exit","role":"exit","outcome":"exit.d2","labelKey":"zone.c.lop_hoc.exit","needFlag":"c.khu.ba_hang_den","lockedKey":"zone.c.lop_hoc.exit.khoa"},
+        {"id":"secret_hien_xe","role":"secret","outcome":"door.hien_xe","labelKey":"zone.c.lop_hoc.secret_hien_xe","needFlag":"c.khu.giu_nen","lockedKey":"zone.c.lop_hoc.secret_hien_xe.khoa","hideFlag":"c.side.cang_xe","from":"giu_nen","gap":[1,1],"optional":true},
+        {"id":"shop","role":"shop","outcome":"door.shop","labelKey":"zone.c.lop_hoc.shop","hideFlag":"c.khu.shop","from":"secret_hien_xe","gap":[0,1],"optional":true},
+        {"id":"che_re","role":"landmark","outcome":"door.che_re","labelKey":"zone.c.lop_hoc.che_re","needFlag":"c.khu.hanh_lang_thu","lockedKey":"zone.c.lop_hoc.che_re.khoa","hideFlag":"c.khu.che_re","from":"hanh_lang_thu","gap":[1,1],"optional":true},
+        {"id":"secret_chau_cay","role":"secret","outcome":"door.chau_cay","labelKey":"zone.c.lop_hoc.secret_chau_cay","needFlag":"c.co.quang","lockedKey":"zone.c.lop_hoc.secret_chau_cay.khoa","hideFlag":"c.side.ngoi_yen","from":"che_re","gap":[0,1],"optional":true},
+        {"id":"shortcut","role":"shortcut","labelKey":"zone.c.lop_hoc.shortcut","from":"ba_hang_den","gap":[2,3],"optional":true}
+      ],
+      "enemies": [
+        {"tag": "ground", "perSlot": [1, 1], "pool": [{"defId": "enemy.ban_nhap", "weight": 4}, {"defId": "enemy.phan_bao", "weight": 1}]},
+        {"tag": "ground", "perSlot": [1, 2], "pool": [{"defId": "enemy.ban_nhap", "weight": 3}, {"defId": "enemy.mau_lap", "weight": 1}, {"defId": "enemy.phan_bao", "weight": 2}, {"defId": "enemy.tiem_can", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 1}]},
+        {"tag": "air", "perSlot": [1, 1], "pool": [{"defId": "enemy.tia_quet", "weight": 3}, {"defId": "enemy.vi_phan", "weight": 2}]}
+      ],
+      "loot": [
+        {"tag":"path","pool":[{"id":"currency","weight":8,"amount":[3,5]},{"id":"tool.thuoc_dai","weight":0.6},{"id":"tool.gie_lau","weight":0.6},{"id":"tool.hop_phan","weight":0.6},{"id":"tool.ghim_bam","weight":0.6},{"id":"tool.e_ke","weight":0.6},{"id":"tool.giay_can","weight":0.6},{"id":"tool.den_pin","weight":0.6},{"id":"tool.tui_bi","weight":0.6}]},
+        {"tag":"secret","pool":[{"id":"currency","weight":3,"amount":[8,12]},{"id":"tool.hop_phan","weight":0.5},{"id":"tool.den_pin","weight":0.5},{"id":"tool.giay_can","weight":0.5},{"id":"tool.phich_nuoc","weight":0.5},{"id":"tool.ghe_nhua","weight":0.5},{"id":"tool.com_pa","weight":0.5},{"id":"tool.but_bam","weight":0.5},{"id":"up.thuoc_chia_khoang","weight":0.8},{"id":"up.but_chi_hai_dau","weight":0.8},{"id":"up.cuc_tay","weight":0.8},{"id":"up.chuong_het_tiet","weight":0.8},{"id":"up.tra_da","weight":0.8},{"id":"up.ao_mua","weight":0.8},{"id":"up.muc_chua_kho","weight":0.8},{"id":"up.day_keo_dai","weight":0.8}]}
+      ],
+      "prompts": {"crankKey":"zone.c.prompt.crank","shortcutOpenKey":"zone.c.prompt.shortcut_open","shortcutGoKey":"zone.c.prompt.shortcut_go","shortcutLockedKey":"zone.c.prompt.shortcut_locked"},
+      "loopScale": 0.15
+    }
+  ]
+}

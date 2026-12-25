@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "key": "prop/obj.shard",
+  "note": "Mảnh tinh thể nhọn lao tới.",
+  "render": "strip",
+  "size": [16,16],
+  "anchor": [8,16],
+  "palette": {"k0":"c.obj.crystal:0","k1":"c.obj.crystal:1","k2":"c.obj.crystal:2"},
+  "shapes": [
+    {"t":"poly","c":"k1","p":[3,14,8,8,15,12,7,16]},
+    {"t":"poly","c":"k0","p":[3,13,8,8,15,12]},
+    {"t":"rect","c":"k2","x":7,"y":10,"w":3,"h":1}
+  ]
+}

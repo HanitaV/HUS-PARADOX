@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "key": "upgrade/up.thuoc_chia_khoang",
+  "note": "Thước dựng chéo bị cưa hai rãnh sâu thành ba khoảng đều, mỗi khoảng một màu mực.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","y1":"c.son:2","g2":"c.linh:2","b1":"c.minh:0"},
+  "shapes": [
+    {"t":"poly","c":"w1","p":[2,17,17,2,22,7,7,22]},
+    {"t":"poly","c":"w2","p":[2,17,17,2,20,5,5,20]},
+    {"t":"line","c":"pw","p":[2,17,16,3]},
+    {"t":"poly","c":"g2","p":[5,16,7,14,10,17,8,19]},
+    {"t":"poly","c":"y1","p":[10,11,12,9,15,12,13,14]},
+    {"t":"poly","c":"b1","p":[15,6,17,4,20,7,18,9]},
+    {"t":"line","c":"ink","p":[7,12,11,16],"w":2},
+    {"t":"line","c":"ink","p":[12,7,16,11],"w":2}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "upgrade/up.chuong_het_tiet",
+  "note": "Chuông tường tròn, hộp điện dưới, búa gõ bên phải.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","r0":"c.paradox:1","m0":"c.prop.c.phich_nuoc:1","y1":"c.son:2"},
+  "shapes": [
+    {"t":"rect","c":"sk","x":9,"y":15,"w":8,"h":7},
+    {"t":"rect","c":"s0","x":9,"y":15,"w":8,"h":2},
+    {"t":"rect","c":"s1","x":11,"y":18,"w":2,"h":1},
+    {"t":"ellipse","c":"m0","x":10.5,"y":10.5,"rx":8.6,"ry":8.6},
+    {"t":"ellipse","c":"r1","x":10,"y":10,"rx":8,"ry":8},
+    {"t":"ellipse","c":"r2","x":8,"y":7.5,"rx":3.4,"ry":3.4},
+    {"t":"ellipse","c":"r1","x":9.5,"y":9.5,"rx":4,"ry":4},
+    {"t":"ellipse","c":"r0","x":10,"y":10,"rx":5.6,"ry":5.6,"line":1},
+    {"t":"ellipse","c":"s2","x":10,"y":10,"rx":2,"ry":2},
+    {"t":"rect","c":"ink","x":10,"y":10,"w":1,"h":1},
+    {"t":"line","c":"s1","p":[16,19,21,11],"w":2},
+    {"t":"ellipse","c":"s0","x":21,"y":9.5,"rx":2.4,"ry":2.4},
+    {"t":"ellipse","c":"s2","x":20.5,"y":9,"rx":1.4,"ry":1.4},
+    {"t":"line","c":"y1","p":[21,4,22,3]},
+    {"t":"line","c":"y1","p":[18,2,18,1]}
+  ]
+}

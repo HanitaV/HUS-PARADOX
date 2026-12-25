@@ -1,0 +1,423 @@
+{
+  "rooms": [
+    {
+      "id": "room.c2.gt_giu_bang",
+      "titleKey": "room.c2.gt_giu_bang.title",
+      "template": "arena",
+      "theme": "gt",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.gt",
+        "tier": "skirmish",
+        "protect": {
+          "propId": "prop.bang_lop",
+          "labelKey": "obj.c2.gt_giu_bang",
+          "hp": 300
+        }
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.vi_phan",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c2.vang_giu_cua",
+      "titleKey": "room.c2.vang_giu_cua.title",
+      "template": "corridor",
+      "theme": "class1993",
+      "screens": 4,
+      "objective": {
+        "type": "reach"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 10
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "left"
+            }
+          ]
+        }
+      ],
+      "timeLimitSeconds": 80,
+      "noKillWin": true
+    },
+    {
+      "id": "room.c2.vang_chep_bang",
+      "titleKey": "room.c2.vang_chep_bang.title",
+      "template": "vertical",
+      "theme": "class1993",
+      "screens": 2,
+      "objective": {
+        "type": "sort",
+        "pairs": 4,
+        "labelKey": "obj.c2.vang_chep_bang"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.hang_phu",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c2.vang_nguoi_hoi",
+      "titleKey": "room.c2.vang_nguoi_hoi.title",
+      "template": "twin",
+      "theme": "ds",
+      "objective": {
+        "type": "survive",
+        "seconds": 40
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.hang_phu",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 18
+          },
+          "enemies": [
+            {
+              "defId": "mini.khu_gauss",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c2.ds_ba_ban",
+      "titleKey": "room.c2.ds_ba_ban.title",
+      "template": "arena",
+      "theme": "ds",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.ds",
+        "tier": "skirmish",
+        "protect": {
+          "propId": "prop.ba_tam_the",
+          "labelKey": "obj.c2.ds_ba_ban",
+          "hp": 280
+        }
+      }
+    },
+    {
+      "id": "room.c2.hom_phieu",
+      "titleKey": "room.c2.hom_phieu.title",
+      "template": "corridor",
+      "theme": "archive",
+      "screens": 4,
+      "objective": {
+        "type": "carry"
+      },
+      "carry": {
+        "propId": "prop.hom_phieu",
+        "labelKey": "obj.c2.hom_phieu",
+        "at": 0.12
+      },
+      "interacts": [
+        {
+          "id": "ban_kiem",
+          "at": 0.92,
+          "promptKey": "ix.c2.hom_phieu.ban_kiem",
+          "outcome": "win",
+          "requiresCarry": true,
+          "holdSeconds": 1
+        }
+      ],
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.mau_lap",
+              "count": 3,
+              "side": "right"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "mini.thien_lech",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c2.xs_cuoi",
+      "titleKey": "room.c2.xs_cuoi.title",
+      "template": "hall",
+      "theme": "xs",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.xs",
+        "tier": "final",
+        "gimmick": "g.c2.absent_sample"
+      }
+    },
+    {
+      "id": "room.c2.nhat_phieu",
+      "template": "hall",
+      "theme": "archive",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "chan_ban",
+          "at": 0.15,
+          "promptKey": "ix.c2.nhat_phieu.chan_ban"
+        },
+        {
+          "id": "ke",
+          "at": 0.4,
+          "promptKey": "ix.c2.nhat_phieu.ke"
+        },
+        {
+          "id": "quat",
+          "at": 0.65,
+          "promptKey": "ix.c2.nhat_phieu.quat"
+        },
+        {
+          "id": "cua",
+          "at": 0.88,
+          "holdSeconds": 1,
+          "promptKey": "ix.c2.nhat_phieu.cua"
+        }
+      ],
+      "titleKey": "room.c2.nhat_phieu.title"
+    },
+    {
+      "id": "room.c2.giang_duong",
+      "template": "hall",
+      "theme": "xs",
+      "screens": 2,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "lich",
+          "at": 0.08,
+          "outcome": "look.lich",
+          "promptKey": "ix.c2.giang_duong.lich"
+        },
+        {
+          "id": "man",
+          "at": 0.26,
+          "outcome": "look.man",
+          "promptKey": "ix.c2.giang_duong.man"
+        },
+        {
+          "id": "quat",
+          "at": 0.42,
+          "outcome": "look.quat",
+          "promptKey": "ix.c2.giang_duong.quat"
+        },
+        {
+          "id": "khan_gia",
+          "at": 0.58,
+          "outcome": "look.khan_gia",
+          "promptKey": "ix.c2.giang_duong.khan_gia"
+        },
+        {
+          "id": "vo",
+          "at": 0.75,
+          "outcome": "look.vo",
+          "promptKey": "ix.c2.giang_duong.vo"
+        },
+        {
+          "id": "phat",
+          "at": 0.93,
+          "outcome": "phat",
+          "promptKey": "ix.c2.giang_duong.phat"
+        }
+      ],
+      "titleKey": "room.c2.giang_duong.title",
+      "outcomes": [
+        "look.lich",
+        "look.man",
+        "look.quat",
+        "look.khan_gia",
+        "look.vo",
+        "phat"
+      ]
+    },
+    {
+      "id": "room.c2.giu_cho",
+      "template": "hall",
+      "theme": "xs",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 1,
+        "seconds": 14,
+        "labelKey": "obj.c2.giu_cho"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 6
+          },
+          "enemies": [
+            {
+              "defId": "enemy.mau_lap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "titleKey": "room.c2.giu_cho.title"
+    },
+    {
+      "id": "room.c2.cay_the",
+      "titleKey": "room.c2.cay_the.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "protect",
+        "propId": "prop.cay_the",
+        "hp": 120,
+        "seconds": 25,
+        "labelKey": "obj.c2.cay_the"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 10
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            },
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c2.tcc_1",
+      "titleKey": "room.c2.tcc_1.title",
+      "template": "arena",
+      "theme": "xs",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.tcc",
+        "tier": "summit",
+        "phases": [
+          "gd",
+          "dx"
+        ]
+      }
+    },
+    {
+      "id": "room.c2.tcc_2",
+      "titleKey": "room.c2.tcc_2.title",
+      "template": "arena",
+      "theme": "xs",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.tcc",
+        "tier": "summit",
+        "phases": [
+          "xg",
+          "hoi"
+        ],
+        "echo": "gd"
+      }
+    }
+  ]
+}

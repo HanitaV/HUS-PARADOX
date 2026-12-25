@@ -1,0 +1,459 @@
+{
+  "_note": "BẢN THIẾT KẾ, sim chưa đọc. Bộ chiêu của năm đại diện khoa chưa chơi được. Đơn vị tick (1/60 s) và px như content/combat/moves.json. MỌI SỐ LÀ GIẢ THUYẾT, chưa chạy trong sim. Tên và mô tả chiêu ở locales/vi/content/catalog.json.",
+  "fighters": [
+    {
+      "fighterId": "minh",
+      "status": "design",
+      "tag": "vector",
+      "hp": 900,
+      "speed": 2.7,
+      "jump": 6.7,
+      "moves": {
+        "attack": {
+          "startup": 4,
+          "active": 3,
+          "recovery": 8,
+          "damage": 26
+        },
+        "attack2": {
+          "startup": 4,
+          "active": 3,
+          "recovery": 10,
+          "damage": 28
+        },
+        "attack3": {
+          "startup": 7,
+          "active": 4,
+          "recovery": 15,
+          "damage": 46
+        },
+        "air": {
+          "startup": 5,
+          "active": 4,
+          "recovery": 9,
+          "damage": 34
+        },
+        "skill1": {
+          "startup": 5,
+          "active": 10,
+          "recovery": 16,
+          "cooldown": 320,
+          "special": "reflect_shot"
+        },
+        "skill2": {
+          "startup": 10,
+          "active": 4,
+          "recovery": 18,
+          "damage": 78,
+          "cooldown": 280,
+          "special": "dash_cut"
+        },
+        "ultimate": {
+          "startup": 16,
+          "active": 40,
+          "recovery": 20,
+          "damage": 160
+        },
+        "assist": {
+          "startup": 12,
+          "active": 6,
+          "recovery": 14,
+          "damage": 60,
+          "special": "pierce_line"
+        },
+        "passive": {
+          "special": "redirect_once"
+        }
+      },
+      "params": {
+        "reflectMul": 1
+      },
+      "texts": {
+        "skill1": {
+          "nameKey": "cat.minh.skill1.name",
+          "descKey": "cat.minh.skill1.desc"
+        },
+        "skill2": {
+          "nameKey": "cat.minh.skill2.name",
+          "descKey": "cat.minh.skill2.desc"
+        },
+        "passive": {
+          "nameKey": "cat.minh.passive.name",
+          "descKey": "cat.minh.passive.desc"
+        },
+        "ultimate": {
+          "nameKey": "cat.minh.ultimate.name",
+          "descKey": "cat.minh.ultimate.desc"
+        },
+        "assist": {
+          "nameKey": "cat.minh.assist.name",
+          "descKey": "cat.minh.assist.desc"
+        }
+      }
+    },
+    {
+      "fighterId": "vy",
+      "status": "design",
+      "tag": "spore",
+      "hp": 950,
+      "speed": 2.2,
+      "jump": 6.4,
+      "moves": {
+        "attack": {
+          "startup": 7,
+          "active": 3,
+          "recovery": 11,
+          "damage": 34
+        },
+        "attack2": {
+          "startup": 7,
+          "active": 3,
+          "recovery": 12,
+          "damage": 36
+        },
+        "attack3": {
+          "startup": 11,
+          "active": 4,
+          "recovery": 18,
+          "damage": 58
+        },
+        "air": {
+          "startup": 8,
+          "active": 4,
+          "recovery": 12,
+          "damage": 40
+        },
+        "skill1": {
+          "startup": 12,
+          "active": 2,
+          "recovery": 14,
+          "cooldown": 200,
+          "special": "plant_spore"
+        },
+        "skill2": {
+          "startup": 14,
+          "active": 2,
+          "recovery": 12,
+          "cooldown": 240,
+          "special": "change_form"
+        },
+        "ultimate": {
+          "startup": 20,
+          "active": 44,
+          "recovery": 20,
+          "damage": 150
+        },
+        "assist": {
+          "startup": 10,
+          "active": 2,
+          "recovery": 14,
+          "special": "grey_heal"
+        },
+        "passive": {
+          "special": "ripen"
+        }
+      },
+      "params": {
+        "sporeLife": 240,
+        "greyHeal": 60,
+        "ripenTicks": 60,
+        "ripenMax": 1.5,
+        "wingDamageMul": 0.8
+      },
+      "texts": {
+        "skill1": {
+          "nameKey": "cat.vy.skill1.name",
+          "descKey": "cat.vy.skill1.desc"
+        },
+        "skill2": {
+          "nameKey": "cat.vy.skill2.name",
+          "descKey": "cat.vy.skill2.desc"
+        },
+        "passive": {
+          "nameKey": "cat.vy.passive.name",
+          "descKey": "cat.vy.passive.desc"
+        },
+        "ultimate": {
+          "nameKey": "cat.vy.ultimate.name",
+          "descKey": "cat.vy.ultimate.desc"
+        },
+        "assist": {
+          "nameKey": "cat.vy.assist.name",
+          "descKey": "cat.vy.assist.desc"
+        }
+      }
+    },
+    {
+      "fighterId": "duong",
+      "status": "design",
+      "tag": "coord",
+      "hp": 1000,
+      "speed": 2.3,
+      "jump": 6.4,
+      "moves": {
+        "attack": {
+          "startup": 7,
+          "active": 3,
+          "recovery": 12,
+          "damage": 38
+        },
+        "attack2": {
+          "startup": 8,
+          "active": 3,
+          "recovery": 13,
+          "damage": 40
+        },
+        "attack3": {
+          "startup": 12,
+          "active": 4,
+          "recovery": 18,
+          "damage": 64
+        },
+        "air": {
+          "startup": 8,
+          "active": 4,
+          "recovery": 11,
+          "damage": 42
+        },
+        "skill1": {
+          "startup": 8,
+          "active": 2,
+          "recovery": 12,
+          "cooldown": 180,
+          "special": "place_mark"
+        },
+        "skill2": {
+          "startup": 12,
+          "active": 2,
+          "recovery": 14,
+          "cooldown": 300,
+          "special": "bridge_marks"
+        },
+        "ultimate": {
+          "startup": 18,
+          "active": 40,
+          "recovery": 20,
+          "damage": 150
+        },
+        "assist": {
+          "startup": 8,
+          "active": 2,
+          "recovery": 14,
+          "special": "short_gate"
+        },
+        "passive": {
+          "special": "near_mark_bonus"
+        }
+      },
+      "params": {
+        "maxMarks": 2,
+        "platformLife": 240,
+        "gateDist": 90,
+        "nearMark": 60,
+        "nearMarkMul": 1.1
+      },
+      "texts": {
+        "skill1": {
+          "nameKey": "cat.duong.skill1.name",
+          "descKey": "cat.duong.skill1.desc"
+        },
+        "skill2": {
+          "nameKey": "cat.duong.skill2.name",
+          "descKey": "cat.duong.skill2.desc"
+        },
+        "passive": {
+          "nameKey": "cat.duong.passive.name",
+          "descKey": "cat.duong.passive.desc"
+        },
+        "ultimate": {
+          "nameKey": "cat.duong.ultimate.name",
+          "descKey": "cat.duong.ultimate.desc"
+        },
+        "assist": {
+          "nameKey": "cat.duong.assist.name",
+          "descKey": "cat.duong.assist.desc"
+        }
+      }
+    },
+    {
+      "fighterId": "lam",
+      "status": "design",
+      "tag": "vine",
+      "hp": 1050,
+      "speed": 2.2,
+      "jump": 6.3,
+      "moves": {
+        "attack": {
+          "startup": 9,
+          "active": 3,
+          "recovery": 13,
+          "damage": 36
+        },
+        "attack2": {
+          "startup": 9,
+          "active": 3,
+          "recovery": 14,
+          "damage": 38
+        },
+        "attack3": {
+          "startup": 13,
+          "active": 4,
+          "recovery": 20,
+          "damage": 62
+        },
+        "air": {
+          "startup": 9,
+          "active": 4,
+          "recovery": 12,
+          "damage": 40
+        },
+        "skill1": {
+          "startup": 14,
+          "active": 6,
+          "recovery": 16,
+          "damage": 24,
+          "cooldown": 240,
+          "special": "root_target"
+        },
+        "skill2": {
+          "startup": 12,
+          "active": 8,
+          "recovery": 16,
+          "cooldown": 360,
+          "special": "cleanse_area"
+        },
+        "ultimate": {
+          "startup": 20,
+          "active": 46,
+          "recovery": 22,
+          "damage": 150
+        },
+        "assist": {
+          "startup": 8,
+          "active": 4,
+          "recovery": 14,
+          "special": "cleanse_area"
+        },
+        "passive": {
+          "special": "cleanse_energy"
+        }
+      },
+      "params": {
+        "rootTicks": 40,
+        "cleanseRadius": 60,
+        "energyPerCleanse": 6
+      },
+      "texts": {
+        "skill1": {
+          "nameKey": "cat.lam.skill1.name",
+          "descKey": "cat.lam.skill1.desc"
+        },
+        "skill2": {
+          "nameKey": "cat.lam.skill2.name",
+          "descKey": "cat.lam.skill2.desc"
+        },
+        "passive": {
+          "nameKey": "cat.lam.passive.name",
+          "descKey": "cat.lam.passive.desc"
+        },
+        "ultimate": {
+          "nameKey": "cat.lam.ultimate.name",
+          "descKey": "cat.lam.ultimate.desc"
+        },
+        "assist": {
+          "nameKey": "cat.lam.assist.name",
+          "descKey": "cat.lam.assist.desc"
+        }
+      }
+    },
+    {
+      "fighterId": "phong",
+      "status": "design",
+      "tag": "wind",
+      "hp": 880,
+      "speed": 2.6,
+      "jump": 7,
+      "moves": {
+        "attack": {
+          "startup": 6,
+          "active": 3,
+          "recovery": 10,
+          "damage": 30
+        },
+        "attack2": {
+          "startup": 6,
+          "active": 3,
+          "recovery": 11,
+          "damage": 32
+        },
+        "attack3": {
+          "startup": 10,
+          "active": 4,
+          "recovery": 17,
+          "damage": 50
+        },
+        "air": {
+          "startup": 5,
+          "active": 5,
+          "recovery": 8,
+          "damage": 40
+        },
+        "skill1": {
+          "startup": 12,
+          "active": 2,
+          "recovery": 12,
+          "cooldown": 220,
+          "special": "updraft"
+        },
+        "skill2": {
+          "startup": 10,
+          "active": 10,
+          "recovery": 20,
+          "damage": 80,
+          "cooldown": 260,
+          "special": "dive"
+        },
+        "ultimate": {
+          "startup": 20,
+          "active": 48,
+          "recovery": 22,
+          "damage": 160
+        },
+        "assist": {
+          "startup": 8,
+          "active": 4,
+          "recovery": 14,
+          "special": "lift_both"
+        },
+        "passive": {
+          "special": "second_jump"
+        }
+      },
+      "params": {
+        "updraftLife": 150
+      },
+      "texts": {
+        "skill1": {
+          "nameKey": "cat.phong.skill1.name",
+          "descKey": "cat.phong.skill1.desc"
+        },
+        "skill2": {
+          "nameKey": "cat.phong.skill2.name",
+          "descKey": "cat.phong.skill2.desc"
+        },
+        "passive": {
+          "nameKey": "cat.phong.passive.name",
+          "descKey": "cat.phong.passive.desc"
+        },
+        "ultimate": {
+          "nameKey": "cat.phong.ultimate.name",
+          "descKey": "cat.phong.ultimate.desc"
+        },
+        "assist": {
+          "nameKey": "cat.phong.assist.name",
+          "descKey": "cat.phong.assist.desc"
+        }
+      }
+    }
+  ]
+}

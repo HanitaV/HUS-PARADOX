@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "prop/prop.thuoc_go",
+  "note": "Thước gỗ dài: vạch cao thấp xen kẽ, lỗ treo ở đầu.",
+  "render": "strip",
+  "size": [52,25],
+  "anchor": [26,17],
+  "flip": false,
+  "outline": true,
+  "palette": {"w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","wk":"c.scene.t5_wood:1","l2":"c.scene.t5_cream:2"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":8,"y":8,"w":36,"h":9},
+    {"t":"rect","c":"w2","x":8,"y":8,"w":36,"h":7},
+    {"t":"rect","c":"l2","x":8,"y":8,"w":36,"h":1},
+    {"t":"rect","c":"wk","x":10,"y":8,"w":1,"h":5},
+    {"t":"rect","c":"wk","x":13,"y":8,"w":1,"h":3},
+    {"t":"rect","c":"wk","x":17,"y":8,"w":1,"h":5},
+    {"t":"rect","c":"wk","x":20,"y":8,"w":1,"h":3},
+    {"t":"rect","c":"wk","x":24,"y":8,"w":1,"h":5},
+    {"t":"rect","c":"wk","x":27,"y":8,"w":1,"h":3},
+    {"t":"rect","c":"wk","x":31,"y":8,"w":1,"h":5},
+    {"t":"rect","c":"wk","x":34,"y":8,"w":1,"h":3},
+    {"t":"rect","c":"wk","x":38,"y":8,"w":1,"h":5},
+    {"t":"rect","c":"wk","x":40,"y":11,"w":2,"h":2}
+  ]
+}

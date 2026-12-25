@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "key": "prop/prop.nhan_dan",
+  "note": "Nhãn dán vàng, góc dưới bong lên, một nét chì nguệch ngoạc.",
+  "render": "strip",
+  "size": [44,30],
+  "anchor": [22,22],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","n1":"c.prop.nhan_dan:0","n0":"c.prop.nhan_dan:1","n2":"c.prop.c.cho_doi:2"},
+  "shapes": [
+    {"t":"poly","c":"n0","p":[8,10,35,9,36,22,9,22]},
+    {"t":"poly","c":"n1","p":[8,10,35,9,35,20,9,21]},
+    {"t":"poly","c":"n2","p":[8,10,35,9,35,10,8,11]},
+    {"t":"poly","c":"pd","p":[29,22,36,16,36,22]},
+    {"t":"poly","c":"pw","p":[29,22,29,16,36,16]},
+    {"t":"line","c":"pk","p":[12,16,15,14,17,17,20,14,22,16,26,15]}
+  ]
+}

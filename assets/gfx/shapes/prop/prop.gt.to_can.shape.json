@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "prop/prop.gt.to_can",
+  "note": "Tờ can kẻ ô, đường cong và dấu chồng ở hai đầu.",
+  "render": "strip",
+  "size": [24,40],
+  "anchor": [12,40],
+  "palette": {"r1":"c.prop.a.to_goc:2","gl":"c.prop.ds.lens:0","gd":"c.prop.ds.lens:1","wh":"c.prop.ds.lens:2","bd":"c.boss.gt:1"},
+  "shapes": [
+    {"t":"rect","c":"gd","x":5,"y":6,"w":16,"h":34},
+    {"t":"rect","c":"gl","x":4,"y":5,"w":16,"h":34},
+    {"t":"rect","c":"wh","x":4,"y":5,"w":16,"h":1},
+    {"t":"repeat","nx":3,"ny":1,"dx":5,"dy":0,"shapes":[{"t":"rect","c":"gd","x":7,"y":6,"w":1,"h":32}]},
+    {"t":"repeat","nx":1,"ny":5,"dx":0,"dy":6,"shapes":[{"t":"rect","c":"gd","x":5,"y":10,"w":14,"h":1}]},
+    {"t":"line","c":"bd","p":[5,36,11,31,15,22,18,8],"w":2},
+    {"t":"rect","c":"r1","x":7,"y":9,"w":5,"h":1},
+    {"t":"rect","c":"r1","x":9,"y":7,"w":1,"h":5},
+    {"t":"rect","c":"r1","x":7,"y":36,"w":5,"h":1},
+    {"t":"rect","c":"r1","x":9,"y":34,"w":1,"h":5}
+  ]
+}

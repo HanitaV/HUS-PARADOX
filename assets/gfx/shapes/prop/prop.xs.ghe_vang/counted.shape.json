@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/prop.xs.ghe_vang/counted",
+  "note": "Ghế vắng đã được đếm: viền liền, mặt ghế vàng, dấu tích trên đầu.",
+  "render": "strip",
+  "size": [32,48],
+  "anchor": [16,48],
+  "palette": {"y2":"c.scene.t5_light:2","y1":"c.son:2","y0":"c.scene.brass:0","g2":"c.linh:2","b1":"c.minh:0"},
+  "shapes": [
+    {"t":"rect","c":"b1","x":8,"y":22,"w":2,"h":26},
+    {"t":"rect","c":"b1","x":23,"y":35,"w":2,"h":13},
+    {"t":"rect","c":"y0","x":8,"y":34,"w":18,"h":4},
+    {"t":"rect","c":"y1","x":8,"y":34,"w":17,"h":3},
+    {"t":"rect","c":"y2","x":8,"y":34,"w":17,"h":1},
+    {"t":"ellipse","c":"y1","x":17,"y":23,"rx":5,"ry":5,"line":1.6},
+    {"t":"line","c":"g2","p":[13,10,16,13,23,5],"w":2}
+  ]
+}

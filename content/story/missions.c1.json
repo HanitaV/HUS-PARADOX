@@ -1,0 +1,290 @@
+{
+  "missions": [
+    {
+      "id": "M-C1-01",
+      "titleKey": "mission.c1.01.title",
+      "summaryKey": "mission.c1.01.summary",
+      "entryNode": "c1.start",
+      "exitNodes": [
+        "c1.cau.23"
+      ],
+      "scenes": [
+        "scene.c1.cau"
+      ],
+      "rooms": [
+        "room.c1.zone_bac_cau",
+        "room.c1.thao_bang",
+        "room.c1.xs_dem_nguoi"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.start",
+        "c1.khu.01"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 4,
+      "changes": [
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-02",
+      "titleKey": "mission.c1.02.title",
+      "summaryKey": "mission.c1.02.summary",
+      "entryNode": "c1.thieumot.01",
+      "exitNodes": [
+        "c1.thang.41"
+      ],
+      "scenes": [
+        "scene.c1.thieumot",
+        "scene.c1.thang",
+        "scene.c1.dungkhi"
+      ],
+      "rooms": [
+        "room.c1.zone_nguoc_dong",
+        "room.c1.hanh_lang_co",
+        "room.c1.cau_thang"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.thieumot.01",
+        "c1.khu.11",
+        "c1.thang.01"
+      ],
+      "targetMinutesFull": 22,
+      "targetMinutesBuild": 5,
+      "changes": [
+        "knowledge",
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-03",
+      "titleKey": "mission.c1.03.title",
+      "summaryKey": "mission.c1.03.summary",
+      "entryNode": "c1.nhap.01",
+      "exitNodes": [
+        "c1.tranhap.31"
+      ],
+      "scenes": [
+        "scene.c1.nhap",
+        "scene.c1.tranhap"
+      ],
+      "rooms": [
+        "room.c1.giay_nhap",
+        "room.c1.ds_mot_cach"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.khu.11",
+        "c1.tranhap.01"
+      ],
+      "targetMinutesFull": 26,
+      "targetMinutesBuild": 4,
+      "changes": [
+        "knowledge",
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-04",
+      "titleKey": "mission.c1.04.title",
+      "summaryKey": "mission.c1.04.summary",
+      "entryNode": "c1.tubuoc.01",
+      "exitNodes": [
+        "c1.tubuoc.26"
+      ],
+      "scenes": [
+        "scene.c1.tubuoc",
+        "scene.c1.datbac"
+      ],
+      "rooms": [
+        "room.c1.khong_nhay_thay"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.tubuoc.01",
+        "c1.tubuoc.21"
+      ],
+      "targetMinutesFull": 22,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-05",
+      "titleKey": "mission.c1.05.title",
+      "summaryKey": "mission.c1.05.summary",
+      "entryNode": "c1.caugioihan.01",
+      "exitNodes": [
+        "c1.saucau.02"
+      ],
+      "scenes": [
+        "scene.c1.caugioihan",
+        "scene.c1.saucau",
+        "scene.c1.mat",
+        "scene.c1.tcc"
+      ],
+      "rooms": [
+        "room.c1.gt_cuoi",
+        "room.c1.tcc_1",
+        "room.c1.tcc_2"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.caugioihan.01",
+        "c1.caugioihan.11",
+        "c1.tcc.09",
+        "c1.tcc.17"
+      ],
+      "targetMinutesFull": 20,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-06",
+      "titleKey": "mission.c1.06.title",
+      "summaryKey": "mission.c1.06.summary",
+      "entryNode": "c1.ket.01",
+      "exitNodes": [
+        "c1.phan.14"
+      ],
+      "scenes": [
+        "scene.c1.ket",
+        "scene.c1.go",
+        "scene.c1.tuansau",
+        "scene.c1.phan",
+        "scene.c1.nhan",
+        "scene.c1.datbang"
+      ],
+      "rooms": [
+        "room.c1.tuan_sau"
+      ],
+      "checkpointNodes": [
+        "c1.ket.01"
+      ],
+      "targetMinutesFull": 15,
+      "targetMinutesBuild": 4,
+      "changes": [
+        "relation",
+        "knowledge",
+        "action"
+      ]
+    },
+    {
+      "id": "M-C1-07",
+      "titleKey": "mission.c1.07.title",
+      "summaryKey": "mission.c1.07.summary",
+      "entryNode": "c1.cham.01",
+      "exitNodes": [
+        "c1.cham.06"
+      ],
+      "scenes": [
+        "scene.c1.cham"
+      ],
+      "rooms": [
+        "room.c1.giu_dong"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.khu.01"
+      ],
+      "targetMinutesFull": 5,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "action",
+        "relation"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C1-08",
+      "titleKey": "mission.c1.08.title",
+      "summaryKey": "mission.c1.08.summary",
+      "entryNode": "c1.bagach.01",
+      "exitNodes": [
+        "c1.bagach.21"
+      ],
+      "scenes": [
+        "scene.c1.bagach"
+      ],
+      "rooms": [
+        "room.c1.che_ban"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.khu.11"
+      ],
+      "targetMinutesFull": 5,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "relation",
+        "action"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C1-09",
+      "titleKey": "mission.c1.09.title",
+      "summaryKey": "mission.c1.09.summary",
+      "entryNode": "c1.so_lung.01",
+      "exitNodes": [
+        "c1.so_lung.26"
+      ],
+      "scenes": [
+        "scene.c1.so_lung"
+      ],
+      "rooms": [
+        "room.c1.so_lung",
+        "room.c1.so_lung_2"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.so_lung.01"
+      ],
+      "targetMinutesFull": 4,
+      "targetMinutesBuild": 2,
+      "changes": [
+        "knowledge",
+        "relation"
+      ],
+      "optional": true
+    },
+    {
+      "id": "M-C1-10",
+      "titleKey": "mission.c1.10.title",
+      "summaryKey": "mission.c1.10.summary",
+      "entryNode": "c1.khep.01",
+      "exitNodes": [
+        "c1.khep.69"
+      ],
+      "scenes": [
+        "scene.c1.khep"
+      ],
+      "rooms": [
+        "room.c1.phan_le"
+      ],
+      "failNode": "c1.hub.01",
+      "checkpointNodes": [
+        "c1.khep.01",
+        "c1.khep.26",
+        "c1.khep.38",
+        "c1.khep.70"
+      ],
+      "targetMinutesFull": 8,
+      "targetMinutesBuild": 3,
+      "changes": [
+        "relation",
+        "knowledge",
+        "action"
+      ]
+    }
+  ]
+}

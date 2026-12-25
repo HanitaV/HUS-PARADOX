@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "prop/prop.a2.mau_giay",
+  "note": "Ba mẫu giấy xòe trên một khoen, ba màu, mép răng cưa.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","w2":"c.prop.a1.nua_muc_luc:0","w0":"c.prop.a1.nua_muc_luc:1","y1":"c.son:2","g1":"c.scene.t5_roof:0","g0":"c.scene.t5_roof:1"},
+  "shapes": [
+    {"t":"poly","c":"g0","p":[15,14,27,20,21,39,12,35]},
+    {"t":"poly","c":"g1","p":[15,14,26,20,20,38,12,34]},
+    {"t":"poly","c":"w0","p":[11,12,22,13,20,37,9,36]},
+    {"t":"poly","c":"w2","p":[10,12,21,13,19,36,9,35]},
+    {"t":"poly","c":"pd","p":[6,13,16,10,18,35,5,39]},
+    {"t":"poly","c":"pw","p":[5,13,15,10,17,34,16,36,13,35,11,38,8,37,4,39]},
+    {"t":"ellipse","c":"y1","x":11,"y":14,"rx":2.6,"ry":2.6,"line":1},
+    {"t":"ellipse","c":"ink","x":11,"y":14,"rx":1.2,"ry":1.2},
+    {"t":"line","c":"pd","p":[7,23,14,21]},
+    {"t":"line","c":"pd","p":[7,27,13,25]}
+  ]
+}

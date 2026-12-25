@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "key": "bg/class1993/near",
+  "note": "Xà trần; có theme thêm cành lá hoặc một bóng đèn ở mép.",
+  "render": "layer",
+  "size": [480,270],
+  "parallax": 0.6,
+  "palette": {"o":"c.bg.class1993.obj:0","od":"c.bg.class1993.obj:2","b":"c.bg.bark:0","bd":"c.bg.bark:2"},
+  "shapes": [
+    {"t":"rect","c":"o","x":0,"y":9,"w":480,"h":5},
+    {"t":"rect","c":"od","x":0,"y":14,"w":480,"h":3},
+    {"t":"rect","c":"b","x":0,"y":0,"w":480,"h":7},
+    {"t":"rect","c":"bd","x":0,"y":7,"w":480,"h":3}
+  ]
+}

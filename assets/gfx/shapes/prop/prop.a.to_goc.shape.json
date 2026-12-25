@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "prop/prop.a.to_goc",
+  "note": "Tờ gốc: nét mực liền, đường cong bút đậm, dấu tròn sáp đỏ.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","r0":"c.paradox:1","b0":"c.minh:1","nv":"c.scene.glass:0"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[5,7,22,6,29,13,29,32,5,32]},
+    {"t":"poly","c":"pa","p":[4,6,21,6,28,13,28,31,4,31]},
+    {"t":"line","c":"pw","p":[4,6,20,6]},
+    {"t":"poly","c":"pd","p":[21,6,28,13,21,13]},
+    {"t":"line","c":"nv","p":[7,25,11,23,16,18,19,12],"w":2},
+    {"t":"line","c":"nv","p":[7,10,7,27,25,27]},
+    {"t":"line","c":"b0","p":[10,10,17,10]},
+    {"t":"ellipse","c":"r0","x":24,"y":24,"rx":3.4,"ry":3.4},
+    {"t":"ellipse","c":"r1","x":23.5,"y":23.5,"rx":2.8,"ry":2.8},
+    {"t":"rect","c":"r2","x":22,"y":22,"w":1,"h":1}
+  ]
+}

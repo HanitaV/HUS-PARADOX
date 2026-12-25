@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "key": "prop/prop.phieu",
+  "note": "Phiếu giấy có đường răng cưa ngang giữa, ô đánh dấu lam, góc dưới gấp.",
+  "render": "strip",
+  "size": [36,40],
+  "anchor": [18,32],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"rect","c":"pd","x":8,"y":8,"w":20,"h":24},
+    {"t":"rect","c":"pa","x":8,"y":8,"w":19,"h":23},
+    {"t":"rect","c":"pw","x":8,"y":8,"w":19,"h":1},
+    {"t":"poly","c":"pk","p":[22,32,28,26,28,32]},
+    {"t":"poly","c":"pw","p":[22,32,22,26,28,26]},
+    {"t":"rect","c":"b1","x":11,"y":11,"w":6,"h":6},
+    {"t":"rect","c":"pw","x":13,"y":13,"w":2,"h":2},
+    {"t":"rect","c":"pk","x":19,"y":12,"w":6,"h":1},
+    {"t":"rect","c":"pk","x":19,"y":15,"w":4,"h":1},
+    {"t":"rect","c":"b0","x":9,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"b0","x":12,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"b0","x":15,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"b0","x":18,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"b0","x":21,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"b0","x":24,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"pk","x":11,"y":23,"w":13,"h":1},
+    {"t":"rect","c":"pk","x":11,"y":26,"w":8,"h":1},
+    {"t":"rect","c":"b1","x":11,"y":29,"w":6,"h":1}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "route": "B2",
+  "node": "b2.boss2",
+  "checkpoint": "b2.start",
+  "flags": { "pro.fold": true },
+  "evidence": ["ev.two_clocks"],
+  "recruited": ["quang"],
+  "companion": "quang",
+  "deaths": 2,
+  "seen": ["pro.intro.01"],
+  "upgrades": ["up.b"]
+}

@@ -1,0 +1,4 @@
+{ "rooms": [
+  { "id": "arena.t1_san_thuong", "titleKey": "arena.t1_san_thuong.title", "template": "arena", "theme": "t1", "screens": 1, "objective": { "type": "none" } },
+  { "id": "arena.phong_hamic", "titleKey": "arena.phong_hamic.title", "template": "hall", "theme": "hamic", "screens": 1, "objective": { "type": "none" } }
+] }

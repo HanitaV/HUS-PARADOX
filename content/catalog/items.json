@@ -1,0 +1,148 @@
+{
+  "_note": "Chỉ mục trích từ content/story, content/combat, content/characters. Sim và app không đọc tệp này. Dữ liệu gốc đổi thì trích lại.",
+  "items": [
+    {
+      "upgradeId": "up.thuoc_chia_khoang",
+      "nameKey": "up.thuoc_chia_khoang.name",
+      "descKey": "up.thuoc_chia_khoang.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.gt"]
+    },
+    {
+      "upgradeId": "up.day_keo_dai",
+      "nameKey": "up.day_keo_dai.name",
+      "descKey": "up.day_keo_dai.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.gt", "pool.ds", "pool.xs"]
+    },
+    {
+      "upgradeId": "up.toan_cao_cap_vnu",
+      "nameKey": "up.toan_cao_cap_vnu.name",
+      "descKey": "up.toan_cao_cap_vnu.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.gt", "pool.ds", "pool.xs", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.ve_xe_42",
+      "nameKey": "up.ve_xe_42.name",
+      "descKey": "up.ve_xe_42.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.xs"]
+    },
+    {
+      "upgradeId": "up.tra_da",
+      "nameKey": "up.tra_da.name",
+      "descKey": "up.tra_da.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.but_chi_hai_dau",
+      "nameKey": "up.but_chi_hai_dau.name",
+      "descKey": "up.but_chi_hai_dau.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.gt"]
+    },
+    {
+      "upgradeId": "up.ao_mua",
+      "nameKey": "up.ao_mua.name",
+      "descKey": "up.ao_mua.desc",
+      "cursed": false,
+      "pools": ["pool.basic", "pool.ds", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.cuc_tay",
+      "nameKey": "up.cuc_tay.name",
+      "descKey": "up.cuc_tay.desc",
+      "cursed": false,
+      "pools": ["pool.gt", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.chuong_het_tiet",
+      "nameKey": "up.chuong_het_tiet.name",
+      "descKey": "up.chuong_het_tiet.desc",
+      "cursed": false,
+      "pools": ["pool.gt", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.bai_sach",
+      "nameKey": "up.bai_sach.name",
+      "descKey": "up.bai_sach.desc",
+      "cursed": false,
+      "pools": ["pool.gt"]
+    },
+    {
+      "upgradeId": "up.kinh_doi_co_so",
+      "nameKey": "up.kinh_doi_co_so.name",
+      "descKey": "up.kinh_doi_co_so.desc",
+      "cursed": false,
+      "pools": ["pool.ds"]
+    },
+    {
+      "upgradeId": "up.giay_than",
+      "nameKey": "up.giay_than.name",
+      "descKey": "up.giay_than.desc",
+      "cursed": false,
+      "pools": ["pool.ds"]
+    },
+    {
+      "upgradeId": "up.thoi_khoa_bieu",
+      "nameKey": "up.thoi_khoa_bieu.name",
+      "descKey": "up.thoi_khoa_bieu.desc",
+      "cursed": false,
+      "pools": ["pool.ds"]
+    },
+    {
+      "upgradeId": "up.hai_be_lech_nhip",
+      "nameKey": "up.hai_be_lech_nhip.name",
+      "descKey": "up.hai_be_lech_nhip.desc",
+      "cursed": false,
+      "pools": ["pool.ds"]
+    },
+    {
+      "upgradeId": "up.hop_phieu",
+      "nameKey": "up.hop_phieu.name",
+      "descKey": "up.hop_phieu.desc",
+      "cursed": false,
+      "pools": ["pool.xs"]
+    },
+    {
+      "upgradeId": "up.phieu_trang",
+      "nameKey": "up.phieu_trang.name",
+      "descKey": "up.phieu_trang.desc",
+      "cursed": false,
+      "pools": ["pool.xs"]
+    },
+    {
+      "upgradeId": "up.nhip_go_hut",
+      "nameKey": "up.nhip_go_hut.name",
+      "descKey": "up.nhip_go_hut.desc",
+      "cursed": false,
+      "pools": ["pool.xs"]
+    },
+    {
+      "upgradeId": "up.muc_chua_kho",
+      "nameKey": "up.muc_chua_kho.name",
+      "descKey": "up.muc_chua_kho.desc",
+      "costKey": "up.muc_chua_kho.cost",
+      "cursed": true,
+      "pools": ["pool.basic", "pool.ds", "pool.xs", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.ca_phe_2359",
+      "nameKey": "up.ca_phe_2359.name",
+      "descKey": "up.ca_phe_2359.desc",
+      "costKey": "up.ca_phe_2359.cost",
+      "cursed": true,
+      "pools": ["pool.basic", "pool.xs", "pool.boss"]
+    },
+    {
+      "upgradeId": "up.lam_het",
+      "nameKey": "up.lam_het.name",
+      "descKey": "up.lam_het.desc",
+      "costKey": "up.lam_het.cost",
+      "cursed": true,
+      "pools": ["pool.boss"]
+    }
+  ]
+}

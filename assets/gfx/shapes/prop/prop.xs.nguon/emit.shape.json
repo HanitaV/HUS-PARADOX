@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "prop/prop.xs.nguon/emit",
+  "note": "Nguồn phát: mũi tên ra hai bên, sóng trên ăng-ten.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"ink":"ink","s1":"c.scene.metal:0","s0":"c.scene.glass:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","y1":"c.son:2"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":16,"y":12,"w":1,"h":6},
+    {"t":"ellipse","c":"y1","x":16.5,"y":12,"rx":1.8,"ry":1.8},
+    {"t":"rect","c":"w0","x":6,"y":17,"w":20,"h":23},
+    {"t":"rect","c":"w1","x":6,"y":17,"w":19,"h":21},
+    {"t":"rect","c":"w2","x":6,"y":17,"w":20,"h":2},
+    {"t":"rect","c":"ink","x":8,"y":21,"w":16,"h":14},
+    {"t":"rect","c":"s1","x":7,"y":38,"w":3,"h":2},
+    {"t":"rect","c":"s1","x":22,"y":38,"w":3,"h":2},
+    {"t":"ellipse","c":"y1","x":16,"y":28,"rx":2.4,"ry":2.4},
+    {"t":"poly","c":"y1","p":[20,24,24,28,20,32]},
+    {"t":"poly","c":"y1","p":[12,24,8,28,12,32]},
+    {"t":"line","c":"y1","p":[20,9,22,12,20,15]},
+    {"t":"line","c":"y1","p":[13,9,11,12,13,15]}
+  ]
+}

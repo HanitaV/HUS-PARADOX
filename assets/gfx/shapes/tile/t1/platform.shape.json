@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "key": "tile/t1/platform",
+  "note": "Bục phẳng: mép trên trắng, thân đậm, hai đầu bo.",
+  "render": "three",
+  "size": [48,12],
+  "slice": 16,
+  "palette": {"body":"c.bg.t1.tile:0","dark":"c.bg.t1.tile:1","lip":"c.scene.tube:2","ink":"ink"},
+  "shapes": [
+    {"t":"rect","c":"ink","x":0,"y":0,"w":48,"h":8},
+    {"t":"rect","c":"lip","x":1,"y":1,"w":46,"h":2},
+    {"t":"rect","c":"body","x":1,"y":3,"w":46,"h":4},
+    {"t":"rect","c":"dark","x":1,"y":5,"w":46,"h":2}
+  ]
+}

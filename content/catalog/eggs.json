@@ -1,0 +1,258 @@
+{
+  "_note": "Chỉ mục trích từ content/story, content/combat, content/characters. Sim và app không đọc tệp này. Dữ liệu gốc đổi thì trích lại. trigger = phòng hoặc thao tác gần nhất dẫn tới nút đặt cờ.",
+  "eggs": [
+    {
+      "flag": "pro.egg.cong_c",
+      "scope": "pro",
+      "node": "pro.ham.25",
+      "trigger": {
+        "node": "pro.ham.02",
+        "roomId": "room.pro.hamic",
+        "via": "outcomes.look.bang"
+      },
+      "noteKey": "journal.pro.egg_cong_c"
+    },
+    {
+      "flag": "pro.ve_42",
+      "scope": "pro",
+      "node": "pro.ham.37",
+      "trigger": {
+        "node": "pro.ham.02",
+        "roomId": "room.pro.hamic",
+        "via": "outcomes.look.sach"
+      },
+      "noteKey": "journal.pro.ve_42"
+    },
+    {
+      "flag": "pro.egg.coc_tra",
+      "scope": "pro",
+      "node": "pro.ham.51",
+      "trigger": {
+        "node": "pro.ham.02",
+        "roomId": "room.pro.hamic",
+        "via": "outcomes.look.tra"
+      },
+      "noteKey": "journal.pro.egg_coc_tra"
+    },
+    {
+      "flag": "pro.egg.ban_nhap",
+      "scope": "pro",
+      "node": "pro.t1.32",
+      "trigger": {
+        "node": "pro.t1.13",
+        "roomId": "room.pro.t1_do",
+        "via": "outcomes.chao"
+      },
+      "noteKey": "journal.pro.egg_ban_nhap"
+    },
+    {
+      "flag": "pro.egg.bac_13",
+      "scope": "pro",
+      "node": "pro.nghi.20",
+      "trigger": {
+        "node": "pro.nghi.03",
+        "roomId": "room.pro.chieu_nghi",
+        "via": "outcomes.look.len"
+      },
+      "noteKey": "journal.pro.egg_bac_13"
+    },
+    {
+      "flag": "a.egg.vet_han",
+      "scope": "a",
+      "node": "a.xem_den.04",
+      "trigger": {
+        "node": "a.xem.01",
+        "roomId": "room.a.ban_doc",
+        "via": "outcomes.look.den_ban"
+      },
+      "noteKey": "journal.a.egg_vet_han"
+    },
+    {
+      "flag": "a.egg.giu_cho",
+      "scope": "a",
+      "node": "a.xem_vo.04",
+      "trigger": {
+        "node": "a.xem.01",
+        "roomId": "room.a.ban_doc",
+        "via": "outcomes.look.vo"
+      },
+      "noteKey": "journal.a.egg_giu_cho"
+    },
+    {
+      "flag": "a.egg.hai_phich",
+      "scope": "a",
+      "node": "a.xem_ph.08",
+      "trigger": {
+        "node": "a.xem.01",
+        "roomId": "room.a.ban_doc",
+        "via": "outcomes.look.phich"
+      },
+      "noteKey": "journal.a.egg_hai_phich"
+    },
+    {
+      "flag": "a1.egg.trang_42",
+      "scope": "a1",
+      "node": "a1.so_sach.05",
+      "trigger": {
+        "node": "a1.so.30",
+        "roomId": "room.a1.gia_ben",
+        "via": "outcomes.look.sach"
+      },
+      "noteKey": "journal.a1.egg_trang_42"
+    },
+    {
+      "flag": "a1.egg.bac_13",
+      "scope": "a1",
+      "node": "a1.bac.06",
+      "trigger": {
+        "node": "a1.xe.30",
+        "roomId": "room.a1.tang_gia",
+        "via": "outcomes.look.bac"
+      },
+      "noteKey": "journal.a1.egg_bac_13"
+    },
+    {
+      "flag": "a2.egg.chu_nguoc",
+      "scope": "a2",
+      "node": "a2.x_chu.05",
+      "trigger": {
+        "node": "a2.xuong.30",
+        "roomId": "room.a2.xuong_kham",
+        "via": "outcomes.look.chu"
+      },
+      "noteKey": "journal.a2.egg_chu_nguoc"
+    },
+    {
+      "flag": "a2.egg.ban_doc",
+      "scope": "a2",
+      "node": "a2.x_sach.05",
+      "trigger": {
+        "node": "a2.xuong.30",
+        "roomId": "room.a2.xuong_kham",
+        "via": "outcomes.look.sach"
+      },
+      "noteKey": "journal.a2.egg_ban_doc"
+    },
+    {
+      "flag": "b.egg.ngoi_yen",
+      "scope": "b",
+      "node": "b.may.38",
+      "trigger": {
+        "node": "b.may.02",
+        "roomId": "room.b.phong_may",
+        "via": "outcomes.look.may_thu"
+      },
+      "noteKey": "journal.b.egg_ngoi_yen"
+    },
+    {
+      "flag": "b.egg.hai_phich",
+      "scope": "b",
+      "node": "b.may.48",
+      "trigger": {
+        "node": "b.may.02",
+        "roomId": "room.b.phong_may",
+        "via": "outcomes.look.phich"
+      },
+      "noteKey": "journal.b.egg_hai_phich"
+    },
+    {
+      "flag": "b1.egg.ba_quat",
+      "scope": "b1",
+      "node": "b1.hau.60",
+      "trigger": {
+        "node": "b1.hau.02",
+        "roomId": "room.b1.hau_truong",
+        "via": "outcomes.look.quat"
+      },
+      "noteKey": "journal.b1.egg_ba_quat"
+    },
+    {
+      "flag": "b1.egg.hop_du_bao",
+      "scope": "b1",
+      "node": "b1.hau.44",
+      "trigger": {
+        "node": "b1.hau.02",
+        "roomId": "room.b1.hau_truong",
+        "via": "outcomes.look.hop"
+      },
+      "noteKey": "journal.b1.egg_hop_du_bao"
+    },
+    {
+      "flag": "b2.egg.the_cap",
+      "scope": "b2",
+      "node": "b2.ham.37",
+      "trigger": {
+        "node": "b2.ham.02",
+        "roomId": "room.b2.ham_cap",
+        "via": "outcomes.look.the"
+      },
+      "noteKey": "journal.b2.egg_the_cap"
+    },
+    {
+      "flag": "b2.egg.bac_thua",
+      "scope": "b2",
+      "node": "b2.ham.47",
+      "trigger": {
+        "node": "b2.ham.02",
+        "roomId": "room.b2.ham_cap",
+        "via": "outcomes.look.bac"
+      },
+      "noteKey": "journal.b2.egg_bac_thua"
+    },
+    {
+      "flag": "c.egg.den_dau",
+      "scope": "c",
+      "node": "c.lop.15",
+      "trigger": {
+        "node": "c.lop.01",
+        "roomId": "room.c.lop_1993",
+        "via": "outcomes.look.tran"
+      },
+      "noteKey": "journal.c.egg_den_dau"
+    },
+    {
+      "flag": "c.egg.bon_cham",
+      "scope": "c",
+      "node": "c.lop.23",
+      "trigger": {
+        "node": "c.lop.01",
+        "roomId": "room.c.lop_1993",
+        "via": "outcomes.look.ban"
+      },
+      "noteKey": "journal.c.egg_bon_cham"
+    },
+    {
+      "flag": "c1.egg.ban_doc",
+      "scope": "c1",
+      "node": "c1.tuansau.14",
+      "trigger": {
+        "node": "c1.tuansau.05",
+        "roomId": "room.c1.tuan_sau",
+        "via": "outcomes.look.vo"
+      },
+      "noteKey": "journal.c1.egg_ban_doc"
+    },
+    {
+      "flag": "c2.egg.ca_nghi",
+      "scope": "c2",
+      "node": "c2.lich.59",
+      "trigger": {
+        "node": "c2.lich.53",
+        "interactionId": "ix.c2.xep_an",
+        "via": "outcomes.nghi"
+      },
+      "noteKey": "journal.c2.egg_ca_nghi"
+    },
+    {
+      "flag": "c2.egg.ca_ro",
+      "scope": "c2",
+      "node": "c2.giangduong.32",
+      "trigger": {
+        "node": "c2.giangduong.18",
+        "roomId": "room.c2.giang_duong",
+        "via": "outcomes.look.lich"
+      },
+      "noteKey": "journal.c2.egg_ca_ro"
+    }
+  ]
+}

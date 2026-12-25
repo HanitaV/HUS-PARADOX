@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "key": "prop/prop.tcc.o",
+  "note": "Ổ cho quân đậu: khay thấp có hai gờ.",
+  "size": [96,72],
+  "anchor": [48,72],
+  "hitbox": [34,52],
+  "palette": {"a":"c.boss.ds.tone:1","b":"c.boss.ds:0","c":"c.boss.ds.tone:2"},
+  "parts": [
+    {"id":"p","pivot":[0,0],"z":0,"shapes":[{"t":"rect","c":"a","x":-20,"y":-6,"w":40,"h":6},{"t":"rect","c":"b","x":-19,"y":-4,"w":38,"h":3},{"t":"rect","c":"c","x":-19,"y":-4,"w":38,"h":1},{"t":"rect","c":"b","x":-20,"y":-7,"w":3,"h":6},{"t":"rect","c":"b","x":17,"y":-7,"w":3,"h":6}]}
+  ],
+  "anims": {
+    "base": { "ticks":60,"loop":true,"step":60,"size":[44,9],"anchor":[22,9], "keys": [
+      {"t":0,"ease":"step","parts":{}}
+    ] }
+  }
+}

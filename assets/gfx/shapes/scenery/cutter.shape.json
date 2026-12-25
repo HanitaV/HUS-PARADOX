@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "scenery/cutter",
+  "note": "Bàn cắt giấy, lưỡi dao tay nâng.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","m0":"c.scene.tone.hamic.a:0","m1":"c.scene.tone.hamic.a:2","m3":"c.scene.wood:2","p2":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":11,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w0","x":50,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w1","x":11,"y":89,"w":42,"h":3},
+    {"t":"rect","c":"w2","x":8,"y":86,"w":48,"h":3},
+    {"t":"rect","c":"w3","x":8,"y":86,"w":48,"h":1},
+    {"t":"rect","c":"m1","x":12,"y":83,"w":38,"h":3},
+    {"t":"repeat","nx":8,"ny":1,"dx":4,"dy":0,"shapes":[{"t":"rect","c":"m0","x":15,"y":83,"w":1,"h":1}]},
+    {"t":"rect","c":"p2","x":20,"y":81,"w":22,"h":2},
+    {"t":"poly","c":"m3","p":[15,81,48,71,49,74,18,84]},
+    {"t":"line","c":"w1","p":[48,72,54,69],"w":3},
+    {"t":"ellipse","c":"m0","x":16,"y":82,"rx":2,"ry":2}
+  ]
+}

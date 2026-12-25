@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "prop/prop.tcc.quan",
+  "note": "Quân nhảy ổ: con xúc sắc trơn ba màu, không số.",
+  "size": [96,72],
+  "anchor": [48,72],
+  "hitbox": [34,52],
+  "palette": {"a":"c.boss.xs.tone:1","b":"c.boss.xs:0","c":"c.boss.xs.tone:2","d":"c.boss.ds:0","g":"c.boss.gt:0"},
+  "parts": [
+    {"id":"p","pivot":[0,0],"z":0,"shapes":[{"t":"ellipse","c":"a","x":0,"y":-7,"rx":7.4,"ry":7.4},{"t":"ellipse","c":"b","x":0,"y":-7,"rx":6,"ry":6},{"t":"ellipse","c":"c","x":-1.5,"y":-9,"rx":2.4,"ry":2.4},{"t":"rect","c":"d","x":1,"y":-6,"w":3,"h":3},{"t":"rect","c":"g","x":-3,"y":-4,"w":3,"h":2}]}
+  ],
+  "anims": {
+    "base": { "ticks":40,"loop":true,"step":10,"size":[18,17],"anchor":[9,17], "keys": [
+      {"t":0,"ease":"step","parts":{"p":{"y":0}}},
+      {"t":10,"ease":"step","parts":{"p":{"y":-1}}},
+      {"t":20,"ease":"step","parts":{"p":{"y":0}}},
+      {"t":30,"ease":"step","parts":{"p":{"y":-1}}}
+    ] }
+  }
+}

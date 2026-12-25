@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "tool/tool.kep_buom",
+  "note": "Kẹp bướm thép đen, hai quai mở.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1"},
+  "shapes": [
+    {"t":"ellipse","c":"s1","x":7,"y":7,"rx":4.5,"ry":4.5,"line":2},
+    {"t":"ellipse","c":"s1","x":17,"y":7,"rx":4.5,"ry":4.5,"line":2},
+    {"t":"ellipse","c":"s2","x":7,"y":7,"rx":4.5,"ry":4.5,"line":1},
+    {"t":"ellipse","c":"s2","x":17,"y":7,"rx":4.5,"ry":4.5,"line":1},
+    {"t":"line","c":"s1","p":[9,10,11,14],"w":2},
+    {"t":"line","c":"s1","p":[15,10,13,14],"w":2},
+    {"t":"poly","c":"sk","p":[7,12,17,12,21,22,3,22]},
+    {"t":"poly","c":"s0","p":[7,12,17,12,18,14,6,14]},
+    {"t":"poly","c":"s0","p":[6,14,8,14,6,21,3,21]},
+    {"t":"rect","c":"s1","x":8,"y":12,"w":8,"h":1},
+    {"t":"rect","c":"ink","x":3,"y":21,"w":18,"h":1},
+    {"t":"rect","c":"s2","x":6,"y":16,"w":1,"h":3}
+  ]
+}

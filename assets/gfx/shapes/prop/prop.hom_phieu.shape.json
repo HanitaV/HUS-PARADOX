@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "prop/prop.hom_phieu",
+  "note": "Hòm phiếu gỗ trơn, khe đen, một phiếu trắng đang vào.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","y1":"c.son:2","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[12,12,13,4,22,5,21,12]},
+    {"t":"poly","c":"pw","p":[11,12,12,4,21,5,20,12]},
+    {"t":"poly","c":"w2","p":[7,10,28,10,25,14,4,14]},
+    {"t":"rect","c":"ink","x":10,"y":11,"w":12,"h":2},
+    {"t":"poly","c":"pw","p":[11,12,11,8,20,8,20,12]},
+    {"t":"rect","c":"w1","x":4,"y":14,"w":21,"h":18},
+    {"t":"poly","c":"w0","p":[25,14,28,10,28,29,25,32]},
+    {"t":"rect","c":"w2","x":4,"y":14,"w":21,"h":1},
+    {"t":"rect","c":"w0","x":6,"y":18,"w":17,"h":11},
+    {"t":"rect","c":"w1","x":7,"y":19,"w":15,"h":9},
+    {"t":"rect","c":"y0","x":13,"y":15,"w":4,"h":6},
+    {"t":"rect","c":"y1","x":13,"y":15,"w":3,"h":5},
+    {"t":"rect","c":"ink","x":14,"y":17,"w":1,"h":2}
+  ]
+}

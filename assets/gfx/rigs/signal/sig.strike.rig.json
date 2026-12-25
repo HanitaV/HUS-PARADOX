@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "signal/sig.strike",
+  "note": "Đòn thường: nêm nhọn đâm xuống một chấm (dấu chấm than). Nêm giật xuống theo nhịp. Vòng 90 tick, ba nhịp dồn dần (36, 30, 24 tick, luôn dưới 3 lần/giây). Khi nối vào game: tick = 90 - ticksLeft để nhịp cuối rơi đúng lúc đòn nổ.",
+  "size": [17,17],
+  "anchor": [8,8],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","rim":"paper","main":"sig.strike"},
+  "parts": [
+    {"id":"dot","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"main","x":-1,"y":5,"w":3,"h":3}]},
+    {"id":"wedge","pivot":[0,0],"z":2,"shapes":[{"t":"rect","c":"rim","x":-5,"y":-7,"w":11,"h":1},{"t":"rect","c":"rim","x":-5,"y":-6,"w":1,"h":1},{"t":"rect","c":"main","x":-4,"y":-6,"w":9,"h":1},{"t":"rect","c":"rim","x":5,"y":-6,"w":1,"h":1},{"t":"rect","c":"rim","x":-4,"y":-5,"w":1,"h":2},{"t":"rect","c":"main","x":-3,"y":-5,"w":7,"h":2},{"t":"rect","c":"rim","x":4,"y":-5,"w":1,"h":2},{"t":"rect","c":"rim","x":-3,"y":-3,"w":1,"h":2},{"t":"rect","c":"main","x":-2,"y":-3,"w":5,"h":2},{"t":"rect","c":"rim","x":3,"y":-3,"w":1,"h":2},{"t":"rect","c":"rim","x":-2,"y":-1,"w":1,"h":2},{"t":"rect","c":"main","x":-1,"y":-1,"w":3,"h":2},{"t":"rect","c":"rim","x":2,"y":-1,"w":1,"h":2},{"t":"rect","c":"rim","x":-1,"y":1,"w":1,"h":1},{"t":"rect","c":"main","x":0,"y":1,"w":1,"h":1},{"t":"rect","c":"rim","x":1,"y":1,"w":1,"h":1}]}
+  ],
+  "anims": {
+    "base": { "ticks":90,"loop":true,"step":6, "keys": [
+      {"t":0,"ease":"step","parts":{"wedge":{"y":1},"dot":{"y":0}}},
+      {"t":12,"ease":"step","parts":{"wedge":{"y":0},"dot":{"y":0}}},
+      {"t":36,"ease":"step","parts":{"wedge":{"y":1},"dot":{"y":0}}},
+      {"t":48,"ease":"step","parts":{"wedge":{"y":0},"dot":{"y":0}}},
+      {"t":66,"ease":"step","parts":{"wedge":{"y":1},"dot":{"y":0}}},
+      {"t":78,"ease":"step","parts":{"wedge":{"y":0},"dot":{"y":0}}}
+    ] }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "scenery/notebook",
+  "note": "Vở mở trên bàn, trang trống, bút đặt ngang.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p0":"c.scene.tone.t1.b:2","p1":"c.prop.a.to_goc:0","p2":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":17,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w0","x":44,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w1","x":17,"y":89,"w":30,"h":3},
+    {"t":"rect","c":"w2","x":14,"y":86,"w":36,"h":3},
+    {"t":"rect","c":"w3","x":14,"y":86,"w":36,"h":1},
+    {"t":"poly","c":"p0","p":[19,86,22,81,44,81,47,86]},
+    {"t":"poly","c":"p2","p":[21,85,24,81,32,82,32,86]},
+    {"t":"poly","c":"p1","p":[33,86,33,82,42,81,45,85]},
+    {"t":"rect","c":"w3","x":36,"y":84,"w":6,"h":1}
+  ]
+}

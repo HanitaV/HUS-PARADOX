@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1386" role="img" aria-label="Sơ đồ khối cơ sở 334 Nguyễn Trãi"><style>text{font-family:"Be Vietnam Pro","Segoe UI",sans-serif;text-anchor:middle;fill:#1b2233}.l{font-size:17px;font-weight:600}.h{font-size:20px;font-weight:700;fill:#fff}.s{font-size:12.5px}.b2{font-weight:700}.w{fill:#fff}.r{fill:#a3261d}.yard{fill:#ece8dc;stroke:#8b8776}.road{fill:#6b7078}.rail{fill:#b9bcc2}.green{fill:#a9c98b}.park{fill:#cfcac0;stroke:#8b8776}.b{stroke:#1b2233;stroke-width:2}.g{fill:#3d8a57}.bl{fill:#33699b}.te{fill:#2f8f9b}.br{fill:#9a6b34}.or{fill:#c8651f}.gr{fill:#b7ab98}.nv{fill:#34499c}.cor{fill:#f6ecd2;stroke:#b9a878}.porch{fill:#f6ecd2;stroke:#1b2233;stroke-width:2}.st{fill:#fff;stroke:#1b2233}.lift{fill:#ffe08a;stroke:#1b2233}.dash{fill:#fff8;stroke:#a3261d;stroke-dasharray:6 4;stroke-width:2}.path{fill:none;stroke:#6b7078;stroke-width:3;stroke-dasharray:3 7;stroke-linecap:round}.ring{fill:none;stroke:#a3261d;stroke-width:3;stroke-dasharray:12 6}.n{fill:none;stroke:#1b2233;stroke-width:3}</style><rect width="100%" height="100%" fill="#faf8f2"/><g transform="translate(0,40)">
+<rect x="79" y="44" width="845" height="942" class="yard" />
+<rect x="0" y="1135" width="1100" height="123" class="road" />
+<text x="550" y="1170" class="l w" >Đường Nguyễn Trãi</text>
+<text x="62" y="1170" class="s w" style="text-anchor:start">← Hà Đông</text>
+<text x="1038" y="1170" class="s w" style="text-anchor:end">Ngã Tư Sở →</text>
+<rect x="0" y="1184" width="1100" height="26" class="rail" />
+<text x="550" y="1204" class="s" >đường sắt trên cao, giữa đường</text>
+<rect x="271" y="214" width="202" height="95" class="green" />
+<rect x="518" y="214" width="173" height="95" class="green" />
+<rect x="271" y="333" width="202" height="94" class="green" />
+<rect x="518" y="333" width="173" height="94" class="green" />
+<text x="603" y="453" class="l" >SÂN TRONG</text>
+<text x="370" y="387" class="s" >vườn cây</text>
+<text x="603" y="387" class="s" >vườn cây</text>
+<text x="370" y="268" class="s" >vườn cây</text>
+<text x="603" y="268" class="s" >vườn cây</text>
+<rect x="255" y="752" width="172" height="62" class="green" />
+<rect x="563" y="752" width="172" height="35" class="green" />
+<rect x="141" y="915" width="211" height="66" class="park" />
+<text x="246" y="955" class="s" >nhà xe (trái)</text>
+<rect x="576" y="801" width="154" height="176" class="park" />
+<text x="651" y="893" class="s" >nhà xe (phải)</text>
+<rect x="141" y="72" width="348" height="101" class="b g" />
+<rect x="488" y="72" width="421" height="101" class="b g" />
+<rect x="141" y="152" width="769" height="21" class="cor" />
+<text x="343" y="123" class="h" >T3 · 5 tầng</text>
+<text x="590" y="123" class="h" >T4 · 5 tầng</text>
+<rect x="789" y="173" width="120" height="407" class="b bl" />
+<rect x="840" y="173" width="20" height="329" class="cor" />
+<rect x="789" y="308" width="69" height="40" class="cor" />
+<rect x="755" y="308" width="35" height="40" class="porch" />
+<rect x="789" y="484" width="69" height="20" class="cor" />
+<text x="26" y="1056" class="s" ></text>
+<text transform="translate(821,418) rotate(-90)" class="h">T5 · 7 tầng</text>
+<rect x="141" y="458" width="112" height="389" class="b te" />
+<rect x="742" y="580" width="110" height="267" class="b te" />
+<rect x="253" y="678" width="489" height="69" class="b te" />
+<rect x="189" y="458" width="15" height="389" class="cor" />
+<rect x="790" y="580" width="15" height="267" class="cor" />
+<rect x="189" y="731" width="616" height="16" class="cor" />
+<rect x="433" y="747" width="126" height="57" class="porch" />
+<rect x="471" y="678" width="44" height="69" class="cor" />
+<text x="495" y="783" class="s b2" >SẢNH T1</text>
+<text x="343" y="717" class="h" >T1 · 4 tầng</text>
+<text x="642" y="717" class="h" >T1</text>
+<text transform="translate(172,598) rotate(-90)" class="s b2">cánh Tây T1</text>
+<text transform="translate(832,766) rotate(-90)" class="s b2">cánh Đông T1</text>
+<rect x="264" y="550" width="446" height="68" class="b br" />
+<rect x="264" y="550" width="446" height="15" class="cor" />
+<rect x="458" y="524" width="62" height="26" class="porch" />
+<text x="356" y="601" class="h" >T2 · 5 tầng</text>
+<text x="625" y="601" class="h" >T2</text>
+<rect x="473" y="618" width="46" height="60" class="dash" />
+<text x="528" y="653" class="s" style="text-anchor:start">nối T1–T2 (chưa chắc)</text>
+<rect x="161" y="214" width="76" height="213" class="b or" />
+<text transform="translate(205,321) rotate(-90)" class="h">Căng tin</text>
+<rect x="779" y="872" width="66" height="96" class="b gr" />
+<text x="812" y="924" class="s" >Hiệu sách</text>
+<rect x="927" y="873" width="99" height="92" class="b nv" />
+<text x="976" y="911" class="s w" >Nhà</text>
+<text x="976" y="933" class="s w" >Chuyên đề</text>
+<text x="976" y="953" class="s w" >4 tầng</text>
+<rect x="561" y="895" width="15" height="24" class="b gr" />
+<rect x="247" y="78" width="28" height="28" class="st" />
+<text x="261" y="98" class="s" >C</text>
+<rect x="474" y="78" width="28" height="28" class="st" />
+<text x="488" y="98" class="s" >C</text>
+<rect x="696" y="78" width="28" height="28" class="st" />
+<text x="710" y="98" class="s" >C</text>
+<rect x="875" y="314" width="28" height="28" class="st" />
+<text x="889" y="333" class="s" >C</text>
+<rect x="798" y="523" width="28" height="28" class="st" />
+<text x="812" y="542" class="s" >C</text>
+<rect x="217" y="463" width="28" height="28" class="st" />
+<text x="231" y="483" class="s" >C</text>
+<rect x="217" y="699" width="28" height="28" class="st" />
+<text x="231" y="718" class="s" >C</text>
+<rect x="435" y="683" width="28" height="28" class="st" />
+<text x="449" y="703" class="s" >C</text>
+<rect x="749" y="699" width="28" height="28" class="st" />
+<text x="763" y="718" class="s" >C</text>
+<rect x="268" y="584" width="28" height="28" class="st" />
+<text x="282" y="604" class="s" >C</text>
+<rect x="466" y="584" width="28" height="28" class="st" />
+<text x="480" y="604" class="s" >C</text>
+<rect x="867" y="282" width="37" height="18" class="lift" />
+<text x="886" y="296" class="s" >M</text>
+<rect x="682" y="552" width="24" height="18" class="lift" />
+<text x="694" y="566" class="s" >M</text>
+<polyline points="495,1118 495,805" class="path"/>
+<polyline points="495,678 495,431" class="path"/>
+<polyline points="495,427 495,180" class="path"/>
+<polyline points="495,449 783,495" class="path"/>
+<polyline points="273,321 783,328" class="path"/>
+<polyline points="260,449 260,180" class="path"/>
+<polyline points="722,660 722,453" class="path"/>
+<polyline points="9,444 255,444" class="path"/>
+<rect x="431" y="972" width="18" height="18" class="b gr" />
+<rect x="543" y="972" width="18" height="18" class="b gr" />
+<text x="396" y="1016" class="l r" >CỔNG 334</text>
+<polyline points="798,792 798,541 849,493 849,163 150,163" class="ring"/>
+<text x="44" y="427" class="l" style="text-anchor:start">USSH (336)</text>
+<g transform="translate(1030,123)"><path d="M0 0 L26 -26 M26 -26 l-11 3 M26 -26 l-3 11" class="n"/><text x="36" y="-28" class="l">B</text></g>
+<rect x="62" y="1276" width="22" height="14" class="cor"/>
+<text x="92" y="1288" class="s" style="text-anchor:start">hành lang, sảnh (sơ đồ trường)</text>
+<rect x="598" y="1276" width="22" height="14" class="st"/>
+<text x="629" y="1288" class="s" style="text-anchor:start">C = cầu thang bộ (sơ đồ trường)</text>
+<rect x="62" y="1295" width="22" height="14" class="lift"/>
+<text x="92" y="1308" class="s" style="text-anchor:start">M = thang máy (sơ đồ trường; mô hình không có)</text>
+<rect x="598" y="1295" width="22" height="14" class="dash"/>
+<text x="629" y="1308" class="s" style="text-anchor:start">chỉ có trong mô hình tham khảo, chưa xác nhận</text>
+<line x1="62" x2="84" y1="1322" y2="1322" class="path"/>
+<text x="92" y="1327" class="s" style="text-anchor:start">lối đi ngoài trời</text>
+<line x1="598" x2="620" y1="1322" y2="1322" class="ring"/>
+<text x="629" y="1327" class="s" style="text-anchor:start">vòng hành lang nối liền T1 Đông – T5 – T4 – T3</text>
+</g><text x="550" y="28" class="l">Cơ sở 334 Nguyễn Trãi: sơ đồ khối tự vẽ, chỉ đúng về thứ tự, không đúng tỷ lệ</text></svg>

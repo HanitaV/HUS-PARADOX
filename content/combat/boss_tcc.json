@@ -1,0 +1,43 @@
+{
+  "_note": "Trùm cuối Toán Cao Cấp (src/sim/ext/boss_tcc.ts, tcc_math.ts; thiết kế docs/design/trum_cuoi_toan_cao_cap.md). MỌI SỐ LÀ GIẢ THUYẾT CHỜ PLAYTEST. Đơn vị tick (1/60 s) và px. hp = máu phòng I = hp1 + hp2; phòng II = hp3 + hp4, cùng nhân hệ số bossHp của mức khó. *Warn = báo trước, bị nhân theo mức khó; *Lock (trừ laoLockWarn) = khóa trước khi nổ, KHÔNG nhân theo mức khó. yen 0 tắt | 1 có | 2 ngay sau Ô giãn. shortAxis, again, twin, turn: 0/1. power nhân sát thương mọi đòn.",
+  "moves": {
+    "move.tcc.cham": { "kind": "enemy", "startup": 42, "active": 4, "recovery": 30, "signal": "sig.parryable", "cue": "cue.sim.swing_heavy", "motion": [{ "at": 39, "vx": 2.4 }],
+      "hits": [{ "box": [0, 0, 64, 44], "damage": 54, "hitstun": 22, "kb": [3, 2.6], "hitstop": 7, "poise": 26, "chip": 0.12 }] },
+    "move.tcc.chieu": { "kind": "enemy", "startup": 44, "active": 5, "recovery": 40, "signal": "sig.parryable", "cue": "cue.sim.dash", "motion": [{ "at": 38, "vx": 4 }],
+      "hits": [{ "box": [0, 4, 64, 30], "damage": 75, "hitstun": 22, "kb": [3.2, 2], "hitstop": 7, "poise": 26, "chip": 0.12 }] },
+    "move.tcc.go": { "kind": "enemy", "startup": 40, "active": 4, "recovery": 38, "signal": "sig.parryable", "cue": "cue.sim.swing_heavy", "motion": [{ "at": 37, "vx": 2.2 }],
+      "hits": [{ "box": [-6, 0, 70, 58], "damage": 75, "hitstun": 20, "kb": [2.8, 2], "hitstop": 6, "poise": 24 }] },
+    "move.tcc.cham3": { "kind": "enemy", "startup": 42, "active": 4, "recovery": 10, "signal": "sig.parryable", "cue": "cue.sim.swing_heavy", "motion": [{ "at": 38, "vx": 3 }],
+      "hits": [{ "box": [0, 0, 64, 44], "damage": 48, "hitstun": 18, "kb": [2.2, 2], "hitstop": 6, "poise": 20, "chip": 0.12 }] },
+    "move.tcc.chieu3": { "kind": "enemy", "startup": 44, "active": 5, "recovery": 10, "signal": "sig.parryable", "cue": "cue.sim.dash", "motion": [{ "at": 38, "vx": 4 }],
+      "hits": [{ "box": [0, 4, 64, 30], "damage": 48, "hitstun": 18, "kb": [2.2, 2], "hitstop": 6, "poise": 20, "chip": 0.12 }] },
+    "move.tcc.go3": { "kind": "enemy", "startup": 40, "active": 4, "recovery": 34, "signal": "sig.parryable", "cue": "cue.sim.swing_heavy", "motion": [{ "at": 36, "vx": 3 }],
+      "hits": [{ "box": [-6, 0, 70, 58], "damage": 48, "hitstun": 18, "kb": [2.8, 2], "hitstop": 6, "poise": 20 }] }
+  },
+  "objects": {
+    "prop.tcc.diem": { "kind": "prop", "colorKey": "c.boss.xs", "w": 4, "h": 4, "life": 400, "ghost": true, "maxPerTeam": 18 },
+    "prop.tcc.quan": { "kind": "prop", "colorKey": "c.boss.xs", "w": 14, "h": 14, "life": 600, "ghost": true, "maxPerTeam": 1 },
+    "prop.tcc.o": { "kind": "prop", "colorKey": "c.boss.ds", "w": 40, "h": 6, "life": 600, "ghost": true, "maxPerTeam": 3 }
+  },
+  "enemies": {
+    "boss.tcc": {
+      "nameKey": "boss.tcc.name", "colorKey": "c.boss.tcc", "w": 34, "h": 52, "hp": 8800, "speed": 1.4, "range": 52, "cooldown": 60, "heavy": true,
+      "moves": { "attack": "move.tcc.cham", "cham": "move.tcc.cham", "chieu": "move.tcc.chieu", "go": "move.tcc.go", "cham3": "move.tcc.cham3", "chieu3": "move.tcc.chieu3", "go3": "move.tcc.go3" },
+      "params": {
+        "retreatAt": 0, "hp1": 4200, "hp2": 4600, "hp3": 4600, "hp4": 4000, "phaseTicks": 120, "loosen": 80,
+        "rest": 32, "restVar": 14, "open": 110, "parryOpen": 100, "tripleOpen": 150, "seatOpen": 180, "seatMul": 1.5, "seatHold": 60, "seatBack": 900, "approach": 96,
+        "firstMul": 1.25, "leadMul": 1, "live": 5, "power": 2.6,
+        "every": 10, "span": 18,
+        "oWarn": 72, "oWide": 128, "oNarrow": 32, "oLow": 25, "oDamage": 58,
+        "laoWarn": 46, "laoLockWarn": 34, "laoDist": 120, "laoHigh": 104, "laoTicks": 6, "laoThick": 26, "laoDamage": 60, "laoStuck": 40,
+        "yen": 0, "yenWarn": 64, "yenPull": 0.8, "yenW": 48, "yenOff": 56, "yenDamage": 64,
+        "trucWarn": 60, "trucGap": 36, "trucMin": 80, "trucMax": 260, "trucThin": 20, "trucThick": 52, "trucDamage": 86, "trucDamage2": 60, "shortAxis": 1, "again": 0, "againWait": 50,
+        "oGap": 130, "hopW": 76, "hopStep": 24, "hopLock": 36, "hopH": 120, "hopDamage": 70,
+        "nuaWarn": 84, "nuaLock": 36, "nuaCols": 7, "nuaW": 76, "nuaH": 110, "nuaDamage": 90, "twin": 0,
+        "chiaWarn": 78, "chiaNextWarn": 48, "chiaMax": 16, "chiaH": 80, "chiaReach": 90, "chiaGap": 30, "chiaDamage": 60,
+        "hoiWarn": 84, "hoiWarn2": 60, "hoiWarn3": 48, "hoiBeats": 3, "hoiLong": 150, "hoiShort": 26, "hoiDamage": 66, "hoiDamage2": 70, "hoiDamage3": 60, "turn": 0, "tripleGap": 30,
+        "nhotWarn": 90, "nhotTier": 2, "nhotWrongN": 3, "nhotArmorMid": 2, "nhotArmorFinal": 3, "nhotClock": 0, "nhotQuiet": 360, "nhotGap": 210, "nhotRegrow": 1, "nhotCap": 1800, "nhotTimeoutDmg": 0.08, "nhotMelee": 0, "nhotDrop": 0, "nhotLock": 180, "nhotLockStep": 60, "nhotHintAfter": 3, "nhotHintFirst": 1, "nhotField": 2, "nhotHold": 240, "nhotDim": 0
+      }
+    }
+  }
+}

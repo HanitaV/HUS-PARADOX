@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "tool/tool.but_bam",
+  "note": "Bút chì bấm đặt chéo, kẹp thép, ngòi gãy văng ra.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","r1":"c.prop.a.to_goc:2","b2":"c.scene.paper:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"line","c":"b0","p":[7,16,17,6],"w":5},
+    {"t":"line","c":"b1","p":[6,15,16,5],"w":3},
+    {"t":"line","c":"b2","p":[6,14,15,5]},
+    {"t":"poly","c":"s1","p":[15,4,18,1,22,5,19,8]},
+    {"t":"poly","c":"s2","p":[16,4,18,2,19,3,17,5]},
+    {"t":"rect","c":"r1","x":19,"y":2,"w":3,"h":3},
+    {"t":"poly","c":"s1","p":[4,15,8,19,3,20]},
+    {"t":"rect","c":"s2","x":5,"y":16,"w":1,"h":2},
+    {"t":"line","c":"s2","p":[17,9,12,14]},
+    {"t":"rect","c":"ink","x":3,"y":20,"w":1,"h":1},
+    {"t":"line","c":"ink","p":[6,22,8,21]},
+    {"t":"rect","c":"ink","x":10,"y":21,"w":1,"h":1}
+  ]
+}

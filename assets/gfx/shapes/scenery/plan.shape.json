@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "scenery/plan",
+  "note": "Bản vẽ mặt bằng treo tường: các phòng trống, một lối đánh dấu.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w1":"c.scene.oak:0","p0":"c.scene.tone.t1.b:2","g1":"c.scene.pane:1","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"rect","c":"w1","x":9,"y":5,"w":46,"h":2},
+    {"t":"rect","c":"g1","x":10,"y":7,"w":44,"h":33},
+    {"t":"rect","c":"w1","x":9,"y":40,"w":46,"h":2},
+    {"t":"rect","c":"p0","x":14,"y":11,"w":36,"h":1},
+    {"t":"rect","c":"p0","x":14,"y":35,"w":36,"h":1},
+    {"t":"rect","c":"p0","x":14,"y":11,"w":1,"h":25},
+    {"t":"rect","c":"p0","x":49,"y":11,"w":1,"h":25},
+    {"t":"rect","c":"p0","x":28,"y":11,"w":1,"h":16},
+    {"t":"rect","c":"p0","x":28,"y":24,"w":12,"h":1},
+    {"t":"rect","c":"p0","x":40,"y":11,"w":1,"h":8},
+    {"t":"line","c":"rd","p":[20,34,20,29,44,29,44,22],"w":2}
+  ]
+}

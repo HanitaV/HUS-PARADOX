@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "upgrade/up.thoi_khoa_bieu",
+  "note": "Tờ kẻ bốn cột ba hàng, một ô tô đặc.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pd":"c.prop.fold:1","s2":"c.scene.metal:2","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"rect","c":"pd","x":3,"y":4,"w":19,"h":18},
+    {"t":"rect","c":"pw","x":2,"y":3,"w":19,"h":18},
+    {"t":"rect","c":"b0","x":2,"y":3,"w":19,"h":4},
+    {"t":"rect","c":"b1","x":2,"y":3,"w":19,"h":1},
+    {"t":"repeat","nx":4,"ny":3,"dx":4,"dy":4,"shapes":[{"t":"rect","c":"pd","x":4,"y":8,"w":3,"h":3}]},
+    {"t":"rect","c":"r1","x":12,"y":12,"w":3,"h":3},
+    {"t":"rect","c":"r2","x":12,"y":12,"w":2,"h":1},
+    {"t":"rect","c":"s2","x":6,"y":1,"w":2,"h":4},
+    {"t":"rect","c":"s2","x":15,"y":1,"w":2,"h":4}
+  ]
+}

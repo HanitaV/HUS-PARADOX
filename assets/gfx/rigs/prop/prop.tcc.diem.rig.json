@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "key": "prop/prop.tcc.diem",
+  "note": "Vết chân thành điểm dữ liệu: hạt nhỏ viền tối.",
+  "size": [96,72],
+  "anchor": [48,72],
+  "hitbox": [34,52],
+  "palette": {"a":"c.boss.xs.tone:1","b":"c.boss.xs.tone:2"},
+  "parts": [
+    {"id":"p","pivot":[0,0],"z":0,"shapes":[{"t":"rect","c":"a","x":-2,"y":-4,"w":4,"h":4},{"t":"rect","c":"b","x":-1,"y":-3,"w":2,"h":2}]}
+  ],
+  "anims": {
+    "base": { "ticks":60,"loop":true,"step":60,"size":[8,6],"anchor":[4,6], "keys": [
+      {"t":0,"ease":"step","parts":{}}
+    ] }
+  }
+}

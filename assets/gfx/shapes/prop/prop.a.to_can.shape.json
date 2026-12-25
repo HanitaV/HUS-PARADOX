@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "prop/prop.a.to_can",
+  "note": "Tờ giấy can căng trên khung gỗ chữ A, nét can mảnh, băng dính bốn góc.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"pa":"c.prop.fold:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","r1":"c.prop.a.to_goc:2","gl":"c.prop.ds.lens:0","gd":"c.prop.ds.lens:1","wh":"c.prop.ds.lens:2"},
+  "shapes": [
+    {"t":"line","c":"w0","p":[7,12,3,40],"w":3},
+    {"t":"line","c":"w0","p":[25,12,29,40],"w":3},
+    {"t":"line","c":"w1","p":[6,12,2,40]},
+    {"t":"line","c":"w1","p":[24,12,28,40]},
+    {"t":"rect","c":"w0","x":3,"y":9,"w":26,"h":25},
+    {"t":"rect","c":"w1","x":3,"y":9,"w":26,"h":1},
+    {"t":"rect","c":"gl","x":5,"y":11,"w":22,"h":21},
+    {"t":"rect","c":"wh","x":5,"y":11,"w":22,"h":1},
+    {"t":"line","c":"gd","p":[7,29,12,27,17,22,20,14]},
+    {"t":"line","c":"gd","p":[7,14,7,30,25,30]},
+    {"t":"ellipse","c":"r1","x":21,"y":26,"rx":2.6,"ry":2.6,"line":1},
+    {"t":"rect","c":"pa","x":4,"y":10,"w":4,"h":3},
+    {"t":"rect","c":"pa","x":24,"y":10,"w":4,"h":3},
+    {"t":"rect","c":"pa","x":4,"y":30,"w":4,"h":3},
+    {"t":"rect","c":"pa","x":24,"y":30,"w":4,"h":3}
+  ]
+}

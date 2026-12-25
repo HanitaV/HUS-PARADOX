@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "scenery/misprints",
+  "note": "Chồng bản in hỏng so le, tờ trên lệch màu.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"m1":"c.scene.tone.hamic.a:2","p0":"c.scene.tone.t1.b:2","p1":"c.prop.a.to_goc:0","p2":"c.scene.paper:0","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"rect","c":"p1","x":16,"y":101,"w":29,"h":3},
+    {"t":"rect","c":"p0","x":17,"y":98,"w":29,"h":3},
+    {"t":"rect","c":"p1","x":18,"y":95,"w":29,"h":3},
+    {"t":"rect","c":"p0","x":19,"y":92,"w":29,"h":3},
+    {"t":"rect","c":"p1","x":16,"y":89,"w":29,"h":3},
+    {"t":"rect","c":"p0","x":17,"y":86,"w":29,"h":3},
+    {"t":"rect","c":"p1","x":18,"y":83,"w":29,"h":3},
+    {"t":"rect","c":"p0","x":19,"y":80,"w":29,"h":3},
+    {"t":"rect","c":"p1","x":16,"y":77,"w":29,"h":3},
+    {"t":"poly","c":"p2","p":[19,76,23,71,50,73,46,77]},
+    {"t":"line","c":"rd","p":[28,74,40,75]},
+    {"t":"line","c":"m1","p":[29,73,41,74]},
+    {"t":"poly","c":"p2","p":[46,104,50,99,58,101,55,104]}
+  ]
+}

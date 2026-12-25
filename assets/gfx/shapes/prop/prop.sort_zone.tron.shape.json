@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "prop/prop.sort_zone.tron",
+  "note": "Khay gỗ khoét lõm đúng hình, vành màu.",
+  "render": "strip",
+  "size": [56,40],
+  "anchor": [28,40],
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","wk":"c.scene.t5_wood:1","a":"c.prop.sort.tron:0","d":"c.prop.sort.tron:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":5,"y":6,"w":46,"h":34},
+    {"t":"rect","c":"w1","x":5,"y":6,"w":45,"h":32},
+    {"t":"rect","c":"w2","x":5,"y":6,"w":46,"h":2},
+    {"t":"rect","c":"w2","x":5,"y":6,"w":1,"h":32},
+    {"t":"rect","c":"w0","x":9,"y":10,"w":38,"h":26},
+    {"t":"rect","c":"wk","x":10,"y":11,"w":36,"h":24},
+    {"t":"rect","c":"s2","x":7,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":48,"y":9,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":7,"y":36,"w":1,"h":1},
+    {"t":"rect","c":"s2","x":48,"y":36,"w":1,"h":1},
+    {"t":"ellipse","c":"a","x":28,"y":24,"rx":11.6,"ry":11.6},
+    {"t":"ellipse","c":"ink","x":28,"y":24,"rx":9.8,"ry":9.8},
+    {"t":"ellipse","c":"d","x":28.5,"y":25.5,"rx":7.6,"ry":7.6},
+    {"t":"ellipse","c":"ink","x":28,"y":24,"rx":7,"ry":7}
+  ]
+}

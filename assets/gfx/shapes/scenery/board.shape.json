@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "scenery/board",
+  "note": "Bảng đen khung gỗ, để trống, khay phấn.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p2":"c.scene.paper:0","gr":"c.scene.tone.t1.a:1","gr2":"theme.hamic.accent"},
+  "shapes": [
+    {"t":"rect","c":"w1","x":5,"y":5,"w":54,"h":38},
+    {"t":"rect","c":"w2","x":5,"y":5,"w":54,"h":1},
+    {"t":"rect","c":"gr","x":7,"y":7,"w":50,"h":33},
+    {"t":"rect","c":"gr2","x":12,"y":12,"w":12,"h":1},
+    {"t":"rect","c":"w2","x":5,"y":42,"w":54,"h":3},
+    {"t":"rect","c":"p2","x":40,"y":40,"w":4,"h":1},
+    {"t":"rect","c":"p2","x":46,"y":40,"w":2,"h":1},
+    {"t":"rect","c":"w3","x":18,"y":39,"w":6,"h":3}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "prop/prop.c.cho_doi/wait.idle",
+  "note": "Chỗ chờ trống: ghế băng, viền phấn đứt hình một người ngồi.",
+  "render": "strip",
+  "size": [32,32],
+  "anchor": [16,32],
+  "palette": {"pw":"c.prop.c.cho_doi:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":4,"y":21,"w":24,"h":4},
+    {"t":"rect","c":"w1","x":4,"y":20,"w":24,"h":3},
+    {"t":"rect","c":"w2","x":4,"y":20,"w":24,"h":1},
+    {"t":"rect","c":"w0","x":6,"y":25,"w":3,"h":7},
+    {"t":"rect","c":"w0","x":23,"y":25,"w":3,"h":7},
+    {"t":"rect","c":"w1","x":6,"y":25,"w":1,"h":7},
+    {"t":"rect","c":"w1","x":23,"y":25,"w":1,"h":7},
+    {"t":"repeat","nx":3,"ny":1,"dx":4,"dy":0,"shapes":[{"t":"rect","c":"pw","x":11,"y":5,"w":2,"h":1}]},
+    {"t":"repeat","nx":1,"ny":4,"dx":0,"dy":4,"shapes":[{"t":"rect","c":"pw","x":9,"y":7,"w":1,"h":2}]},
+    {"t":"repeat","nx":1,"ny":4,"dx":0,"dy":4,"shapes":[{"t":"rect","c":"pw","x":22,"y":7,"w":1,"h":2}]}
+  ]
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<!--
+  CÔNG CỤ DEV, không thuộc game và không vào bản build. Chuỗi ở đây cố ý viết thẳng, không qua locales.
+  Mở: npx vite  →  http://localhost:5173/src/audio/demo.html
+-->
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="data:," />
+    <title>Thử nghe âm (dev)</title>
+    <style>
+      body { font: 15px/1.5 system-ui, sans-serif; max-width: 70rem; margin: 0 auto; padding: 1rem 1rem 6rem; }
+      h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+      .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: .4rem; }
+      button { font: inherit; padding: .45rem .7rem; text-align: left; cursor: pointer; }
+      button small { display: block; opacity: .75; }
+      button[aria-pressed='true'] { outline: 3px solid currentColor; }
+      .bar { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: center; }
+      #now { min-height: 1.5em; font-weight: 600; }
+      table { border-collapse: collapse; } td, th { padding: .2rem .7rem; text-align: right; } td:first-child, th:first-child { text-align: left; }
+    </style>
+  </head>
+  <body>
+    <h1>Thử nghe âm (công cụ dev)</h1>
+    <p>Bấm một nút bất kỳ để mở âm thanh. Mọi tiếng đều tổng hợp bằng mã, chưa ai duyệt bằng tai.</p>
+    <div class="bar">
+      <label>Tổng <input id="v-master" type="range" min="0" max="1" step="0.05" value="0.7" /></label>
+      <label>Nhạc <input id="v-music" type="range" min="0" max="1" step="0.05" value="0.6" /></label>
+      <label>Tiếng động <input id="v-sfx" type="range" min="0" max="1" step="0.05" value="1" /></label>
+      <label><input id="mono" type="checkbox" /> Mono</label>
+      <label><input id="soft" type="checkbox" /> Giảm âm chói</label>
+    </div>
+
+    <h2>Đoán tín hiệu (không nhìn)</h2>
+    <p>Bấm “Phát”, rồi chọn tên bạn nghĩ. 24 lượt, mỗi tín hiệu ba lần; bảng dưới ghi cặp nhầm.</p>
+    <div class="bar"><button id="quiz">Phát</button><span id="now" role="status"></span></div>
+    <div class="list" id="answers"></div>
+    <div id="matrix"></div>
+
+    <h2>Tín hiệu nguy hiểm</h2><div class="list" id="signals"></div>
+    <h2>Nhạc</h2>
+    <div class="bar">
+      <label>Vòng lặp <input id="loop" type="number" min="0" max="99" value="0" /></label>
+      <label><input id="tension" type="checkbox" /> Có địch</label>
+      <label><input id="phase" type="checkbox" /> Trùm pha 2</label>
+      <label>Máu <input id="hp" type="range" min="0" max="1" step="0.05" value="1" /></label>
+      <button id="stop">Dừng nhạc</button>
+    </div>
+    <div class="list" id="music"></div>
+    <h2>Trận và giao diện</h2><div class="list" id="patches"></div>
+    <h2>Cảnh truyện</h2><div class="list" id="story"></div>
+
+    <script type="module">
+      import { AudioEngine } from './audio.ts';
+      import { Mixer } from './mixer.ts';
+      import { MUSIC } from './music.ts';
+      import { makeNoises, schedule, secondsOf } from './patch.ts';
+      import { compile, loopSeconds } from './score.ts';
+      import { SFX } from './sounds.ts';
+
+      const subs = Object.assign({}, ...Object.values(import.meta.glob('/locales/vi/subtitles/*.json', { eager: true, import: 'default' })));
+      const $ = (id) => document.getElementById(id);
+      const audio = new AudioEngine();
+      const add = (box, label, note, click) => {
+        const b = document.createElement('button');
+        b.append(label);
+        if (note) { const s = document.createElement('small'); s.textContent = note; b.append(s); }
+        b.addEventListener('click', () => click(b));
+        $(box).append(b);
+        return b;
+      };
+      const signals = Object.keys(SFX.patches).filter((k) => k.startsWith('sig.'));
+      const sub = (k) => subs['sub.sim.' + k.replace('sig.', 'sig_')] ?? '';
+      for (const k of signals) add('signals', k, sub(k), () => audio.play(k));
+      for (const k of Object.keys(SFX.patches)) if (!signals.includes(k)) add('patches', k, sub(k), () => audio.play(k));
+      for (const [cue, material] of Object.entries(SFX.story)) add('story', cue, `${subs[cue.replace('cue.', 'sub.')] ?? ''} · ${material}`, () => audio.play(cue));
+
+      const scenes = Object.keys(MUSIC.scenes).map((id) => add('music', id, Object.entries(MUSIC.themes).filter(([, s]) => s === id).map(([t]) => t).join(', '), () => pick(id)));
+      let current = null;
+      const pick = (id) => {
+        current = id;
+        audio.setMusic(id, Number($('loop').value) || 0);
+        for (const b of scenes) b.setAttribute('aria-pressed', String(b.firstChild.textContent === id));
+      };
+      $('stop').onclick = () => pick(null);
+      $('loop').onchange = () => pick(current);
+      const state = () => audio.setMusicState({ tension: $('tension').checked ? 1 : 0, phase: $('phase').checked ? 2 : 1, hp: Number($('hp').value) });
+      for (const id of ['tension', 'phase', 'hp']) $(id).oninput = state;
+      const volumes = () => audio.setVolumes({ master: +$('v-master').value, music: +$('v-music').value, sfx: +$('v-sfx').value });
+      for (const id of ['v-master', 'v-music', 'v-sfx']) $(id).oninput = volumes;
+      $('mono').onchange = (e) => audio.setMono(e.target.checked);
+      $('soft').onchange = (e) => audio.setSoft(e.target.checked);
+
+      // Phép thử tai: trộn 24 lượt, đếm nhầm.
+      let deck = [];
+      let playing = null;
+      let missed = {};
+      let done = 0;
+      $('quiz').onclick = () => {
+        if (!playing) {
+          if (deck.length === 0) {
+            deck = signals.flatMap((s) => [s, s, s]).sort(() => Math.random() - 0.5);
+            missed = {};
+            done = 0;
+            $('matrix').replaceChildren();
+          }
+          playing = deck.pop();
+        }
+        audio.play(playing);
+        $('now').textContent = `Lượt ${done + 1}/24`;
+      };
+      for (const s of signals) add('answers', s, '', () => {
+        if (!playing) return;
+        const right = playing === s;
+        if (!right) missed[`${playing} → ${s}`] = (missed[`${playing} → ${s}`] ?? 0) + 1;
+        $('now').textContent = right ? 'Đúng' : `Nhầm: đó là ${playing}`;
+        playing = null;
+        if (++done === 24) {
+          const t = document.createElement('table');
+          for (const [k, n] of [['Phát → nghe thành', 'Lần'], ...Object.entries(missed)]) { const r = t.insertRow(); r.insertCell().textContent = k; r.insertCell().textContent = n; }
+          $('matrix').replaceChildren(t);
+        }
+      });
+
+      /** Đo bằng OfflineAudioContext thật của trình duyệt; gọi từ console: await measure() */
+      window.measure = async () => {
+        const RATE = 44100;
+        const peak = (b) => { let m = 0; for (let c = 0; c < b.numberOfChannels; c++) for (const v of b.getChannelData(c)) m = Math.max(m, Math.abs(v)); return m; };
+        const rms = (b) => { const d = b.getChannelData(0); let s = 0; for (const v of d) s += v * v; return Math.sqrt(s / d.length); };
+        const out = { sfx: {}, music: {} };
+        for (const [id, p] of [...Object.entries(SFX.patches), ...Object.entries(SFX.materials)]) {
+          if (p.layers.length === 0) continue;
+          const ctx = new OfflineAudioContext(1, Math.ceil(RATE * (secondsOf(p) + 0.05)), RATE);
+          schedule(ctx, ctx.destination, makeNoises(ctx), p, 0);
+          const b = await ctx.startRendering();
+          out.sfx[id] = { peak: peak(b), rms: rms(b) };
+        }
+        for (const [id, s] of Object.entries(MUSIC.scenes)) {
+          const ctx = new OfflineAudioContext(2, Math.ceil(RATE * loopSeconds(s)), RATE);
+          const mix = new Mixer(ctx);
+          mix.setVolumes({ master: 1, music: 1, sfx: 1 });
+          const noises = makeNoises(ctx);
+          const bus = ctx.createGain();
+          bus.gain.value = s.gain;
+          bus.connect(mix.music);
+          for (const n of compile(s)) schedule(ctx, bus, noises, MUSIC.instruments[s.parts[n.part].inst], n.t, { freq: n.freq, freqTo: n.freqTo, noteDur: n.dur, gain: n.vel * s.parts[n.part].gain });
+          // Chồng thêm tiếng to nhất để thử trần.
+          for (let t = 1; t < 4; t += 0.1) for (const id of ['explode', 'hit_heavy', 'sig.unblockable']) schedule(ctx, mix.sfx, noises, SFX.patches[id], t);
+          const b = await ctx.startRendering();
+          out.music[id] = { peak: peak(b), rms: rms(b) };
+        }
+        return out;
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "prop/obj.tool.tape",
+  "note": "Băng cát-xét, hai lõi quay.",
+  "size": [24,24],
+  "anchor": [12,24],
+  "hitbox": [14,14],
+  "palette": {"sk":"c.scene.metal:1","s0":"c.scene.glass:1","pw":"c.prop.c.cho_doi:2","r1":"c.prop.a.to_goc:2","ink":"ink","s2":"c.scene.metal:2"},
+  "parts": [
+    {"id":"base_0","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"sk","x":-9,"y":-14,"w":18,"h":14},{"t":"rect","c":"s0","x":-9,"y":-14,"w":18,"h":1},{"t":"rect","c":"s0","x":-9,"y":-13,"w":1,"h":12},{"t":"rect","c":"pw","x":-7,"y":-12,"w":14,"h":9},{"t":"rect","c":"r1","x":-7,"y":-12,"w":14,"h":2},{"t":"rect","c":"ink","x":-6,"y":-9,"w":12,"h":5},{"t":"ellipse","c":"s2","x":-3.5,"y":-6.5,"rx":2,"ry":2},{"t":"rect","c":"ink","x":-4,"y":-8,"w":1,"h":3},{"t":"rect","c":"ink","x":-4,"y":-7,"w":1,"h":1},{"t":"ellipse","c":"s2","x":3.5,"y":-6.5,"rx":2,"ry":2},{"t":"rect","c":"ink","x":3,"y":-8,"w":1,"h":3},{"t":"rect","c":"ink","x":3,"y":-7,"w":1,"h":1},{"t":"poly","c":"s0","p":[-5,0,-4,-3,4,-3,5,0]}]},
+    {"id":"base_1","pivot":[0,0],"z":1,"hidden":true,"shapes":[{"t":"rect","c":"sk","x":-9,"y":-14,"w":18,"h":14},{"t":"rect","c":"s0","x":-9,"y":-14,"w":18,"h":1},{"t":"rect","c":"s0","x":-9,"y":-13,"w":1,"h":12},{"t":"rect","c":"pw","x":-7,"y":-12,"w":14,"h":9},{"t":"rect","c":"r1","x":-7,"y":-12,"w":14,"h":2},{"t":"rect","c":"ink","x":-6,"y":-9,"w":12,"h":5},{"t":"ellipse","c":"s2","x":-3.5,"y":-6.5,"rx":2,"ry":2},{"t":"rect","c":"ink","x":-4,"y":-7,"w":1,"h":1},{"t":"rect","c":"ink","x":-5,"y":-7,"w":3,"h":1},{"t":"ellipse","c":"s2","x":3.5,"y":-6.5,"rx":2,"ry":2},{"t":"rect","c":"ink","x":3,"y":-7,"w":1,"h":1},{"t":"rect","c":"ink","x":2,"y":-7,"w":3,"h":1},{"t":"poly","c":"s0","p":[-5,0,-4,-3,4,-3,5,0]}]}
+  ],
+  "anims": {
+    "base": {"ticks":16,"loop":true,"step":8,"keys":[{"t":0,"ease":"step","parts":{"base_0":{"show":true},"base_1":{"show":false}}},{"t":8,"ease":"step","parts":{"base_0":{"show":false},"base_1":{"show":true}}}]}
+  }
+}

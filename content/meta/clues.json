@@ -1,0 +1,660 @@
+{
+  "clues": [
+    {
+      "id": "clue.two_buttons",
+      "titleKey": "clue.two_buttons.title",
+      "hintKey": "clue.two_buttons.hint",
+      "inferredKey": "clue.two_buttons.inferred",
+      "confirmedKey": "clue.two_buttons.confirmed",
+      "evidence": "ev.delete_mismatch",
+      "links": [
+        "clue.tin_0003",
+        "clue.after_0003"
+      ],
+      "gx": 3,
+      "gy": 3,
+      "lost": [
+        {
+          "lostFlag": "a1.trong_ngan",
+          "lostKey": "clue.two_buttons.lost_a1",
+          "how": "locked"
+        }
+      ]
+    },
+    {
+      "id": "clue.tin_0003",
+      "titleKey": "clue.tin_0003.title",
+      "hintKey": "clue.tin_0003.hint",
+      "inferredKey": "clue.tin_0003.inferred",
+      "confirmedKey": "clue.tin_0003.confirmed",
+      "evidence": "ev.msg_from_an",
+      "links": [
+        "clue.after_0003",
+        "clue.hours"
+      ],
+      "gx": 5,
+      "gy": 3,
+      "lost": [
+        {
+          "lostFlag": "a1.trong_ngan",
+          "lostKey": "clue.tin_0003.lost_a1",
+          "how": "locked"
+        },
+        {
+          "lostFlag": "b1.het_pin",
+          "lostKey": "clue.tin_0003.lost_b1",
+          "how": "faded"
+        }
+      ]
+    },
+    {
+      "id": "clue.after_0003",
+      "titleKey": "clue.after_0003.title",
+      "hintKey": "clue.after_0003.hint",
+      "inferredKey": "clue.after_0003.inferred",
+      "confirmedKey": "clue.after_0003.confirmed",
+      "evidence": "ev.ha_left_by_choice",
+      "links": [
+        "clue.two_buttons"
+      ],
+      "gx": 6,
+      "gy": 3,
+      "lost": [
+        {
+          "lostFlag": "a1.trong_ngan",
+          "lostKey": "clue.after_0003.lost_a1",
+          "how": "locked"
+        }
+      ]
+    },
+    {
+      "id": "clue.hours",
+      "titleKey": "clue.hours.title",
+      "hintKey": "clue.hours.hint",
+      "inferredKey": "clue.hours.inferred",
+      "confirmedKey": "clue.hours.confirmed",
+      "evidence": "ev.two_clocks",
+      "links": [
+        "clue.tin_0003"
+      ],
+      "gx": 5,
+      "gy": 4,
+      "lost": [
+        {
+          "lostFlag": "b1.het_pin",
+          "lostKey": "clue.hours.lost_b1",
+          "how": "faded"
+        }
+      ]
+    },
+    {
+      "id": "clue.laugh",
+      "titleKey": "clue.laugh.title",
+      "hintKey": "clue.laugh.hint",
+      "inferredKey": "clue.laugh.inferred",
+      "confirmedKey": "clue.laugh.confirmed",
+      "evidence": "ev.laugh_before_speech",
+      "links": [
+        "clue.cuts"
+      ],
+      "gx": 0,
+      "gy": 4
+    },
+    {
+      "id": "clue.cuts",
+      "titleKey": "clue.cuts.title",
+      "hintKey": "clue.cuts.hint",
+      "inferredKey": "clue.cuts.inferred",
+      "confirmedKey": "clue.cuts.confirmed",
+      "evidence": "ev.cut_is_question",
+      "links": [
+        "clue.blank",
+        "clue.laugh"
+      ],
+      "gx": 1,
+      "gy": 4,
+      "lost": [
+        {
+          "lostFlag": "b2.xoa_minh_oan",
+          "lostKey": "clue.cuts.lost_b2",
+          "how": "erased"
+        }
+      ]
+    },
+    {
+      "id": "clue.blank",
+      "titleKey": "clue.blank.title",
+      "hintKey": "clue.blank.hint",
+      "inferredKey": "clue.blank.inferred",
+      "confirmedKey": "clue.blank.confirmed",
+      "evidence": "ev.blank_line_intent",
+      "links": [
+        "clue.fold"
+      ],
+      "gx": 1,
+      "gy": 5,
+      "lost": [
+        {
+          "lostFlag": "a2.can_chay",
+          "lostKey": "clue.blank.lost_a2",
+          "how": "burnt"
+        }
+      ]
+    },
+    {
+      "id": "clue.fold",
+      "titleKey": "clue.fold.title",
+      "hintKey": "clue.fold.hint",
+      "confirmedKey": "clue.fold.confirmed",
+      "flag": "pro.folded",
+      "links": [
+        "clue.cuts"
+      ],
+      "gx": 2,
+      "gy": 5,
+      "lost": [
+        {
+          "lostFlag": "a2.can_chay",
+          "lostKey": "clue.fold.lost_a2",
+          "how": "burnt"
+        }
+      ]
+    },
+    {
+      "id": "clue.page42",
+      "titleKey": "clue.page42.title",
+      "hintKey": "clue.page42.hint",
+      "confirmedKey": "clue.page42.confirmed",
+      "flag": "pro.ve_42",
+      "gx": 0,
+      "gy": 6
+    },
+    {
+      "id": "clue.drafts",
+      "titleKey": "clue.drafts.title",
+      "hintKey": "clue.drafts.hint",
+      "confirmedKey": "clue.drafts.confirmed",
+      "flag": "pro.side.tra_cho",
+      "gx": 1,
+      "gy": 6
+    },
+    {
+      "id": "clue.split_rights",
+      "titleKey": "clue.split_rights.title",
+      "hintKey": "clue.split_rights.hint",
+      "confirmedKey": "clue.split_rights.confirmed",
+      "flag": "a.tach_so_do",
+      "links": [
+        "clue.ranking"
+      ],
+      "scope": "a",
+      "gx": 3,
+      "gy": 0
+    },
+    {
+      "id": "clue.ranking",
+      "titleKey": "clue.ranking.title",
+      "hintKey": "clue.ranking.hint",
+      "confirmedKey": "clue.ranking.confirmed",
+      "flag": "a.bo_bang",
+      "links": [
+        "clue.same_hand"
+      ],
+      "scope": "a",
+      "gx": 4,
+      "gy": 0
+    },
+    {
+      "id": "clue.same_hand",
+      "titleKey": "clue.same_hand.title",
+      "hintKey": "clue.same_hand.hint",
+      "confirmedKey": "clue.same_hand.confirmed",
+      "flag": "a.thu_doi_y",
+      "links": [
+        "clue.split_rights"
+      ],
+      "scope": "a",
+      "gx": 5,
+      "gy": 0
+    },
+    {
+      "id": "clue.three_hands",
+      "titleKey": "clue.three_hands.title",
+      "hintKey": "clue.three_hands.hint",
+      "confirmedKey": "clue.three_hands.confirmed",
+      "flag": "a.side.ba_to",
+      "links": [
+        "clue.split_rights"
+      ],
+      "scope": "a",
+      "gx": 3,
+      "gy": 1
+    },
+    {
+      "id": "clue.prime_shelf",
+      "titleKey": "clue.prime_shelf.title",
+      "hintKey": "clue.prime_shelf.hint",
+      "confirmedKey": "clue.prime_shelf.confirmed",
+      "flag": "a1.minh_doc",
+      "links": [
+        "clue.hand_map"
+      ],
+      "scope": "a1",
+      "gx": 6,
+      "gy": 0
+    },
+    {
+      "id": "clue.hand_map",
+      "titleKey": "clue.hand_map.title",
+      "hintKey": "clue.hand_map.hint",
+      "confirmedKey": "clue.hand_map.confirmed",
+      "flag": "a1.side.ban_do",
+      "links": [
+        "clue.prime_shelf"
+      ],
+      "scope": "a1",
+      "gx": 7,
+      "gy": 0
+    },
+    {
+      "id": "clue.faint_mark",
+      "titleKey": "clue.faint_mark.title",
+      "hintKey": "clue.faint_mark.hint",
+      "confirmedKey": "clue.faint_mark.confirmed",
+      "flag": "a2.tay_vet",
+      "links": [
+        "clue.scraps"
+      ],
+      "scope": "a2",
+      "gx": 6,
+      "gy": 1
+    },
+    {
+      "id": "clue.scraps",
+      "titleKey": "clue.scraps.title",
+      "hintKey": "clue.scraps.hint",
+      "confirmedKey": "clue.scraps.confirmed",
+      "flag": "a2.side.phong_bi",
+      "links": [
+        "clue.faint_mark"
+      ],
+      "scope": "a2",
+      "gx": 7,
+      "gy": 1
+    },
+    {
+      "id": "clue.khoi_told",
+      "titleKey": "clue.khoi_told.title",
+      "hintKey": "clue.khoi_told.hint",
+      "confirmedKey": "clue.khoi_told.confirmed",
+      "flag": "b.khoi_knows_early",
+      "links": [
+        "clue.find_duy"
+      ],
+      "scope": "b",
+      "gx": 7,
+      "gy": 2
+    },
+    {
+      "id": "clue.find_duy",
+      "titleKey": "clue.find_duy.title",
+      "hintKey": "clue.find_duy.hint",
+      "confirmedKey": "clue.find_duy.confirmed",
+      "flag": "b.side.tim_duy",
+      "links": [
+        "clue.khoi_told"
+      ],
+      "scope": "b",
+      "gx": 8,
+      "gy": 2
+    },
+    {
+      "id": "clue.owned_up",
+      "titleKey": "clue.owned_up.title",
+      "hintKey": "clue.owned_up.hint",
+      "confirmedKey": "clue.owned_up.confirmed",
+      "flag": "b1.tu_nhan",
+      "links": [
+        "clue.road_light"
+      ],
+      "scope": "b1",
+      "gx": 9,
+      "gy": 2
+    },
+    {
+      "id": "clue.road_light",
+      "titleKey": "clue.road_light.title",
+      "hintKey": "clue.road_light.hint",
+      "confirmedKey": "clue.road_light.confirmed",
+      "flag": "b1.side.soi_duong",
+      "links": [
+        "clue.owned_up"
+      ],
+      "scope": "b1",
+      "gx": 10,
+      "gy": 2
+    },
+    {
+      "id": "clue.cable_names",
+      "titleKey": "clue.cable_names.title",
+      "hintKey": "clue.cable_names.hint",
+      "confirmedKey": "clue.cable_names.confirmed",
+      "flag": "b2.egg.the_cap",
+      "links": [
+        "clue.four_wheels"
+      ],
+      "scope": "b2",
+      "gx": 9,
+      "gy": 3
+    },
+    {
+      "id": "clue.four_wheels",
+      "titleKey": "clue.four_wheels.title",
+      "hintKey": "clue.four_wheels.hint",
+      "confirmedKey": "clue.four_wheels.confirmed",
+      "flag": "b2.side.banh_xe",
+      "links": [
+        "clue.cable_names"
+      ],
+      "scope": "b2",
+      "gx": 10,
+      "gy": 3
+    },
+    {
+      "id": "clue.door_1995",
+      "titleKey": "clue.door_1995.title",
+      "hintKey": "clue.door_1995.hint",
+      "confirmedKey": "clue.door_1995.confirmed",
+      "flag": "c.cua_1995",
+      "links": [
+        "clue.margin_marks"
+      ],
+      "scope": "c",
+      "gx": 3,
+      "gy": 6
+    },
+    {
+      "id": "clue.margin_marks",
+      "titleKey": "clue.margin_marks.title",
+      "hintKey": "clue.margin_marks.hint",
+      "confirmedKey": "clue.margin_marks.confirmed",
+      "flag": "c.side.re_cay",
+      "links": [
+        "clue.door_1995"
+      ],
+      "scope": "c",
+      "gx": 4,
+      "gy": 6
+    },
+    {
+      "id": "clue.oil_lamp",
+      "titleKey": "clue.oil_lamp.title",
+      "hintKey": "clue.oil_lamp.hint",
+      "confirmedKey": "clue.oil_lamp.confirmed",
+      "flag": "c.egg.den_dau",
+      "links": [
+        "clue.door_1995"
+      ],
+      "scope": "c",
+      "gx": 5,
+      "gy": 6
+    },
+    {
+      "id": "clue.slow_reader",
+      "titleKey": "clue.slow_reader.title",
+      "hintKey": "clue.slow_reader.hint",
+      "confirmedKey": "clue.slow_reader.confirmed",
+      "flag": "c1.side.giang_cham",
+      "links": [
+        "clue.erased"
+      ],
+      "scope": "c1",
+      "gx": 6,
+      "gy": 6
+    },
+    {
+      "id": "clue.erased",
+      "titleKey": "clue.erased.title",
+      "hintKey": "clue.erased.hint",
+      "confirmedKey": "clue.erased.confirmed",
+      "flag": "c1.tra_nhap",
+      "links": [
+        "clue.slow_reader"
+      ],
+      "scope": "c1",
+      "gx": 7,
+      "gy": 6
+    },
+    {
+      "id": "clue.shift_seat",
+      "titleKey": "clue.shift_seat.title",
+      "hintKey": "clue.shift_seat.hint",
+      "confirmedKey": "clue.shift_seat.confirmed",
+      "flag": "c2.side.giu_cho",
+      "links": [
+        "clue.admin_gone"
+      ],
+      "scope": "c2",
+      "gx": 6,
+      "gy": 7
+    },
+    {
+      "id": "clue.admin_gone",
+      "titleKey": "clue.admin_gone.title",
+      "hintKey": "clue.admin_gone.hint",
+      "confirmedKey": "clue.admin_gone.confirmed",
+      "flag": "c2.roi_quyen",
+      "links": [
+        "clue.shift_seat"
+      ],
+      "scope": "c2",
+      "gx": 7,
+      "gy": 7
+    },
+    {
+      "id": "clue.vach",
+      "titleKey": "clue.vach.title",
+      "hintKey": "clue.vach.hint",
+      "inferredKey": "clue.vach.inferred",
+      "confirmedKey": "clue.vach.confirmed",
+      "evidence": "ev.many_restarts",
+      "links": [
+        "clue.tin_0003",
+        "clue.hours"
+      ],
+      "gx": 4,
+      "gy": 4,
+      "lost": [
+        {
+          "lostFlag": "b1.het_pin",
+          "lostKey": "clue.vach.lost_b1",
+          "how": "faded"
+        }
+      ]
+    },
+    {
+      "id": "clue.last_copy",
+      "titleKey": "clue.last_copy.title",
+      "hintKey": "clue.last_copy.hint",
+      "confirmedKey": "clue.last_copy.confirmed",
+      "flag": "b2.xoa_minh_oan",
+      "links": [
+        "clue.cuts",
+        "clue.laugh"
+      ],
+      "scope": "b2",
+      "gx": 8,
+      "gy": 3
+    },
+    {
+      "id": "clue.handover",
+      "titleKey": "clue.handover.title",
+      "hintKey": "clue.handover.hint",
+      "confirmedKey": "clue.handover.confirmed",
+      "flag": "pro.xem_so_giao",
+      "links": [
+        "clue.vach"
+      ],
+      "gx": 2,
+      "gy": 3
+    },
+    {
+      "id": "clue.filled_in",
+      "titleKey": "clue.filled_in.title",
+      "hintKey": "clue.filled_in.hint",
+      "confirmedKey": "clue.filled_in.confirmed",
+      "flag": "pro.bat_cho_dien",
+      "links": [
+        "clue.handover",
+        "clue.cuts"
+      ],
+      "gx": 2,
+      "gy": 4
+    },
+    {
+      "id": "clue.tape_box",
+      "titleKey": "clue.tape_box.title",
+      "hintKey": "clue.tape_box.hint",
+      "confirmedKey": "clue.tape_box.confirmed",
+      "flag": "b1.nhat_ky_sai",
+      "links": [
+        "clue.two_buttons"
+      ],
+      "scope": "b1",
+      "gx": 9,
+      "gy": 1
+    },
+    {
+      "id": "clue.dead_recorder",
+      "titleKey": "clue.dead_recorder.title",
+      "hintKey": "clue.dead_recorder.hint",
+      "confirmedKey": "clue.dead_recorder.confirmed",
+      "flag": "b1.het_pin",
+      "links": [
+        "clue.vach",
+        "clue.hours"
+      ],
+      "scope": "b1",
+      "gx": 10,
+      "gy": 1
+    },
+    {
+      "id": "clue.extra_seat",
+      "titleKey": "clue.extra_seat.title",
+      "hintKey": "clue.extra_seat.hint",
+      "confirmedKey": "clue.extra_seat.confirmed",
+      "flag": "c.tra_ghe_trong",
+      "scope": "c",
+      "gx": 3,
+      "gy": 7
+    },
+    {
+      "id": "clue.steps_given",
+      "titleKey": "clue.steps_given.title",
+      "hintKey": "clue.steps_given.hint",
+      "confirmedKey": "clue.steps_given.confirmed",
+      "flag": "c1.dat_bac",
+      "scope": "c1",
+      "gx": 8,
+      "gy": 6
+    },
+    {
+      "id": "clue.bank_gone",
+      "titleKey": "clue.bank_gone.title",
+      "hintKey": "clue.bank_gone.hint",
+      "confirmedKey": "clue.bank_gone.confirmed",
+      "flag": "c1.huy_kho_de",
+      "scope": "c1",
+      "gx": 9,
+      "gy": 6
+    },
+    {
+      "id": "clue.signed_out",
+      "titleKey": "clue.signed_out.title",
+      "hintKey": "clue.signed_out.hint",
+      "confirmedKey": "clue.signed_out.confirmed",
+      "flag": "c2.ky_ra_ca",
+      "scope": "c2",
+      "gx": 8,
+      "gy": 7
+    },
+    {
+      "id": "clue.drawer_240",
+      "titleKey": "clue.drawer_240.title",
+      "hintKey": "clue.drawer_240.hint",
+      "confirmedKey": "clue.drawer_240.confirmed",
+      "flag": "a1.trong_ngan",
+      "links": [
+        "clue.prime_shelf",
+        "clue.tin_0003"
+      ],
+      "scope": "a1",
+      "gx": 8,
+      "gy": 0
+    },
+    {
+      "id": "clue.burnt_sheet",
+      "titleKey": "clue.burnt_sheet.title",
+      "hintKey": "clue.burnt_sheet.hint",
+      "confirmedKey": "clue.burnt_sheet.confirmed",
+      "flag": "a2.can_chay",
+      "links": [
+        "clue.faint_mark",
+        "clue.blank"
+      ],
+      "scope": "a2",
+      "gx": 8,
+      "gy": 1
+    },
+    {
+      "id": "clue.blank_column",
+      "titleKey": "clue.blank_column.title",
+      "hintKey": "clue.blank_column.hint",
+      "confirmedKey": "clue.blank_column.confirmed",
+      "flag": "a.side.phieu_huong",
+      "links": [
+        "clue.handover"
+      ],
+      "scope": "a",
+      "gx": 4,
+      "gy": 1
+    },
+    {
+      "id": "clue.bike_hole",
+      "titleKey": "clue.bike_hole.title",
+      "hintKey": "clue.bike_hole.hint",
+      "confirmedKey": "clue.bike_hole.confirmed",
+      "flag": "c.side.cang_xe",
+      "links": [
+        "clue.extra_seat"
+      ],
+      "scope": "c",
+      "gx": 4,
+      "gy": 7
+    },
+    {
+      "id": "clue.struck_line",
+      "titleKey": "clue.struck_line.title",
+      "hintKey": "clue.struck_line.hint",
+      "confirmedKey": "clue.struck_line.confirmed",
+      "flag": "c2.side.ghe_ba",
+      "links": [
+        "clue.signed_out"
+      ],
+      "scope": "c2",
+      "gx": 9,
+      "gy": 7
+    },
+    {
+      "id": "clue.tcc",
+      "titleKey": "clue.tcc.title",
+      "hintKey": "clue.tcc.hint",
+      "inferredKey": "clue.tcc.inferred",
+      "confirmedKey": "clue.tcc.confirmed",
+      "evidence": "ev.common_label",
+      "links": [],
+      "gx": 5,
+      "gy": 7
+    }
+  ]
+}

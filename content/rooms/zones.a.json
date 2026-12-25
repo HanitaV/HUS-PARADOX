@@ -1,0 +1,9 @@
+{
+  "rooms": [
+    {"id":"room.a.zone_luu_tru","titleKey":"zone.a.luu_tru.title","template":"corridor","theme":"archive","objective":{"type":"none"},"outcomes":["exit.trum","door.hanh_lang_kho","door.phong_doc","door.kho_diem","door.san_khau","door.hai_ban","door.ban_doc","door.tung_ban","door.tra_to","door.shop","door.so_muon","door.ngan_tra"],"zone":"zone.a.luu_tru"},
+    {"id":"room.a1.zone_gia_xoay","titleKey":"zone.a1.gia_xoay.title","template":"corridor","theme":"archive","objective":{"type":"none"},"outcomes":["exit.trum","door.gia_ben","door.tam_phong","door.tang_gia","door.gia_xoay","door.shop","door.nhan_sach"],"zone":"zone.a1.gia_xoay"},
+    {"id":"room.a1.zone_kho_song_song","titleKey":"zone.a1.kho_song_song.title","template":"corridor","theme":"cache","objective":{"type":"none"},"outcomes":["exit.trum","door.go_tuong","door.kho_song_song","door.ngan_240","door.o_thua","door.san_sau","door.shop","door.ban_trung"],"zone":"zone.a1.kho_song_song"},
+    {"id":"room.a2.zone_xuong_in","titleKey":"zone.a2.xuong_in.title","template":"corridor","theme":"print1995","objective":{"type":"none"},"outcomes":["exit.trum","door.xuong_kham","door.xuong_in","door.gian_phoi","door.shop","door.khay_chu","door.gac_giay"],"zone":"zone.a2.xuong_in"},
+    {"id":"room.a2.zone_buong_say","titleKey":"zone.a2.buong_say.title","template":"corridor","theme":"print1995","objective":{"type":"none"},"outcomes":["exit.trum","door.buong_say","door.muc_tren_tay","door.phong_bi","door.dong_bia","door.shop"],"zone":"zone.a2.buong_say"}
+  ]
+}

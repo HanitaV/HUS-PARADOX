@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "key": "prop/obj.tool.staple",
+  "note": "Ghim bấm hình chữ U úp.",
+  "render": "strip",
+  "size": [16,16],
+  "anchor": [8,16],
+  "palette": {"s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1"},
+  "shapes": [
+    {"t":"rect","c":"s0","x":4,"y":10,"w":8,"h":2},
+    {"t":"rect","c":"s2","x":4,"y":10,"w":8,"h":1},
+    {"t":"rect","c":"s1","x":4,"y":11,"w":2,"h":5},
+    {"t":"rect","c":"s0","x":10,"y":11,"w":2,"h":5}
+  ]
+}

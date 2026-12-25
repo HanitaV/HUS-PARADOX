@@ -1,0 +1,459 @@
+{
+  "rooms": [
+    {
+      "id": "room.c1.xs_dem_nguoi",
+      "titleKey": "room.c1.xs_dem_nguoi.title",
+      "template": "arena",
+      "theme": "xs",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.xs",
+        "tier": "skirmish",
+        "protect": {
+          "propId": "prop.bang_cau",
+          "labelKey": "obj.c1.xs_dem_nguoi",
+          "hp": 300
+        }
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.mau_lap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c1.hanh_lang_co",
+      "titleKey": "room.c1.hanh_lang_co.title",
+      "template": "corridor",
+      "theme": "t1",
+      "screens": 5,
+      "objective": {
+        "type": "reach"
+      },
+      "waves": [
+        {
+          "at": {
+            "second": 8
+          },
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 2,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true,
+      "companions": "any"
+    },
+    {
+      "id": "room.c1.giay_nhap",
+      "titleKey": "room.c1.giay_nhap.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 2,
+      "objective": {
+        "type": "sort",
+        "pairs": 3,
+        "labelKey": "obj.c1.giay_nhap"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 3,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.hang_phu",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c1.ds_mot_cach",
+      "titleKey": "room.c1.ds_mot_cach.title",
+      "template": "arena",
+      "theme": "ds",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.ds",
+        "tier": "skirmish",
+        "protect": {
+          "propId": "prop.to_nhap",
+          "labelKey": "obj.c1.ds_mot_cach",
+          "hp": 260
+        }
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.hang_phu",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c1.khong_nhay_thay",
+      "titleKey": "room.c1.khong_nhay_thay.title",
+      "template": "vertical",
+      "theme": "gt",
+      "screens": 3,
+      "objective": {
+        "type": "hold",
+        "zones": 4,
+        "seconds": 7,
+        "labelKey": "obj.c1.khong_nhay_thay"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.vi_phan",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 24
+          },
+          "enemies": [
+            {
+              "defId": "mini.tiep_tuyen",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        }
+      ],
+      "noKillWin": true
+    },
+    {
+      "id": "room.c1.gt_cuoi",
+      "titleKey": "room.c1.gt_cuoi.title",
+      "template": "bridge",
+      "theme": "gt",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.gt",
+        "tier": "final",
+        "gimmick": "g.c1.limit_bridge"
+      }
+    },
+    {
+      "id": "room.c1.thao_bang",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "oc_hai",
+          "at": 0.3,
+          "holdSeconds": 1.2,
+          "promptKey": "ix.c1.thao_bang.oc_hai"
+        },
+        {
+          "id": "oc_ba",
+          "at": 0.55,
+          "holdSeconds": 1.2,
+          "promptKey": "ix.c1.thao_bang.oc_ba"
+        },
+        {
+          "id": "oc_bon",
+          "at": 0.8,
+          "holdSeconds": 1.6,
+          "promptKey": "ix.c1.thao_bang.oc_bon"
+        }
+      ],
+      "titleKey": "room.c1.thao_bang.title"
+    },
+    {
+      "id": "room.c1.giu_dong",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 2,
+        "seconds": 8,
+        "labelKey": "obj.c1.giu_dong"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "titleKey": "room.c1.giu_dong.title"
+    },
+    {
+      "id": "room.c1.cau_thang",
+      "template": "hall",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "dau",
+          "at": 0.14,
+          "outcome": "look.dau",
+          "promptKey": "ix.c1.cau_thang.dau"
+        },
+        {
+          "id": "ghe",
+          "at": 0.36,
+          "outcome": "look.ghe",
+          "promptKey": "ix.c1.cau_thang.ghe"
+        },
+        {
+          "id": "may",
+          "at": 0.86,
+          "outcome": "may",
+          "promptKey": "ix.c1.cau_thang.may"
+        }
+      ],
+      "titleKey": "room.c1.cau_thang.title",
+      "outcomes": [
+        "look.dau",
+        "look.ghe",
+        "may"
+      ]
+    },
+    {
+      "id": "room.c1.tuan_sau",
+      "template": "hub",
+      "theme": "hamic",
+      "screens": 1,
+      "objective": {
+        "type": "none"
+      },
+      "companions": "none",
+      "noKillWin": true,
+      "interacts": [
+        {
+          "id": "tu",
+          "at": 0.12,
+          "outcome": "look.tu",
+          "promptKey": "ix.c1.tuan_sau.tu"
+        },
+        {
+          "id": "so",
+          "at": 0.32,
+          "outcome": "look.so",
+          "promptKey": "ix.c1.tuan_sau.so"
+        },
+        {
+          "id": "vo",
+          "at": 0.52,
+          "outcome": "look.vo",
+          "promptKey": "ix.c1.tuan_sau.vo"
+        },
+        {
+          "id": "ghim",
+          "at": 0.72,
+          "outcome": "look.ghim",
+          "promptKey": "ix.c1.tuan_sau.ghim"
+        },
+        {
+          "id": "mo_cua",
+          "at": 0.92,
+          "outcome": "mo_cua",
+          "promptKey": "ix.c1.tuan_sau.mo_cua"
+        }
+      ],
+      "titleKey": "room.c1.tuan_sau.title",
+      "outcomes": [
+        "look.tu",
+        "look.so",
+        "look.vo",
+        "look.ghim",
+        "mo_cua"
+      ]
+    },
+    {
+      "id": "room.c1.phan_le",
+      "titleKey": "room.c1.phan_le.title",
+      "template": "arena",
+      "theme": "t1",
+      "objective": {
+        "type": "defeat"
+      },
+      "rival": { "fighterId": "huan", "hp": 1250, "concede": 5 },
+      "outcomes": ["concede"]
+    },
+    {
+      "id": "room.c1.che_ban",
+      "titleKey": "room.c1.che_ban.title",
+      "template": "hall",
+      "theme": "farewell1995",
+      "screens": 1,
+      "objective": {
+        "type": "hold",
+        "zones": 1,
+        "seconds": 14,
+        "labelKey": "obj.c1.che_ban"
+      },
+      "noKillWin": true,
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.tia_quet",
+              "count": 1,
+              "side": "air"
+            }
+          ]
+        },
+        {
+          "at": {
+            "second": 6
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c1.so_lung",
+      "titleKey": "room.c1.so_lung.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 20
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.gian_doan",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c1.so_lung_2",
+      "titleKey": "room.c1.so_lung_2.title",
+      "template": "hall",
+      "theme": "class1993",
+      "screens": 1,
+      "companions": "none",
+      "noKillWin": true,
+      "objective": {
+        "type": "survive",
+        "seconds": 16
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.gian_doan",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room.c1.tcc_1",
+      "titleKey": "room.c1.tcc_1.title",
+      "template": "arena",
+      "theme": "gt",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.tcc",
+        "tier": "summit",
+        "phases": [
+          "dx",
+          "gd"
+        ]
+      }
+    },
+    {
+      "id": "room.c1.tcc_2",
+      "titleKey": "room.c1.tcc_2.title",
+      "template": "arena",
+      "theme": "gt",
+      "objective": {
+        "type": "boss"
+      },
+      "boss": {
+        "bossId": "boss.tcc",
+        "tier": "summit",
+        "phases": [
+          "xg",
+          "hoi"
+        ],
+        "echo": "dx"
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "key": "prop/prop.nhot.manh_gt",
+ "note": "Mảnh đáp số: giấy can, hai mép trên dưới lượn cùng một đường cong, bóng xanh bên dưới. fly: nghiêng; right: khớp; wrong: gãy đôi.",
+ "size": [
+  64,
+  56
+ ],
+ "anchor": [
+  32,
+  28
+ ],
+ "hitbox": [
+  26,
+  16
+ ],
+ "palette": {
+  "p": "paper",
+  "d": "c.bg.gt.tile:1",
+  "s": "c.bg.gt.tile:2",
+  "ok": "c.boss.gt.tone:2"
+ },
+ "anims": {
+  "base": {
+   "ticks": 60,
+   "loop": true,
+   "step": 30,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {}
+    }
+   ]
+  },
+  "held": {
+   "ticks": 60,
+   "loop": true,
+   "step": 30,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {}
+    }
+   ]
+  },
+  "fly": {
+   "ticks": 18,
+   "step": 3,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {
+      "face": {
+       "r": 0
+      },
+      "shade": {
+       "r": 0
+      }
+     }
+    },
+    {
+     "t": 18,
+     "parts": {
+      "face": {
+       "r": 90
+      },
+      "shade": {
+       "r": 90
+      }
+     }
+    }
+   ]
+  },
+  "right": {
+   "ticks": 40,
+   "step": 4,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {
+      "lock": {
+       "show": true
+      },
+      "face": {
+       "show": false
+      }
+     }
+    }
+   ]
+  },
+  "wrong": {
+   "ticks": 40,
+   "step": 4,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {
+      "face": {
+       "show": false
+      },
+      "shade": {
+       "show": false
+      },
+      "half_l": {
+       "show": true,
+       "x": 0,
+       "y": 0,
+       "r": 0
+      },
+      "half_r": {
+       "show": true,
+       "x": 0,
+       "y": 0,
+       "r": 0
+      }
+     }
+    },
+    {
+     "t": 12,
+     "parts": {
+      "half_l": {
+       "x": -5,
+       "y": -4,
+       "r": -14
+      },
+      "half_r": {
+       "x": 5,
+       "y": -4,
+       "r": 14
+      }
+     }
+    },
+    {
+     "t": 40,
+     "parts": {
+      "half_l": {
+       "x": -9,
+       "y": 14,
+       "r": -40
+      },
+      "half_r": {
+       "x": 9,
+       "y": 14,
+       "r": 40
+      }
+     }
+    }
+   ]
+  }
+ },
+ "parts": [
+    {"id":"shade","pivot":[0,2],"z":0,"shapes":[{"t":"poly","c":"d","p":[-20,-8,-14,-11,-6,-12,2,-11,10,-8,20,-8,20,6,14,9,6,11,-2,11,-10,8,-20,8]}]},
+    {"id":"face","pivot":[0,0],"z":1,"shapes":[{"t":"poly","c":"p","p":[-20,-8,-14,-11,-6,-12,2,-11,10,-8,20,-8,20,6,14,9,6,11,-2,11,-10,8,-20,8]},{"t":"rect","c":"s","x":-17,"y":6,"w":34,"h":2}]},
+    {"id":"lock","pivot":[0,0],"z":2,"hidden":true,"shapes":[{"t":"poly","c":"ok","p":[-20,-8,-14,-11,-6,-12,2,-11,10,-8,20,-8,20,6,14,9,6,11,-2,11,-10,8,-20,8]},{"t":"rect","c":"p","x":-13,"y":-6,"w":26,"h":12}]},
+    {"id":"half_l","pivot":[-6,0],"z":2,"hidden":true,"shapes":[{"t":"poly","c":"p","p":[-11,-8,5,-8,1,-2,6,2,2,8,-11,8]},{"t":"rect","c":"d","x":-11,"y":7,"w":13,"h":2}]},
+    {"id":"half_r","pivot":[6,0],"z":2,"hidden":true,"shapes":[{"t":"poly","c":"p","p":[11,-8,0,-8,-4,-2,1,2,-3,8,11,8]},{"t":"rect","c":"d","x":-3,"y":7,"w":14,"h":2}]}
+ ]
+}

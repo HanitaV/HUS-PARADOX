@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "key": "bg/hamic/near",
+  "note": "Xà trần; có theme thêm cành lá hoặc một bóng đèn ở mép.",
+  "render": "layer",
+  "size": [480,270],
+  "parallax": 0.6,
+  "palette": {"b":"c.bg.bark:0","bd":"c.bg.bark:2"},
+  "shapes": [
+    {"t":"rect","c":"b","x":0,"y":0,"w":480,"h":7},
+    {"t":"rect","c":"bd","x":0,"y":7,"w":480,"h":3}
+  ]
+}

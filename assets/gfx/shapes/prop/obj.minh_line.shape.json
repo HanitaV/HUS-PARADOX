@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "key": "prop/obj.minh_line",
+  "note": "Véctơ của Minh: thân thước có vạch chia, đầu mũi tên lớn.",
+  "render": "strip",
+  "size": [40,24],
+  "anchor": [20,24],
+  "palette": {"pw":"c.prop.c.cho_doi:2","b2":"c.scene.paper:2","b1":"c.minh:0","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"rect","c":"b0","x":5,"y":15,"w":21,"h":5},
+    {"t":"rect","c":"b1","x":5,"y":15,"w":21,"h":3},
+    {"t":"rect","c":"b2","x":5,"y":15,"w":21,"h":1},
+    {"t":"repeat","nx":5,"ny":1,"dx":4,"dy":0,"shapes":[{"t":"rect","c":"pw","x":7,"y":13,"w":1,"h":8}]},
+    {"t":"poly","c":"b0","p":[25,10,36,17,25,24]},
+    {"t":"poly","c":"b1","p":[25,10,35,17,25,19]},
+    {"t":"line","c":"pw","p":[25,11,33,16]}
+  ]
+}

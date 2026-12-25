@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "prop/prop.cau_chi",
+  "note": "Cầu chì ống thủy tinh, sợi dây mảnh, hai mũ sắt.",
+  "render": "strip",
+  "size": [44,28],
+  "anchor": [22,20],
+  "flip": false,
+  "outline": true,
+  "palette": {"s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","w0":"c.prop.a1.nua_muc_luc:1","gl":"c.prop.ds.lens:0","gd":"c.prop.ds.lens:1","wh":"c.prop.ds.lens:2"},
+  "shapes": [
+    {"t":"rect","c":"gd","x":14,"y":10,"w":16,"h":9},
+    {"t":"rect","c":"gl","x":14,"y":10,"w":16,"h":7},
+    {"t":"rect","c":"wh","x":15,"y":11,"w":14,"h":1},
+    {"t":"line","c":"w0","p":[14,14,19,13,24,16,30,14]},
+    {"t":"rect","c":"s0","x":8,"y":8,"w":7,"h":12},
+    {"t":"rect","c":"s1","x":8,"y":8,"w":7,"h":9},
+    {"t":"rect","c":"s2","x":8,"y":9,"w":7,"h":2},
+    {"t":"rect","c":"sk","x":14,"y":8,"w":1,"h":12},
+    {"t":"rect","c":"s0","x":29,"y":8,"w":7,"h":12},
+    {"t":"rect","c":"s1","x":29,"y":8,"w":7,"h":9},
+    {"t":"rect","c":"s2","x":29,"y":9,"w":7,"h":2},
+    {"t":"rect","c":"sk","x":29,"y":8,"w":1,"h":12}
+  ]
+}

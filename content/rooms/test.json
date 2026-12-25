@@ -1,0 +1,16 @@
+{ "rooms": [
+  { "id": "room.test.defeat", "titleKey": "room.test.defeat.title", "template": "corridor", "theme": "t1", "screens": 2, "objective": { "type": "defeat" }, "testOnly": true,
+    "waves": [ { "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 2, "side": "right" }] }, { "at": { "afterWave": 0 }, "enemies": [{ "defId": "enemy.vi_phan", "count": 1, "side": "air" }, { "defId": "enemy.tia_quet", "count": 1, "side": "right" }] } ] },
+  { "id": "room.test.carry", "titleKey": "room.test.carry.title", "template": "corridor", "theme": "hamic", "screens": 3, "objective": { "type": "carry" }, "testOnly": true,
+    "carry": { "propId": "prop.bo_luu_dien", "labelKey": "room.test.carry.item", "at": 0.1 }, "outcomes": ["plug.A", "plug.B", "plug.C"],
+    "interacts": [
+      { "id": "ix.test.plug_a", "at": 0.35, "promptKey": "room.test.carry.plug_a", "outcome": "plug.A", "requiresCarry": true, "holdSeconds": 1.2, "previewKeys": ["room.test.carry.preview_a"] },
+      { "id": "ix.test.plug_b", "at": 0.65, "promptKey": "room.test.carry.plug_b", "outcome": "plug.B", "requiresCarry": true, "holdSeconds": 1.2, "previewKeys": ["room.test.carry.preview_b"] },
+      { "id": "ix.test.plug_c", "at": 0.93, "promptKey": "room.test.carry.plug_c", "outcome": "plug.C", "requiresCarry": true, "holdSeconds": 1.2, "previewKeys": ["room.test.carry.preview_c"] } ] },
+  { "id": "room.test.reach", "titleKey": "room.test.reach.title", "template": "bridge", "theme": "gt", "screens": 2, "objective": { "type": "reach" }, "noKillWin": true, "testOnly": true },
+  { "id": "room.test.climb", "titleKey": "room.test.climb.title", "template": "vertical", "theme": "signal", "screens": 2, "objective": { "type": "reach" }, "noKillWin": true, "testOnly": true },
+  { "id": "room.test.survive", "titleKey": "room.test.survive.title", "template": "hall", "theme": "xs", "objective": { "type": "survive", "seconds": 8 }, "testOnly": true,
+    "waves": [{ "at": "start", "enemies": [{ "defId": "enemy.ban_nhap", "count": 2, "side": "both" }] }] },
+  { "id": "room.test.hub", "titleKey": "room.test.hub.title", "template": "hub", "theme": "hamic", "objective": { "type": "none" }, "companions": "none", "testOnly": true,
+    "interacts": [{ "id": "ix.test.door", "at": 0.8, "promptKey": "room.test.hub.door", "outcome": "win" }] }
+] }

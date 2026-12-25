@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "scenery/door_open",
+  "note": "Cửa hé: một cánh mở vào trong, vệt sáng ở mép sàn.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","g0":"c.scene.pane:0","g1":"c.scene.pane:1","br":"theme.t1.accent"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":14,"y":39,"w":36,"h":65},
+    {"t":"rect","c":"w2","x":14,"y":39,"w":36,"h":2},
+    {"t":"rect","c":"g0","x":18,"y":43,"w":28,"h":61},
+    {"t":"poly","c":"g1","p":[34,43,46,43,46,104,30,104]},
+    {"t":"poly","c":"w1","p":[18,43,29,50,29,104,18,104]},
+    {"t":"poly","c":"w0","p":[20,51,27,56,27,74,20,72]},
+    {"t":"poly","c":"w0","p":[20,78,27,79,27,99,20,100]},
+    {"t":"rect","c":"br","x":27,"y":75,"w":2,"h":4},
+    {"t":"rect","c":"w3","x":30,"y":102,"w":16,"h":2}
+  ]
+}

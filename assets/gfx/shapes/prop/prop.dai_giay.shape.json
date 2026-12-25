@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "key": "prop/prop.dai_giay",
+  "note": "Cuộn băng giấy máy, đầu dải tuột ra uốn sóng, hàng lỗ xỏ chạy dọc mép.",
+  "render": "strip",
+  "size": [48,36],
+  "anchor": [24,28],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","b0":"c.minh:1"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[16,24,29,24,34,17,40,15,40,22,35,23,31,29,16,29]},
+    {"t":"poly","c":"pa","p":[16,23,28,23,33,16,40,14,40,20,35,21,30,27,16,27]},
+    {"t":"line","c":"pw","p":[28,23,33,16,39,14]},
+    {"t":"ellipse","c":"pd","x":16,"y":18,"rx":8,"ry":8},
+    {"t":"ellipse","c":"pa","x":15.5,"y":17.5,"rx":7,"ry":7},
+    {"t":"ellipse","c":"pk","x":16,"y":18,"rx":5,"ry":5,"line":1},
+    {"t":"ellipse","c":"pd","x":16,"y":18,"rx":3.5,"ry":3.5},
+    {"t":"ellipse","c":"ink","x":16,"y":18,"rx":2,"ry":2},
+    {"t":"line","c":"pw","p":[11,14,14,11,17,10]},
+    {"t":"rect","c":"b0","x":21,"y":25,"w":1,"h":2},
+    {"t":"rect","c":"b0","x":25,"y":25,"w":1,"h":2},
+    {"t":"rect","c":"b0","x":29,"y":23,"w":1,"h":2},
+    {"t":"rect","c":"b0","x":33,"y":19,"w":1,"h":2},
+    {"t":"rect","c":"b0","x":37,"y":17,"w":1,"h":2}
+  ]
+}

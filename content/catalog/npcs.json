@@ -1,0 +1,176 @@
+{
+  "_note": "Chỉ mục trích từ content/story, content/combat, content/characters. Sim và app không đọc tệp này. Dữ liệu gốc đổi thì trích lại.",
+  "npcs": [
+    {
+      "speakerId": "ha",
+      "nameKey": "name.ha",
+      "school": "HUS",
+      "firstNode": "pro.mic.05",
+      "lineCount": 28,
+      "scopes": ["pro", "a2", "b", "b1", "b2", "c1", "c2"],
+      "missions": ["M-PRO-01", "M-A2-06", "M-A2-07", "M-B-07", "M-B1-03", "M-B1-06", "M-B2-02", "M-B2-05", "M-B2-06", "M-C1-02", "M-C2-02"]
+    },
+    {
+      "speakerId": "minh",
+      "nameKey": "name.minh",
+      "school": "HUS",
+      "firstNode": "a1.so.08",
+      "lineCount": 2,
+      "scopes": ["a1"],
+      "missions": ["M-A1-03"]
+    },
+    {
+      "speakerId": "vy",
+      "nameKey": "name.vy",
+      "school": "HUS",
+      "firstNode": "c.vach.03",
+      "lineCount": 4,
+      "scopes": ["c"],
+      "missions": ["M-C-03", "M-C-06"]
+    },
+    {
+      "speakerId": "duong",
+      "nameKey": "name.duong",
+      "school": "HUS",
+      "firstNode": "a1.tuong.08",
+      "lineCount": 6,
+      "scopes": ["a1"],
+      "missions": ["M-A1-06", "M-A1-09"]
+    },
+    {
+      "speakerId": "lam",
+      "nameKey": "name.lam",
+      "school": "HUS",
+      "firstNode": "a2.vun.10",
+      "lineCount": 6,
+      "scopes": ["a2", "b2"],
+      "missions": ["M-A2-03", "M-A2-04", "M-B2-02"]
+    },
+    {
+      "speakerId": "phong",
+      "nameKey": "name.phong",
+      "school": "HUS",
+      "firstNode": "b1.gian.06",
+      "lineCount": 6,
+      "scopes": ["b1"],
+      "missions": ["M-B1-02"]
+    },
+    {
+      "speakerId": "thu",
+      "nameKey": "name.thu",
+      "school": "USSH",
+      "firstNode": "pro.thu.05",
+      "lineCount": 149,
+      "scopes": ["pro", "a", "a1", "a2", "b", "b1", "b2", "c", "c1", "c2"],
+      "missions": ["M-PRO-05", "M-PRO-07", "M-PRO-08", "M-PRO-09", "M-A-01", "M-A-02", "M-A-03", "M-A-04", "M-A-05", "M-A1-01", "M-A1-03", "M-A1-04", "M-A1-05", "M-A1-06", "M-A1-07", "M-A1-08", "M-A2-01", "M-A2-06", "M-A2-07", "M-B-01", "M-C-03"]
+    },
+    {
+      "speakerId": "kien",
+      "nameKey": "name.kien",
+      "school": "UET",
+      "firstNode": "pro.chat.04",
+      "lineCount": 103,
+      "scopes": ["pro", "a", "b", "b1", "b2", "c", "c2"],
+      "missions": ["M-PRO-01", "M-PRO-09", "M-A-01", "M-B-01", "M-B-02", "M-B-04", "M-B-05", "M-B-06", "M-B-07", "M-B-08", "M-B1-01", "M-B1-02", "M-B1-03", "M-B1-04", "M-B1-05", "M-B1-06", "M-B2-01", "M-B2-02", "M-B2-03", "M-B2-04", "M-B2-05", "M-B2-06", "M-B2-07", "M-B2-08", "M-C-03", "M-C2-04"]
+    },
+    {
+      "speakerId": "ngu",
+      "nameKey": "name.ngu",
+      "school": "ULIS",
+      "firstNode": "b.phude.06",
+      "lineCount": 35,
+      "scopes": ["b", "b1", "b2"],
+      "missions": ["M-B-03", "M-B-07", "M-B1-03", "M-B1-04", "M-B2-04", "M-B2-06"]
+    },
+    {
+      "speakerId": "tin",
+      "nameKey": "name.tin",
+      "school": "UEB",
+      "firstNode": "a.diem.07",
+      "lineCount": 33,
+      "scopes": ["a", "a1", "a2"],
+      "missions": ["M-A-04", "M-A-05", "M-A-06", "M-A1-02", "M-A1-04", "M-A1-05", "M-A1-06", "M-A1-07", "M-A1-08", "M-A2-03"]
+    },
+    {
+      "speakerId": "yen",
+      "nameKey": "name.yen",
+      "school": "UEd",
+      "firstNode": "pro.cau.15",
+      "lineCount": 61,
+      "scopes": ["pro", "b", "c", "c1", "c2"],
+      "missions": ["M-PRO-09", "M-B-06", "M-C-01", "M-C-02", "M-C-03", "M-C-04", "M-C-05", "M-C1-01", "M-C1-02", "M-C1-03", "M-C1-04", "M-C1-05", "M-C1-06", "M-C2-01", "M-C2-02", "M-C2-03", "M-C2-04", "M-C2-05", "M-C2-06"]
+    },
+    {
+      "speakerId": "duy",
+      "nameKey": "name.duy",
+      "school": "UMP",
+      "firstNode": "b.tho.09",
+      "lineCount": 30,
+      "scopes": ["b", "b1", "c2"],
+      "missions": ["M-B-02", "M-B-03", "M-B-07", "M-B-09", "M-B1-03", "M-C2-02"]
+    },
+    {
+      "speakerId": "mai",
+      "nameKey": "name.mai",
+      "school": "VJU",
+      "firstNode": "c.banve.14",
+      "lineCount": 34,
+      "scopes": ["c", "c1", "c2"],
+      "missions": ["M-C-03", "M-C-05", "M-C-06", "M-C1-01", "M-C1-02", "M-C1-05", "M-C2-01", "M-C2-02", "M-C2-05", "M-C2-06"]
+    },
+    {
+      "speakerId": "chi",
+      "nameKey": "name.chi",
+      "school": "UL",
+      "firstNode": "a.ky.09",
+      "lineCount": 30,
+      "scopes": ["a", "a1", "a2"],
+      "missions": ["M-A-04", "M-A-05", "M-A1-01", "M-A2-01", "M-A2-03", "M-A2-05", "M-A2-06", "M-A2-08"]
+    },
+    {
+      "speakerId": "nhi",
+      "nameKey": "name.nhi",
+      "school": "VNU-IS",
+      "firstNode": "b.cungma.06",
+      "lineCount": 8,
+      "scopes": ["b", "b1"],
+      "missions": ["M-B-05", "M-B1-06"]
+    },
+    {
+      "speakerId": "khoi",
+      "nameKey": "name.khoi",
+      "school": "HSB",
+      "firstNode": "pro.chat.03",
+      "lineCount": 54,
+      "scopes": ["pro", "b", "b1", "b2", "c1"],
+      "missions": ["M-PRO-01", "M-PRO-08", "M-PRO-09", "M-B-06", "M-B-07", "M-B1-01", "M-B1-03", "M-B1-05", "M-B1-06", "M-B1-07", "M-B2-01", "M-B2-05", "M-C1-06"]
+    },
+    {
+      "speakerId": "moc",
+      "nameKey": "name.moc",
+      "school": "SIS",
+      "firstNode": "a.mau.11",
+      "lineCount": 28,
+      "scopes": ["a", "a1", "a2"],
+      "missions": ["M-A-05", "M-A1-04", "M-A1-06", "M-A1-07", "M-A2-01", "M-A2-02", "M-A2-03", "M-A2-05", "M-A2-06", "M-A2-08"]
+    },
+    {
+      "speakerId": "loc",
+      "nameKey": "name.loc",
+      "school": "ĐHTH",
+      "firstNode": "pro.lop.04",
+      "lineCount": 29,
+      "scopes": ["pro", "a", "a2", "c", "c1"],
+      "missions": ["M-PRO-06", "M-A-03", "M-A2-02", "M-C-02", "M-C1-03"]
+    },
+    {
+      "speakerId": "mien",
+      "nameKey": "name.mien",
+      "school": "ĐHTH",
+      "firstNode": "pro.lop.13",
+      "lineCount": 22,
+      "scopes": ["pro", "a", "a2", "c", "c1"],
+      "missions": ["M-PRO-06", "M-A-03", "M-A2-02", "M-C-02", "M-C1-03"]
+    }
+  ]
+}

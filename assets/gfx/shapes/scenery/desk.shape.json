@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "scenery/desk",
+  "note": "Bàn học có ngăn, một tờ giấy trống.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0","p2":"c.scene.paper:0","br":"theme.t1.accent"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":12,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w0","x":49,"y":89,"w":3,"h":15},
+    {"t":"rect","c":"w1","x":12,"y":89,"w":40,"h":3},
+    {"t":"rect","c":"w2","x":9,"y":86,"w":46,"h":3},
+    {"t":"rect","c":"w3","x":9,"y":86,"w":46,"h":1},
+    {"t":"rect","c":"w1","x":34,"y":89,"w":17,"h":7},
+    {"t":"rect","c":"br","x":41,"y":92,"w":3,"h":1},
+    {"t":"poly","c":"p2","p":[20,85,23,82,36,82,34,85]}
+  ]
+}

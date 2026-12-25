@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "key": "bg/signal/near",
+  "note": "Xà trần; có theme thêm cành lá hoặc một bóng đèn ở mép.",
+  "render": "layer",
+  "size": [480,270],
+  "parallax": 0.6,
+  "palette": {"o":"c.bg.signal.obj:0","od":"c.bg.signal.obj:2"},
+  "shapes": [
+    {"t":"rect","c":"o","x":0,"y":0,"w":480,"h":7},
+    {"t":"rect","c":"od","x":0,"y":7,"w":480,"h":3}
+  ]
+}

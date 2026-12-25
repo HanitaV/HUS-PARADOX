@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "key": "scenery/pinboard",
+  "note": "Bảng ghim với giấy trống ghim lệch.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","p0":"c.scene.tone.t1.b:2","p1":"c.prop.a.to_goc:0","p2":"c.scene.paper:0","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":7,"y":5,"w":50,"h":38},
+    {"t":"rect","c":"w1","x":9,"y":7,"w":46,"h":34},
+    {"t":"rect","c":"w0","x":13,"y":11,"w":11,"h":14},
+    {"t":"rect","c":"p1","x":12,"y":10,"w":11,"h":14},
+    {"t":"rect","c":"rd","x":17,"y":10,"w":2,"h":2},
+    {"t":"rect","c":"w0","x":27,"y":10,"w":13,"h":9},
+    {"t":"rect","c":"p2","x":26,"y":9,"w":13,"h":9},
+    {"t":"rect","c":"rd","x":32,"y":9,"w":2,"h":2},
+    {"t":"rect","c":"w0","x":43,"y":12,"w":10,"h":13},
+    {"t":"rect","c":"p0","x":42,"y":11,"w":10,"h":13},
+    {"t":"rect","c":"rd","x":47,"y":11,"w":2,"h":2},
+    {"t":"rect","c":"w0","x":16,"y":28,"w":13,"h":10},
+    {"t":"rect","c":"p2","x":15,"y":27,"w":13,"h":10},
+    {"t":"rect","c":"rd","x":21,"y":27,"w":2,"h":2},
+    {"t":"rect","c":"w0","x":33,"y":23,"w":9,"h":14},
+    {"t":"rect","c":"p1","x":32,"y":22,"w":9,"h":14},
+    {"t":"rect","c":"rd","x":36,"y":22,"w":2,"h":2},
+    {"t":"rect","c":"w0","x":45,"y":28,"w":8,"h":9},
+    {"t":"rect","c":"p0","x":44,"y":27,"w":8,"h":9},
+    {"t":"rect","c":"rd","x":48,"y":27,"w":2,"h":2}
+  ]
+}

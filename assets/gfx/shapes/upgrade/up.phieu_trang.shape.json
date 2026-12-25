@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "upgrade/up.phieu_trang",
+  "note": "Một mảnh phiếu trắng, gập đôi một vệt, ngoài ra không có gì.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","wh":"c.prop.ds.lens:2"},
+  "shapes": [
+    {"t":"poly","c":"pd","p":[6,3,20,7,17,22,3,18]},
+    {"t":"poly","c":"pw","p":[5,2,19,6,16,20,2,16]},
+    {"t":"poly","c":"pa","p":[4,9,17,13,16,20,2,16]},
+    {"t":"line","c":"pd","p":[4,9,17,13]},
+    {"t":"line","c":"wh","p":[5,2,18,6]}
+  ]
+}

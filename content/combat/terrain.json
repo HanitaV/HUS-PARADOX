@@ -1,0 +1,27 @@
+{
+  "_note": "Cơ chế địa hình theo tag của slot hazard/prop (src/sim/zone/terrain.ts). on/off/warn tính bằng tick; warn nằm ở cuối pha trước đó và không dưới 24. w,h: vùng tác dụng khi slot không khai. Slot ghi đè được mọi số qua params. scenery: prop chỉ để nhìn. MỌI SỐ LÀ GIẢ THUYẾT CHỜ PLAYTEST.",
+  "terrain": {
+    "hazard.cache.ngan_keo": { "kind": "fold", "params": { "on": 260, "off": 80, "warn": 45 } },
+    "hazard.farewell1995.ghe_gap": { "kind": "fold", "params": { "on": 240, "off": 90, "warn": 45 } },
+    "prop.c.cho_doi": { "kind": "wait", "w": 52, "params": { "need": 24, "needSolo": 60, "hold": 600 } },
+    "hazard.luoi_rung": { "kind": "tremor", "params": { "on": 20, "off": 170, "warn": 45, "kick": 5 } },
+    "hazard.quat_gio_len": { "kind": "wind", "dir": "u", "w": 60, "h": 150, "params": { "on": 110, "off": 150, "warn": 45, "force": 0.75, "cap": 3.2 } },
+    "hazard.quat_gio_trai": { "kind": "wind", "dir": "l", "w": 220, "h": 70, "params": { "on": 110, "off": 150, "warn": 45, "force": 0.9 } },
+    "hazard.quat_gio_phai": { "kind": "wind", "dir": "r", "w": 220, "h": 70, "params": { "on": 110, "off": 150, "warn": 45, "force": 0.9 } },
+    "hazard.print1995.bang_chuyen_trai": { "kind": "belt", "dir": "l", "w": 90, "h": 8, "params": { "force": 0.8 } },
+    "hazard.print1995.bang_chuyen_phai": { "kind": "belt", "dir": "r", "w": 90, "h": 8, "params": { "force": 0.8 } },
+    "hazard.class1993.hang_den.1": { "kind": "lamp", "w": 140, "h": 184, "params": { "on": 280, "off": 140, "warn": 45, "phase": 0 } },
+    "hazard.class1993.hang_den.2": { "kind": "lamp", "w": 140, "h": 184, "params": { "on": 280, "off": 140, "warn": 45, "phase": 280 } },
+    "hazard.class1993.hang_den.3": { "kind": "lamp", "w": 140, "h": 184, "params": { "on": 280, "off": 140, "warn": 45, "phase": 140 } },
+    "hazard.class1993.vung_toi": { "kind": "dark", "w": 140, "h": 80, "params": { "sight": 70 } },
+    "hazard.t1.den_chap_chon": { "kind": "lamp", "w": 130, "h": 90, "params": { "on": 200, "off": 90, "warn": 45 } },
+    "prop.ong_cap": { "kind": "tube", "params": { "inv": 12 } },
+    "rest": { "kind": "rest", "params": {} }
+  },
+  "scenery": [
+    "prop.a.to_can", "prop.a.to_goc", "prop.a1.nua_muc_luc", "prop.a1.xe_sach", "prop.a2.ban_thu", "prop.a2.dong_trong", "prop.a2.mau_giay", "prop.a2.tam_kem",
+    "prop.ba_tam_the", "prop.ban_nhap_an", "prop.bang_cau", "prop.bang_lop", "prop.banh_xe", "prop.bo_luu_dien", "prop.bo_noi_am", "prop.bon_banh",
+    "prop.c.day_bam", "prop.c.may_thu_pin", "prop.c.phich_nuoc", "prop.c.re_cay", "prop.c.xe_dap", "prop.dau_day", "prop.hom_phieu", "prop.loa", "prop.may_phat",
+    "prop.to_nhap", "prop.xe_ho_tong", "prop.xs.ghe_trong", "prop.xs.mau_trung"
+  ]
+}

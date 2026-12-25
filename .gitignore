@@ -1,0 +1,40 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.vite/
+
+.claude/settings.local.json
+.claude/*.local.*
+spikes/**/node_modules/
+spikes/**/dist/
+assets/ref/**/*.glb
+
+# Ảnh xét duyệt sinh lại được bằng npm run gfx:atlas / gfx:maps
+docs/art/atlas/*.png
+docs/art/maps/*.png
+
+# Nhạc tải về chưa rõ giấy phép: không đưa vào kho cho tới khi chủ dự án quyết.
+assets/bgm/
+
+# Logo: chỉ logo CLB HAMIC được vào kho. Logo trường, khoa, Hội Sinh viên, đơn vị khác và công cụ AI thì không.
+assets/logo/*
+!assets/logo/0. LogoHAMIC(1).png
+
+# Khóa, bí mật, gói nén, bản dựng video
+.env
+.env.*
+!.env.example
+*.pem
+*.zip
+*.mp4
+*.webm
+__pycache__/
+*.pyc
+
+# Hồ sơ .docx gửi CLB, sinh lại được bằng npm run report:docx
+dist-clb/
+
+# Ảnh chụp của bài kiểm trình duyệt, sinh lại được bằng npm run test:e2e
+e2e/screenshots/

@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "prop/prop.tua_vit",
+  "note": "Tua vít cán vàng có rãnh, thân thép, đầu dẹt.",
+  "render": "strip",
+  "size": [42,42],
+  "anchor": [21,34],
+  "flip": false,
+  "outline": true,
+  "palette": {"s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","y2":"c.scene.t5_light:2","y1":"c.son:2","y0":"c.scene.brass:0","yk":"c.scene.brass:1"},
+  "shapes": [
+    {"t":"line","c":"s0","p":[23,23,12,34],"w":3},
+    {"t":"line","c":"s2","p":[22,22,12,32]},
+    {"t":"line","c":"s1","p":[12,31,10,34],"w":3},
+    {"t":"line","c":"yk","p":[31,14,24,21],"w":9},
+    {"t":"line","c":"y1","p":[31,13,24,20],"w":7},
+    {"t":"line","c":"y2","p":[28,11,22,17],"w":2},
+    {"t":"line","c":"y0","p":[33,16,27,22]},
+    {"t":"line","c":"y0","p":[31,14,25,20]},
+    {"t":"line","c":"sk","p":[25,24,21,20],"w":2}
+  ]
+}

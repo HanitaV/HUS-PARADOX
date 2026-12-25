@@ -1,0 +1,720 @@
+{
+  "interactions": [
+    {
+      "id": "ix.b2.rut_may_phat",
+      "kind": "hold",
+      "titleKey": "ix.b2.rut_may_phat.title",
+      "hintKey": "ix.b2.rut_may_phat.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.tin_cho",
+      "kind": "press",
+      "titleKey": "ix.b2.tin_cho.title",
+      "hintKey": "ix.b2.tin_cho.hint",
+      "targets": [
+        {
+          "id": "xoa_tin",
+          "labelKey": "ix.b2.tin_cho.xoa_tin",
+          "disabledReasonKey": "ix.b2.tin_cho.xoa_tin.disabled"
+        },
+        {
+          "id": "xoa_ten",
+          "labelKey": "ix.b2.tin_cho.xoa_ten",
+          "outcome": "xoa_ten"
+        },
+        {
+          "id": "giu",
+          "labelKey": "ix.b2.tin_cho.giu",
+          "outcome": "giu"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.nang_cua",
+      "kind": "hold",
+      "titleKey": "ix.b2.nang_cua.title",
+      "hintKey": "ix.b2.nang_cua.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.xoa_ban_thu",
+      "kind": "press",
+      "titleKey": "ix.b2.xoa_ban_thu.title",
+      "hintKey": "ix.b2.xoa_ban_thu.hint",
+      "targets": [
+        {
+          "id": "ban_thu",
+          "labelKey": "ix.b2.xoa_ban_thu.ban_thu",
+          "outcome": "done"
+        },
+        {
+          "id": "ten",
+          "labelKey": "ix.b2.xoa_ban_thu.ten",
+          "disabledReasonKey": "ix.b2.xoa_ban_thu.ten.disabled"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.dan_lich_1",
+      "kind": "place",
+      "titleKey": "ix.b2.dan_lich_1.title",
+      "hintKey": "ix.b2.dan_lich_1.hint",
+      "targets": [
+        {
+          "id": "bang_tin",
+          "labelKey": "ix.b2.dan_lich_1.bang_tin",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.dan_lich_2",
+      "kind": "place",
+      "titleKey": "ix.b2.dan_lich_2.title",
+      "hintKey": "ix.b2.dan_lich_2.hint",
+      "targets": [
+        {
+          "id": "tu_hoc",
+          "labelKey": "ix.b2.dan_lich_2.tu_hoc",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.dan_lich_3",
+      "kind": "place",
+      "titleKey": "ix.b2.dan_lich_3.title",
+      "hintKey": "ix.b2.dan_lich_3.hint",
+      "targets": [
+        {
+          "id": "hamic",
+          "labelKey": "ix.b2.dan_lich_3.hamic",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.goi_robot",
+      "kind": "hold",
+      "titleKey": "ix.b2.goi_robot.title",
+      "hintKey": "ix.b2.goi_robot.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.lat_the",
+      "kind": "fold",
+      "titleKey": "ix.b2.lat_the.title",
+      "hintKey": "ix.b2.lat_the.hint",
+      "outcome": "done",
+      "cancellable": true
+    },
+    {
+      "id": "ix.b2.ky_the",
+      "kind": "press",
+      "titleKey": "ix.b2.ky_the.title",
+      "hintKey": "ix.b2.ky_the.hint",
+      "targets": [
+        {
+          "id": "ky",
+          "labelKey": "ix.b2.ky_the.ky",
+          "outcome": "ky"
+        },
+        {
+          "id": "trong",
+          "labelKey": "ix.b2.ky_the.trong",
+          "outcome": "trong"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.so_vach",
+      "kind": "align",
+      "titleKey": "ix.b2.so_vach.title",
+      "hintKey": "ix.b2.so_vach.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.rut_day_loa",
+      "kind": "hold",
+      "titleKey": "ix.b2.rut_day_loa.title",
+      "hintKey": "ix.b2.rut_day_loa.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.tu_cuoi",
+      "kind": "press",
+      "titleKey": "ix.b2.tu_cuoi.title",
+      "hintKey": "ix.b2.tu_cuoi.hint",
+      "targets": [
+        {
+          "id": "quat",
+          "labelKey": "ix.b2.tu_cuoi.quat",
+          "outcome": "quat"
+        },
+        {
+          "id": "im",
+          "labelKey": "ix.b2.tu_cuoi.im",
+          "outcome": "im"
+        },
+        {
+          "id": "chan",
+          "labelKey": "ix.b2.tu_cuoi.chan",
+          "outcome": "chan"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.mo_nguoi_gui",
+      "kind": "hold",
+      "titleKey": "ix.b2.mo_nguoi_gui.title",
+      "hintKey": "ix.b2.mo_nguoi_gui.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.go_lai_ten",
+      "kind": "press",
+      "titleKey": "ix.b2.go_lai_ten.title",
+      "hintKey": "ix.b2.go_lai_ten.hint",
+      "targets": [
+        {
+          "id": "ha",
+          "labelKey": "ix.b2.go_lai_ten.ha",
+          "disabledReasonKey": "ix.b2.go_lai_ten.ha.disabled"
+        },
+        {
+          "id": "an",
+          "labelKey": "ix.b2.go_lai_ten.an",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.thao_ban_cuoi",
+      "kind": "hold",
+      "titleKey": "ix.b2.thao_ban_cuoi.title",
+      "hintKey": "ix.b2.thao_ban_cuoi.hint",
+      "outcome": "done",
+      "holdMs": 6000
+    },
+    {
+      "id": "ix.b2.up_may",
+      "kind": "hold",
+      "titleKey": "ix.b2.up_may.title",
+      "hintKey": "ix.b2.up_may.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.day_giay",
+      "kind": "place",
+      "titleKey": "ix.b2.day_giay.title",
+      "hintKey": "ix.b2.day_giay.hint",
+      "targets": [
+        {
+          "id": "ben_kia",
+          "labelKey": "ix.b2.day_giay.ben_kia",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.phieu_viec",
+      "kind": "press",
+      "titleKey": "ix.b2.phieu_viec.title",
+      "hintKey": "ix.b2.phieu_viec.hint",
+      "targets": [
+        {
+          "id": "don",
+          "labelKey": "ix.b2.phieu_viec.don",
+          "disabledReasonKey": "ix.b2.phieu_viec.don.disabled"
+        },
+        {
+          "id": "go",
+          "labelKey": "ix.b2.phieu_viec.go",
+          "outcome": "go"
+        },
+        {
+          "id": "xoa",
+          "labelKey": "ix.b2.phieu_viec.xoa",
+          "outcome": "xoa"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.bon_o",
+      "kind": "press",
+      "titleKey": "ix.b2.bon_o.title",
+      "hintKey": "ix.b2.bon_o.hint",
+      "targets": [
+        {
+          "id": "loai",
+          "labelKey": "ix.b2.bon_o.loai",
+          "disabledReasonKey": "ix.b2.bon_o.loai.disabled"
+        },
+        {
+          "id": "sat",
+          "labelKey": "ix.b2.bon_o.sat",
+          "disabledReasonKey": "ix.b2.bon_o.sat.disabled"
+        },
+        {
+          "id": "gop",
+          "labelKey": "ix.b2.bon_o.gop",
+          "disabledReasonKey": "ix.b2.bon_o.gop.disabled"
+        },
+        {
+          "id": "dung",
+          "labelKey": "ix.b2.bon_o.dung",
+          "outcome": "mo"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.bo_dam",
+      "kind": "hold",
+      "titleKey": "ix.b2.bo_dam.title",
+      "hintKey": "ix.b2.bo_dam.hint",
+      "outcome": "done",
+      "holdMs": 1800
+    },
+    {
+      "id": "ix.b2.lat_may",
+      "kind": "press",
+      "titleKey": "ix.b2.lat_may.title",
+      "hintKey": "ix.b2.lat_may.hint",
+      "targets": [
+        {
+          "id": "lat",
+          "labelKey": "ix.b2.lat_may.lat",
+          "outcome": "lat"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.ban_cuoi",
+      "kind": "press",
+      "titleKey": "ix.b2.ban_cuoi.title",
+      "hintKey": "ix.b2.ban_cuoi.hint",
+      "targets": [
+        {
+          "id": "hoi",
+          "labelKey": "ix.b2.ban_cuoi.hoi",
+          "outcome": "hoi"
+        },
+        {
+          "id": "giu",
+          "labelKey": "ix.b2.ban_cuoi.giu",
+          "disabledReasonKey": "ix.b2.ban_cuoi.giu.disabled"
+        },
+        {
+          "id": "thao",
+          "labelKey": "ix.b2.ban_cuoi.thao",
+          "outcome": "thao"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.ban_cuoi_2",
+      "kind": "press",
+      "titleKey": "ix.b2.ban_cuoi_2.title",
+      "hintKey": "ix.b2.ban_cuoi_2.hint",
+      "targets": [
+        {
+          "id": "giu",
+          "labelKey": "ix.b2.ban_cuoi_2.giu",
+          "disabledReasonKey": "ix.b2.ban_cuoi_2.giu.disabled"
+        },
+        {
+          "id": "thao",
+          "labelKey": "ix.b2.ban_cuoi_2.thao",
+          "outcome": "thao"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.goi_len",
+      "kind": "hold",
+      "titleKey": "ix.b2.goi_len.title",
+      "hintKey": "ix.b2.goi_len.hint",
+      "outcome": "done",
+      "holdMs": 1800
+    },
+    {
+      "id": "ix.b2.ngoi_lai",
+      "kind": "hold",
+      "titleKey": "ix.b2.ngoi_lai.title",
+      "hintKey": "ix.b2.ngoi_lai.hint",
+      "outcome": "done",
+      "holdMs": 3000
+    },
+    {
+      "id": "ix.b2.go_het",
+      "kind": "hold",
+      "titleKey": "ix.b2.go_het.title",
+      "hintKey": "ix.b2.go_het.hint",
+      "outcome": "done",
+      "holdMs": 5000
+    },
+    {
+      "id": "ix.b2.tin_sau",
+      "kind": "press",
+      "titleKey": "ix.b2.tin_sau.title",
+      "hintKey": "ix.b2.tin_sau.hint",
+      "targets": [
+        {
+          "id": "xoa_tin",
+          "labelKey": "ix.b2.tin_sau.xoa_tin",
+          "outcome": "xoa"
+        },
+        {
+          "id": "xoa_ten",
+          "labelKey": "ix.b2.tin_sau.xoa_ten",
+          "disabledReasonKey": "ix.b2.tin_sau.xoa_ten.disabled"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.het_bang",
+      "kind": "press",
+      "titleKey": "ix.b2.het_bang.title",
+      "hintKey": "ix.b2.het_bang.hint",
+      "targets": [
+        {
+          "id": "bat",
+          "labelKey": "ix.b2.het_bang.bat",
+          "outcome": "bat"
+        },
+        {
+          "id": "het",
+          "labelKey": "ix.b2.het_bang.het",
+          "outcome": "het"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.tat_den",
+      "kind": "hold",
+      "titleKey": "ix.b2.tat_den.title",
+      "hintKey": "ix.b2.tat_den.hint",
+      "outcome": "done",
+      "holdMs": 1800
+    },
+    {
+      "id": "ix.b2.gui_bang_chung",
+      "kind": "press",
+      "titleKey": "ix.b2.gui_bang_chung.title",
+      "hintKey": "ix.b2.gui_bang_chung.hint",
+      "targets": [
+        {
+          "id": "gui",
+          "labelKey": "ix.b2.gui_bang_chung.gui",
+          "disabledReasonKey": "ix.b2.gui_bang_chung.gui.disabled"
+        },
+        {
+          "id": "go",
+          "labelKey": "ix.b2.gui_bang_chung.go",
+          "outcome": "go"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.ky_nhan",
+      "kind": "press",
+      "titleKey": "ix.b2.ky_nhan.title",
+      "hintKey": "ix.b2.ky_nhan.hint",
+      "targets": [
+        {
+          "id": "hai",
+          "labelKey": "ix.b2.ky_nhan.hai",
+          "disabledReasonKey": "ix.b2.ky_nhan.hai.disabled"
+        },
+        {
+          "id": "an",
+          "labelKey": "ix.b2.ky_nhan.an",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.thay_o",
+      "kind": "press",
+      "titleKey": "ix.b2.thay_o.title",
+      "hintKey": "ix.b2.thay_o.hint",
+      "targets": [
+        {
+          "id": "xo",
+          "labelKey": "ix.b2.thay_o.xo",
+          "disabledReasonKey": "ix.b2.thay_o.xo.disabled"
+        },
+        {
+          "id": "nap",
+          "labelKey": "ix.b2.thay_o.nap",
+          "outcome": "nap"
+        },
+        {
+          "id": "de",
+          "labelKey": "ix.b2.thay_o.de",
+          "outcome": "de"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.giu_goc",
+      "kind": "pair_hold",
+      "titleKey": "ix.b2.giu_goc.title",
+      "hintKey": "ix.b2.giu_goc.hint",
+      "targets": [
+        {
+          "id": "han",
+          "labelKey": "ix.b2.giu_goc.han",
+          "outcome": "done"
+        },
+        {
+          "id": "an",
+          "labelKey": "ix.b2.giu_goc.an",
+          "outcome": "done"
+        }
+      ],
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.ky_trao",
+      "kind": "place",
+      "titleKey": "ix.b2.ky_trao.title",
+      "hintKey": "ix.b2.ky_trao.hint",
+      "targets": [
+        {
+          "id": "nhan",
+          "labelKey": "ix.b2.ky_trao.nhan",
+          "disabledReasonKey": "ix.b2.ky_trao.nhan.disabled"
+        },
+        {
+          "id": "trao",
+          "labelKey": "ix.b2.ky_trao.trao",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.cua_hai_canh",
+      "kind": "pair_hold",
+      "titleKey": "ix.b2.cua_hai_canh.title",
+      "hintKey": "ix.b2.cua_hai_canh.hint",
+      "targets": [
+        {
+          "id": "an",
+          "labelKey": "ix.b2.cua_hai_canh.an"
+        },
+        {
+          "id": "quyen",
+          "labelKey": "ix.b2.cua_hai_canh.quyen"
+        }
+      ],
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.giu_ca_hai",
+      "kind": "hold",
+      "titleKey": "ix.b2.giu_ca_hai.title",
+      "hintKey": "ix.b2.giu_ca_hai.hint",
+      "outcome": "done",
+      "holdMs": 6000
+    },
+    {
+      "id": "ix.b2.dat_may",
+      "kind": "hold",
+      "titleKey": "ix.b2.dat_may.title",
+      "hintKey": "ix.b2.dat_may.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.giu_quai",
+      "kind": "hold",
+      "titleKey": "ix.b2.giu_quai.title",
+      "hintKey": "ix.b2.giu_quai.hint",
+      "outcome": "done",
+      "holdMs": 6000
+    },
+    {
+      "id": "ix.b2.viet_the",
+      "kind": "hold",
+      "titleKey": "ix.b2.viet_the.title",
+      "hintKey": "ix.b2.viet_the.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.khe_phieu",
+      "kind": "place",
+      "titleKey": "ix.b2.khe_phieu.title",
+      "hintKey": "ix.b2.khe_phieu.hint",
+      "targets": [
+        {
+          "id": "tui",
+          "labelKey": "ix.b2.khe_phieu.tui",
+          "disabledReasonKey": "ix.b2.khe_phieu.tui.ly_do"
+        },
+        {
+          "id": "khe",
+          "labelKey": "ix.b2.khe_phieu.khe",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.dat_cuong",
+      "kind": "place",
+      "titleKey": "ix.b2.dat_cuong.title",
+      "hintKey": "ix.b2.dat_cuong.hint",
+      "targets": [
+        {
+          "id": "khe",
+          "labelKey": "ix.b2.dat_cuong.khe",
+          "disabledReasonKey": "ix.b2.dat_cuong.khe.ly_do"
+        },
+        {
+          "id": "vach",
+          "labelKey": "ix.b2.dat_cuong.vach",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.cai_ghim",
+      "kind": "place",
+      "titleKey": "ix.b2.cai_ghim.title",
+      "hintKey": "ix.b2.cai_ghim.hint",
+      "targets": [
+        {
+          "id": "dat",
+          "labelKey": "ix.b2.cai_ghim.dat",
+          "outcome": "done"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.lau_mot",
+      "kind": "hold",
+      "titleKey": "ix.b2.lau_mot.title",
+      "hintKey": "ix.b2.lau_mot.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.lau_hai",
+      "kind": "hold",
+      "titleKey": "ix.b2.lau_hai.title",
+      "hintKey": "ix.b2.lau_hai.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.bang_truc",
+      "kind": "fold",
+      "titleKey": "ix.b2.bang_truc.title",
+      "hintKey": "ix.b2.bang_truc.hint",
+      "outcome": "done"
+    },
+    {
+      "id": "ix.b2.ben_lam",
+      "kind": "press",
+      "titleKey": "ix.b2.ben_lam.title",
+      "hintKey": "ix.b2.ben_lam.hint",
+      "targets": [
+        {
+          "id": "lau",
+          "labelKey": "ix.b2.ben_lam.lau",
+          "outcome": "lau"
+        },
+        {
+          "id": "nghi",
+          "labelKey": "ix.b2.ben_lam.nghi",
+          "outcome": "nghi"
+        },
+        {
+          "id": "xo",
+          "labelKey": "ix.b2.ben_lam.xo",
+          "outcome": "xo"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.o_muoi_ba",
+      "kind": "press",
+      "titleKey": "ix.b2.o_muoi_ba.title",
+      "hintKey": "ix.b2.o_muoi_ba.hint",
+      "targets": [
+        {
+          "id": "lam",
+          "labelKey": "ix.b2.o_muoi_ba.lam",
+          "outcome": "lam"
+        },
+        {
+          "id": "an",
+          "labelKey": "ix.b2.o_muoi_ba.an",
+          "outcome": "an"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.sao_lech",
+      "kind": "press",
+      "titleKey": "ix.b2.sao_lech.title",
+      "hintKey": "ix.b2.sao_lech.hint",
+      "targets": [
+        {
+          "id": "nhap",
+          "labelKey": "ix.b2.sao_lech.nhap",
+          "outcome": "nhap"
+        },
+        {
+          "id": "bang",
+          "labelKey": "ix.b2.sao_lech.bang",
+          "outcome": "bang"
+        },
+        {
+          "id": "dam",
+          "labelKey": "ix.b2.sao_lech.dam",
+          "outcome": "dam"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.doc_to",
+      "kind": "place",
+      "titleKey": "ix.b2.doc_to.title",
+      "hintKey": "ix.b2.doc_to.hint",
+      "targets": [
+        {
+          "id": "mot",
+          "labelKey": "ix.b2.doc_to.mot",
+          "outcome": "mot"
+        },
+        {
+          "id": "hai",
+          "labelKey": "ix.b2.doc_to.hai",
+          "outcome": "khac"
+        },
+        {
+          "id": "ba",
+          "labelKey": "ix.b2.doc_to.ba",
+          "outcome": "khac"
+        }
+      ]
+    },
+    {
+      "id": "ix.b2.man_hinh_cong",
+      "kind": "press",
+      "titleKey": "ix.b2.man_hinh_cong.title",
+      "hintKey": "ix.b2.man_hinh_cong.hint",
+      "targets": [
+        {
+          "id": "chieu_lai",
+          "labelKey": "ix.b2.man_hinh_cong.t.chieu_lai",
+          "disabledReasonKey": "ix.b2.man_hinh_cong.t.chieu_lai.why"
+        },
+        {
+          "id": "de_yen",
+          "labelKey": "ix.b2.man_hinh_cong.t.de_yen",
+          "outcome": "done"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "key": "prop/prop.loa_tay",
+  "note": "Loa tay: loe trắng, vành cam, tay cầm và cò bấm.",
+  "render": "strip",
+  "size": [46,38],
+  "anchor": [23,30],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","sk":"c.scene.metal:1","y2":"c.scene.t5_light:2","g2":"c.scene.metal:2","or":"c.prop.loa_tay:2","o0":"c.scene.t5_light:1"},
+  "shapes": [
+    {"t":"poly","c":"s0","p":[19,21,25,23,23,30,18,30]},
+    {"t":"poly","c":"sk","p":[22,22,25,23,23,30,21,30]},
+    {"t":"rect","c":"or","x":24,"y":24,"w":2,"h":3},
+    {"t":"poly","c":"s0","p":[15,15,34,8,34,27,15,22]},
+    {"t":"poly","c":"g2","p":[15,15,34,8,34,23,15,20]},
+    {"t":"poly","c":"pw","p":[15,16,34,9,34,13,15,17]},
+    {"t":"rect","c":"o0","x":34,"y":8,"w":4,"h":20},
+    {"t":"rect","c":"or","x":34,"y":8,"w":3,"h":19},
+    {"t":"rect","c":"y2","x":34,"y":8,"w":3,"h":2},
+    {"t":"rect","c":"sk","x":9,"y":15,"w":6,"h":8},
+    {"t":"rect","c":"s0","x":9,"y":15,"w":6,"h":5},
+    {"t":"rect","c":"s1","x":9,"y":15,"w":6,"h":1}
+  ]
+}

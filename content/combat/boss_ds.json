@@ -1,0 +1,34 @@
+{
+  "_note": "Trùm Đại số tuyến tính. MỌI SỐ LÀ GIẢ THUYẾT chờ playtest. Đơn vị tick (1/60 s) và pixel. Code: src/sim/ext/boss_ds.ts, ds_field.ts, ds_gimmicks.ts.",
+  "moves": {
+    "move.ds.gap": { "kind": "enemy", "startup": 38, "active": 5, "recovery": 46, "signal": "sig.parryable", "motion": [{ "at": 35, "vx": 2.4 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 0, 62, 46], "damage": 90, "hitstun": 24, "kb": [3, 2.4], "hitstop": 6, "poise": 26 }] }
+  },
+  "objects": {
+    "prop.ds.axis_mark": { "kind": "prop", "w": 14, "h": 14, "ghost": true },
+    "prop.ds.lens": { "kind": "prop", "w": 20, "h": 34, "ghost": true, "signal": "sig.objective" },
+    "prop.ds.entry": { "kind": "prop", "w": 18, "h": 34, "ghost": true, "signal": "sig.safe" },
+    "prop.ds.screen": { "kind": "prop", "w": 48, "h": 52, "ghost": true, "signal": "sig.safe", "blocks": ["beam"] },
+    "prop.ds.base": { "kind": "prop", "w": 56, "h": 10, "ghost": true, "signal": "sig.objective" },
+    "prop.ds.part": { "kind": "prop", "w": 24, "h": 24, "ghost": true },
+    "prop.ds.node": { "kind": "prop", "w": 18, "h": 34, "ghost": true },
+    "prop.ds.phantom": { "kind": "prop", "w": 34, "h": 52, "ghost": true, "colorKey": "c.boss.ds.phantom" }
+  },
+  "enemies": {
+    "boss.ds": {
+      "nameKey": "boss.ds.name", "colorKey": "c.boss.ds", "w": 34, "h": 52, "hp": 12600, "speed": 1, "range": 60, "cooldown": 110, "heavy": true, "moves": { "gap": "move.ds.gap" },
+      "params": {
+        "retreatAt": 0.5, "hpFinal": 13300,
+        "axisWarn": 60, "platMove": 40, "rest": 84, "rest2": 66, "open": 130, "parryOpen": 100, "phaseTicks": 70,
+        "sweepWarn": 46, "sweepLive": 5, "sweepDamage": 70, "rowGap": 36, "colW": 50, "colStep": 64, "colGap": 18, "diagThick": 26, "diagStep": 74, "diagGap": 24,
+        "projWarn": 60, "projLive": 6, "projDamage": 110, "projColW": 90, "projDiag": 52,
+        "chase": 2.2, "chaseTicks": 80, "gapRange": 54,
+        "aimWarn": 84, "aimW": 52, "aimDamage": 60, "aimProp": 20, "aimBreak": 120,
+        "squeezeWarn": 72, "lane": 58, "openTicks": 720, "restoreOpen": 150, "entryInv": 30, "lensHold": 75, "twinSqueezeDelay": 600,
+        "partPairs": 3, "partPush": 3.6, "partFriction": 0.18,
+        "nodeNeed": 5, "nodeLock": 90, "fakeEvery": 130, "fakeWarn": 50, "nodeOpen": 120,
+        "nhotWarn": 90, "nhotTier": 2, "nhotWrongN": 3, "nhotArmorMid": 2, "nhotArmorFinal": 3, "nhotClock": 0, "nhotQuiet": 360, "nhotGap": 210, "nhotRegrow": 1, "nhotCap": 1800, "nhotTimeoutDmg": 0.08, "nhotMelee": 0, "nhotDrop": 0, "nhotLock": 180, "nhotLockStep": 60, "nhotHintAfter": 3, "nhotHintFirst": 1, "nhotField": 2, "nhotHold": 480, "nhotDim": 0
+      }
+    }
+  }
+}

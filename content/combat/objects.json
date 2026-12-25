@@ -1,0 +1,33 @@
+{
+  "_note": "Đạn, vùng, vật. life tính bằng tick. blocks: shot = chặn đạn/đòn, body = chặn người đội kia, beam = chặn tia quét.",
+  "objects": {
+    "obj.echo": { "kind": "projectile", "w": 14, "h": 30, "life": 90, "ghost": true, "tags": ["echo"] },
+    "obj.anchor": { "kind": "prop", "w": 12, "h": 28, "life": 240, "hp": 1, "tags": ["anchor"], "ghost": true },
+    "obj.recall_trail": { "kind": "projectile", "w": 16, "h": 24, "life": 8, "ghost": true, "pierce": true, "tags": ["echo"] },
+    "obj.flask": { "kind": "projectile", "w": 8, "h": 8, "life": 32, "gravity": 0.09, "tags": ["chem"], "cue": "cue.sim.glass",
+      "hit": { "damage": 30, "hitstun": 16, "kb": [1.3, 0], "hitstop": 2, "poise": 8, "energy": 5 } },
+    "obj.flask_big": { "kind": "projectile", "w": 11, "h": 11, "life": 50, "gravity": 0.2, "tags": ["chem"], "cue": "cue.sim.glass",
+      "hit": { "damage": 56, "hitstun": 22, "kb": [2.6, 3], "hitstop": 5, "poise": 18, "energy": 7 } },
+    "obj.chem_zone": { "kind": "zone", "w": 66, "h": 22, "life": 480, "ghost": true, "tags": ["chem"], "signal": "sig.zone", "maxPerTeam": 2, "status": { "id": "corrode", "ticks": 12 } },
+    "obj.chem_residue": { "kind": "zone", "w": 66, "h": 12, "life": 200, "ghost": true, "tags": ["chem"], "maxPerTeam": 3 },
+    "obj.chem_trap": { "kind": "zone", "w": 54, "h": 14, "life": 420, "ghost": true, "tags": [], "signal": "sig.zone", "maxPerTeam": 2,
+      "hit": { "damage": 36, "hitstun": 10, "kb": [0, 0], "hitstop": 5, "energy": 4, "poise": 10 } },
+    "obj.crystal": { "kind": "prop", "w": 16, "h": 42, "life": 420, "hp": 130, "tags": ["crystal"], "signal": "sig.safe", "maxPerTeam": 1, "blocks": ["shot", "body", "beam"], "gravity": 0.38 },
+    "obj.shard": { "kind": "projectile", "w": 7, "h": 7, "life": 60, "gravity": 0.16, "tags": ["crystal"],
+      "hit": { "damage": 34, "hitstun": 18, "kb": [1.6, 2.4], "hitstop": 3, "energy": 2 } },
+    "obj.quake": { "kind": "projectile", "w": 22, "h": 24, "life": 46, "ground": true, "pierce": true, "tags": ["crystal"], "cue": "cue.sim.rumble",
+      "hit": { "damage": 66, "hitstun": 30, "kb": [0.8, 6], "hitstop": 5, "poise": 20, "energy": 6 } },
+    "obj.shockwave": { "kind": "projectile", "w": 26, "h": 34, "life": 50, "ground": true, "pierce": true, "tags": ["crystal"], "cue": "cue.sim.rumble",
+      "hit": { "damage": 100, "hitstun": 28, "kb": [4.6, 3.6], "hitstop": 7, "poise": 34, "energy": 4 } },
+    "obj.beam": { "kind": "projectile", "w": 8, "h": 200, "life": 70, "ghost": true, "pierce": true, "beam": true, "tags": [], "signal": "sig.unblockable",
+      "hit": { "damage": 85, "hitstun": 22, "kb": [2, 2], "hitstop": 5, "unblockable": true } },
+    "obj.explosion": { "kind": "zone", "w": 92, "h": 62, "life": 16, "ghost": true, "tags": [],
+      "hit": { "damage": 86, "hitstun": 26, "kb": [2.6, 4.4], "hitstop": 6, "poise": 26, "energy": 6, "tags": ["chem"] } },
+    "obj.spike": { "kind": "zone", "w": 44, "h": 58, "life": 18, "ghost": true, "tags": [],
+      "hit": { "damage": 130, "hitstun": 30, "kb": [2.4, 5.6], "hitstop": 6, "poise": 30, "energy": 0, "chip": 0.2, "tags": ["crystal"] } },
+    "obj.tag_burst": { "kind": "zone", "w": 128, "h": 80, "life": 12, "ghost": true, "tags": [],
+      "hit": { "damage": 0, "hitstun": 14, "kb": [5, 2], "hitstop": 4, "poise": 10, "energy": 0 } },
+    "prop.fold": { "kind": "prop", "w": 26, "h": 40, "life": -1, "ghost": true, "tags": [], "signal": "sig.safe", "blocks": ["beam"] },
+    "prop.exit": { "kind": "prop", "w": 26, "h": 44, "life": -1, "ghost": true, "tags": [], "signal": "sig.objective" }
+  }
+}

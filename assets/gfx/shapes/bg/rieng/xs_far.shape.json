@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "key": "bg/rieng/xs_far",
+  "note": "Trang giấy của cõi Xác suất: hạt chìm xếp so le, chân tường một dải.",
+  "render": "layer",
+  "size": [480,270],
+  "parallax": 0,
+  "palette": {"w":"c.bg.xs.wall:0","wl":"c.bg.xs.wall:1","g":"c.bg.xs.floor:0","gd":"c.bg.xs.floor:2"},
+  "shapes": [
+    {"t":"rect","c":"w","x":0,"y":0,"w":480,"h":270},
+    {"t":"repeat","nx":12,"ny":5,"dx":40,"dy":40,"shapes":[{"t":"ellipse","c":"wl","x":20,"y":16,"rx":3,"ry":3}]},
+    {"t":"repeat","nx":12,"ny":5,"dx":40,"dy":40,"shapes":[{"t":"ellipse","c":"wl","x":40,"y":36,"rx":3,"ry":3}]},
+    {"t":"rect","c":"g","x":0,"y":216,"w":480,"h":54},
+    {"t":"rect","c":"gd","x":0,"y":216,"w":480,"h":3}
+  ]
+}

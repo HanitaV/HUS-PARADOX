@@ -1,0 +1,25 @@
+{
+  "_note": "Nâng cấp Story. mods: hệ số nhân (thiếu = 1). Hành vi đặc biệt: registerUpgrade(id, hooks) ở src/sim/ext/upgrades.ts, đọc số ở params. MỌI SỐ LÀ GIẢ THUYẾT CHỜ PLAYTEST.",
+  "upgrades": [
+    {"id": "up.thuoc_chia_khoang", "nameKey": "up.thuoc_chia_khoang.name", "descKey": "up.thuoc_chia_khoang.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.gt"], "status": "implemented", "params": {"bonus": 1.5, "ticks": 120}},
+    {"id": "up.day_keo_dai", "nameKey": "up.day_keo_dai.name", "descKey": "up.day_keo_dai.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.gt", "pool.ds", "pool.xs"], "status": "implemented", "mods": {"reach": 1.25}},
+    {"id": "up.toan_cao_cap_vnu", "nameKey": "up.toan_cao_cap_vnu.name", "descKey": "up.toan_cao_cap_vnu.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.gt", "pool.ds", "pool.xs", "pool.boss"], "status": "implemented", "params": {"need": 4, "every": 10, "damage": 140, "radius": 80}},
+    {"id": "up.ve_xe_42", "nameKey": "up.ve_xe_42.name", "descKey": "up.ve_xe_42.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.xs"], "status": "implemented", "params": {"count": 42, "energy": 42}},
+    {"id": "up.tra_da", "nameKey": "up.tra_da.name", "descKey": "up.tra_da.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.boss"], "status": "implemented", "params": {"heal": 12}},
+    {"id": "up.but_chi_hai_dau", "nameKey": "up.but_chi_hai_dau.name", "descKey": "up.but_chi_hai_dau.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.gt"], "status": "implemented"},
+    {"id": "up.ao_mua", "nameKey": "up.ao_mua.name", "descKey": "up.ao_mua.desc", "costKey": null, "cursed": false, "pools": ["pool.basic", "pool.ds", "pool.boss"], "status": "implemented", "params": {"ticks": 180, "inv": 18}},
+    {"id": "up.cuc_tay", "nameKey": "up.cuc_tay.name", "descKey": "up.cuc_tay.desc", "costKey": null, "cursed": false, "pools": ["pool.gt", "pool.boss"], "status": "implemented", "params": {"radius": 96}},
+    {"id": "up.chuong_het_tiet", "nameKey": "up.chuong_het_tiet.name", "descKey": "up.chuong_het_tiet.desc", "costKey": null, "cursed": false, "pools": ["pool.gt", "pool.boss"], "status": "implemented", "params": {"every": 1200, "window": 60}},
+    {"id": "up.bai_sach", "nameKey": "up.bai_sach.name", "descKey": "up.bai_sach.desc", "costKey": null, "cursed": false, "pools": ["pool.gt"], "status": "implemented"},
+    {"id": "up.kinh_doi_co_so", "nameKey": "up.kinh_doi_co_so.name", "descKey": "up.kinh_doi_co_so.desc", "costKey": null, "cursed": false, "pools": ["pool.ds"], "status": "implemented", "params": {"ticks": 120, "turn": 0.8, "lift": 3.4}},
+    {"id": "up.giay_than", "nameKey": "up.giay_than.name", "descKey": "up.giay_than.desc", "costKey": null, "cursed": false, "pools": ["pool.ds"], "status": "implemented", "params": {"ticks": 180, "scale": 0.5, "delay": 12}},
+    {"id": "up.thoi_khoa_bieu", "nameKey": "up.thoi_khoa_bieu.name", "descKey": "up.thoi_khoa_bieu.desc", "costKey": null, "cursed": false, "pools": ["pool.ds"], "status": "implemented", "params": {"cut": 120}},
+    {"id": "up.hai_be_lech_nhip", "nameKey": "up.hai_be_lech_nhip.name", "descKey": "up.hai_be_lech_nhip.desc", "costKey": null, "cursed": false, "pools": ["pool.ds"], "status": "implemented", "params": {"ticks": 180, "bonus": 1.6}},
+    {"id": "up.hop_phieu", "nameKey": "up.hop_phieu.name", "descKey": "up.hop_phieu.desc", "costKey": null, "cursed": false, "pools": ["pool.xs"], "status": "implemented", "params": {"kinds": 5, "radius": 130, "stun": 60, "stunHeavy": 30}},
+    {"id": "up.phieu_trang", "nameKey": "up.phieu_trang.name", "descKey": "up.phieu_trang.desc", "costKey": null, "cursed": false, "pools": ["pool.xs"], "status": "implemented", "params": {"idle": 600, "window": 90, "bonus": 1.4}},
+    {"id": "up.nhip_go_hut", "nameKey": "up.nhip_go_hut.name", "descKey": "up.nhip_go_hut.desc", "costKey": null, "cursed": false, "pools": ["pool.xs"], "status": "implemented", "params": {"count": 3, "bonus": 2}},
+    {"id": "up.muc_chua_kho", "nameKey": "up.muc_chua_kho.name", "descKey": "up.muc_chua_kho.desc", "costKey": "up.muc_chua_kho.cost", "cursed": true, "pools": ["pool.basic", "pool.ds", "pool.xs", "pool.boss"], "status": "implemented", "mods": {"damage": 1.3, "greyRegen": 0, "maxHp": 0.95}},
+    {"id": "up.ca_phe_2359", "nameKey": "up.ca_phe_2359.name", "descKey": "up.ca_phe_2359.desc", "costKey": "up.ca_phe_2359.cost", "cursed": true, "pools": ["pool.basic", "pool.xs", "pool.boss"], "status": "implemented", "mods": {"speed": 1.15, "cooldown": 0.7}, "params": {"after": 4500, "every": 600, "step": 0.03, "max": 0.12}},
+    {"id": "up.lam_het", "nameKey": "up.lam_het.name", "descKey": "up.lam_het.desc", "costKey": "up.lam_het.cost", "cursed": true, "pools": ["pool.boss"], "status": "implemented", "mods": {"damage": 1.3}, "params": {"tagCd": 2}}
+  ]
+}

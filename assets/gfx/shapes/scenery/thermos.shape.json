@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "scenery/thermos",
+  "note": "Hai phích nước vỏ tôn, quai tròn.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"w2":"c.scene.oak:2","m1":"c.scene.tone.hamic.a:2","m2":"c.scene.metal:0","m3":"c.scene.wood:2","rd":"c.scene.tone.farewell1995.b:2"},
+  "shapes": [
+    {"t":"ellipse","c":"m1","x":31,"y":92,"rx":4,"ry":5,"line":1},
+    {"t":"rect","c":"m2","x":22,"y":86,"w":8,"h":18},
+    {"t":"rect","c":"m3","x":23,"y":86,"w":2,"h":18},
+    {"t":"rect","c":"rd","x":22,"y":91,"w":8,"h":3},
+    {"t":"rect","c":"rd","x":22,"y":99,"w":8,"h":1},
+    {"t":"rect","c":"m1","x":23,"y":83,"w":6,"h":3},
+    {"t":"rect","c":"w2","x":24,"y":80,"w":4,"h":3},
+    {"t":"ellipse","c":"m1","x":44,"y":92,"rx":4,"ry":5,"line":1},
+    {"t":"rect","c":"m2","x":35,"y":86,"w":8,"h":18},
+    {"t":"rect","c":"m3","x":36,"y":86,"w":2,"h":18},
+    {"t":"rect","c":"rd","x":35,"y":91,"w":8,"h":3},
+    {"t":"rect","c":"rd","x":35,"y":99,"w":8,"h":1},
+    {"t":"rect","c":"m1","x":36,"y":83,"w":6,"h":3},
+    {"t":"rect","c":"w2","x":37,"y":80,"w":4,"h":3}
+  ]
+}

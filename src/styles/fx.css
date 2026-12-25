@@ -1,0 +1,128 @@
+/* Cắt cảnh tuyệt kỹ, né chậm, báo né, phản đòn. Nạp SAU mọi tệp khác; chỉ dùng token của look.css. Số không đơn vị là u.
+   Không có gì chớp: nhịp của ô Né chậm hơn 2 lần mỗi giây và đổi cả HÌNH viền. */
+
+/* ── Cắt cảnh ── */
+.battle .cutin { position: absolute; inset: 0; z-index: 60; overflow: hidden; pointer-events: none; }
+.battle .cutin[hidden] { display: none; }
+.battle .cutin > canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.battle .cut-card { position: absolute; opacity: calc(var(--in, 1) * (1 - var(--out, 0))); display: flex; font-family: var(--font-ui); color: var(--color-ink); }
+.battle .cutin.full .cut-card { left: calc(var(--u) * 218); top: calc(var(--u) * 78); width: calc(var(--u) * 252); flex-direction: column; align-items: flex-start; gap: calc(var(--u) * 5); translate: calc((1 - var(--in, 1)) * var(--u) * 40) 0; }
+.battle .cutin.full.t1 .cut-card { left: calc(var(--u) * 14); align-items: flex-end; translate: calc((1 - var(--in, 1)) * var(--u) * -40) 0; }
+.battle .cut-unit { display: flex; align-items: center; gap: calc(var(--u) * 5); }
+.battle .cutin.full.t1 .cut-unit { flex-direction: row-reverse; }
+.battle .emblem { flex: none; width: calc(var(--u) * 46); height: calc(var(--u) * 46); box-sizing: border-box; display: grid; place-items: center; border-radius: 50%; background: var(--color-paper); border: calc(var(--u) * 1.4) solid var(--color-ink); box-shadow: 0 0 0 calc(var(--u) * 1.4) var(--color-paper), 0 0 0 calc(var(--u) * 2.4) var(--color-ink); overflow: hidden; }
+.battle .emblem svg { width: 76%; height: 76%; }
+.battle .emblem.real img { width: 86%; height: 86%; object-fit: contain; }
+.emblem path { stroke-linejoin: round; stroke-linecap: round; stroke-width: 1.7; fill: none; stroke: none; }
+.emblem .uk { fill: var(--unit); stroke: var(--color-ink); }
+.emblem .pk { fill: var(--color-control); stroke: var(--color-ink); }
+.emblem .k { stroke: var(--color-ink); }
+.emblem .u { stroke: var(--unit); stroke-width: 2.8; }
+.emblem .f { fill: var(--color-ink); }
+/* Băng dính ghi tên đơn vị */
+.battle .cut-tape { padding: calc(var(--u) * 1.4) calc(var(--u) * 6); font-size: calc(var(--u) * 8.6 * var(--ts)); font-weight: 800; line-height: 1.2; color: var(--color-ink); background: var(--color-talk-tape); border-inline: calc(var(--u) * 1.4) dashed var(--color-talk-tape-edge); rotate: -2deg; }
+.battle .cut-text { display: flex; flex-direction: column; align-items: inherit; max-width: 100%; }
+.battle .cut-who { padding: calc(var(--u) * 1) calc(var(--u) * 6); font-size: calc(var(--u) * 9 * var(--ts)); font-weight: 700; line-height: 1.25; color: var(--color-paper); background: var(--color-ink); }
+.battle .cut-move { max-width: 100%; box-sizing: border-box; padding: calc(var(--u) * 1.5) calc(var(--u) * 7) calc(var(--u) * 2.5); font-size: calc(var(--u) * 17 * var(--ts)); font-weight: 900; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; color: var(--color-ink); background: var(--color-paper); border: calc(var(--u) * 1.2) solid var(--color-ink); }
+.battle .cutin.t1 .cut-move { text-align: right; }
+
+.battle .cutin.short .cut-card { left: calc(var(--u) * 20); right: calc(var(--u) * 20); top: calc(var(--u) * 100); translate: 0 -50%; align-items: center; justify-content: center; gap: calc(var(--u) * 8); }
+.battle .cutin.short .emblem { width: calc(var(--u) * 34); height: calc(var(--u) * 34); }
+.battle .cutin.short :is(.cut-who, .cut-tape) { display: none; }
+.battle .cutin.short .cut-move { font-size: calc(var(--u) * 14 * var(--ts)); }
+
+/* Phụ đề nhường chỗ cho người và chữ: xuống dưới dải, phía dải đã nhấc lên */
+#frame:has(.cutin.full:not([hidden])) .captions { top: calc(var(--u) * 200); left: auto; right: calc(var(--u) * 8); align-items: flex-end; }
+#frame:has(.cutin.full.t1:not([hidden])) .captions { right: auto; left: calc(var(--u) * 8); align-items: flex-start; }
+#frame:has(.cutin.short:not([hidden])) .captions { top: calc(var(--u) * 150); }
+
+/* ── Dấu cạnh nhân vật ── */
+.battle .fx-marks { position: absolute; inset: 0; pointer-events: none; }
+.battle .fx-marks [hidden] { display: none; }
+.battle .mark-riposte { position: absolute; z-index: 4; translate: -50% -100%; padding: calc(var(--u) * 1) calc(var(--u) * 4) calc(var(--u) * 2.4); white-space: nowrap; font: 800 calc(var(--u) * 7.4 * var(--ts)) / 1.25 var(--font-ui); color: var(--color-ink); background: linear-gradient(to right, var(--color-accent) calc(var(--left, 1) * 100%), var(--color-ink2) 0) bottom / 100% calc(var(--u) * 1.6) no-repeat, var(--color-paper); outline: calc(var(--u) * 1) solid var(--color-ink); }
+.battle .mark-riposte kbd { color: var(--color-paper); background: var(--color-ink); }
+.battle .mark-dodge { position: absolute; z-index: 3; width: calc(var(--u) * 52); height: calc(var(--u) * 40); translate: -50% -50%; }
+.battle .mark-dodge i { position: absolute; top: 25%; width: calc(var(--u) * 5); height: 50%; box-sizing: border-box; border: calc(var(--u) * 1.6) solid var(--color-focus-ring); filter: drop-shadow(0 0 0 var(--color-ink2)); outline: calc(var(--u) * 0.6) solid var(--color-ink2); }
+.battle .mark-dodge i:first-child { left: 0; border-right: 0; }
+.battle .mark-dodge i:last-child { right: 0; border-left: 0; }
+
+/* ── Ô Né: sắp trúng đòn, đang chậm ── */
+.battle:not(.no-dodge-hint) .act[data-threat] .face::before { content: ""; position: absolute; z-index: 6; inset: calc(var(--u) * -3); border: calc(var(--u) * 1.4) solid var(--color-focus-ring); border-radius: calc(var(--u) * 3); clip-path: polygon(0 0, 34% 0, 34% 100%, 66% 100%, 66% 0, 100% 0, 100% 100%, 0 100%); animation: fx-threat 0.56s ease-in-out infinite alternate; }
+.battle:not(.no-dodge-hint) .act[data-threat] .face { box-shadow: 0 0 0 calc(var(--u) * 1.4) var(--color-ink2); }
+@keyframes fx-threat { from { opacity: 0.55; inset: calc(var(--u) * -2.2); } to { opacity: 1; inset: calc(var(--u) * -3.6); } }
+.calm .battle:not(.no-dodge-hint) .act[data-threat] .face::before { opacity: 1; animation: none; }
+.battle .act[data-slow] .face { background: var(--color-slow); box-shadow: 0 0 0 calc(var(--u) * 0.6) var(--color-ink2), 0 0 0 calc(var(--u) * 1.8) var(--color-slow); }
+.battle .act[data-slow] .glyph { opacity: 1; filter: none; }
+.battle .act[data-slow] :is(.time, .sweep), .battle .act:has(.fx-pips:not([hidden])) .time { display: none; }
+/* Số đếm ở đáy ô, bên trái nhãn phím; đồng hồ cát (icon/act.slow) chiếm chín hàng trên */
+.battle .act .fx-count { position: absolute; z-index: 4; left: calc(var(--u) * 0.4); bottom: 0; font: 900 min(calc(var(--u) * 7.4 * var(--ts)), calc(var(--u) * 7.8)) / 0.95 var(--font-ui); letter-spacing: -0.05em; color: var(--color-ink); }
+.battle .act .fx-count:empty { display: none; }
+/* Hồi của né chậm: vạch mảnh dưới đáy ô, khác lớp quét của hồi chiêu vì né vẫn dùng được */
+.battle .act .fx-cd { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: calc(var(--u) * 1.8); background: linear-gradient(to right, var(--color-slow-line) calc(var(--k, 1) * 100%), var(--color-ink2) 0); }
+.battle .act .fx-cd[hidden] { display: none; }
+.battle .act .fx-cdnum { position: absolute; z-index: 4; left: 0; top: 0; padding: 0 calc(var(--u) * 0.8); font: 800 var(--slot-text) / 1.1 var(--font-ui); color: var(--color-ink); background: var(--color-slow); }
+.battle .act .fx-cdnum:empty, .battle .act.cooling .fx-cdnum { display: none; }
+
+/* ── Chuỗi đỡ ── */
+.battle .act .fx-pips { position: absolute; z-index: 6; left: 50%; top: calc(var(--u) * -1.6); translate: -50% 0; display: flex; gap: calc(var(--u) * 0.8); padding: calc(var(--u) * 0.6) calc(var(--u) * 0.8); background: var(--color-ink2); }
+.battle .act .fx-pips[hidden] { display: none; }
+.battle .act .fx-pips i { width: calc(var(--u) * 2.6); height: calc(var(--u) * 2.6); box-sizing: border-box; border: calc(var(--u) * 0.6) solid var(--color-paper); border-radius: 50%; }
+/* Nấc đã đủ: hình thoi đặc, khác nấc trống cả hình lẫn màu */
+.battle .act .fx-pips i.on { border-radius: 0; rotate: 45deg; border-color: var(--color-accent); background: var(--color-accent); }
+.battle .act[data-riposte] .face { border-radius: 0; box-shadow: 0 0 0 calc(var(--u) * 0.8) var(--color-ink2), 0 0 0 calc(var(--u) * 2.2) var(--color-accent); }
+.battle .act[data-riposte] .face::after { content: ""; position: absolute; z-index: 6; filter: drop-shadow(0 calc(var(--u) * 0.7) 0 var(--color-ink2)); left: 50%; top: calc(var(--u) * -0.8); translate: -50% 0; border: calc(var(--u) * 3) solid transparent; border-top-color: var(--color-accent); border-bottom: 0; }
+.battle .act[data-riposte] .fx-pips { display: none; }
+
+/* ── Hoạt cảnh khoảnh khắc (src/ui/moment.ts): hình trên canvas, chữ ở đây ── */
+.moment { position: absolute; inset: 0; z-index: 58; overflow: hidden; pointer-events: none; font-family: var(--font-ui); }
+.moment[hidden] { display: none; }
+.moment > canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.moment .mo-card { position: absolute; display: flex; flex-direction: column; align-items: flex-start; box-sizing: border-box; opacity: calc(var(--in, 1) * (1 - var(--out, 0))); }
+.mo-kicker { padding: calc(var(--u) * 1) calc(var(--u) * 6); font-size: calc(var(--u) * 8.6 * var(--ts)); font-weight: 800; line-height: 1.3; color: var(--color-ink); background: var(--color-talk-tape); border-inline: calc(var(--u) * 1.4) dashed var(--color-talk-tape-edge); }
+.moment .mo-title { max-width: 100%; box-sizing: border-box; padding: calc(var(--u) * 1.5) calc(var(--u) * 7) calc(var(--u) * 2.5); font-size: calc(var(--u) * 19 * var(--ts)); font-weight: 900; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; color: var(--color-ink); background: var(--color-paper); border: calc(var(--u) * 1.2) solid var(--color-ink); }
+.moment :is(.mo-sub, .mo-note) { max-width: 100%; box-sizing: border-box; padding: calc(var(--u) * 1.5) calc(var(--u) * 6); font-size: calc(var(--u) * 9 * var(--ts)); font-weight: 700; line-height: 1.3; text-wrap: balance; color: var(--color-paper); background: var(--color-ink); }
+.moment .mo-note { font-weight: 600; font-size: calc(var(--u) * 8.4 * var(--ts)); }
+
+/* Thẻ hồ sơ của trùm: bên trái, trùm đứng bên phải */
+.moment.m-boss .mo-card { left: calc(var(--u) * 16); top: calc(var(--u) * 72); width: calc(var(--u) * 226); translate: calc((1 - var(--in, 1)) * var(--u) * -40) 0; }
+.moment.m-boss.short .mo-card { left: calc(var(--u) * 20); right: calc(var(--u) * 20); width: auto; top: calc(var(--u) * 126); translate: 0 -50%; align-items: center; }
+.moment.m-boss.short :is(.mo-sub, .mo-note) { display: none; }
+.moment.m-down .mo-card { left: calc(var(--u) * 20); right: calc(var(--u) * 20); top: calc(var(--u) * 52); align-items: center; }
+.moment.m-loot .mo-card { left: calc(var(--u) * 60); right: calc(var(--u) * 60); top: calc(var(--u) * 26); align-items: center; text-align: center; }
+.moment.m-loot .mo-title { font-size: calc(var(--u) * 15 * var(--ts)); }
+.moment.m-loot.short .mo-card { top: calc(var(--u) * 68); }
+.moment.m-loot.short .mo-note { display: none; }
+/* Đổi thế: chừa dải nét môn ở mép dưới */
+.moment[data-moment="phase"] .mo-card { padding-bottom: calc(var(--u) * 8); }
+/* Dải giấy: chữ nằm trên giấy, không cần khung riêng. 66 và 50 là BAND trong render/moment-cut.ts */
+.moment.m-band .mo-card { left: calc(var(--u) * 112); right: calc(var(--u) * 12); top: calc(var(--u) * 66); height: calc(var(--u) * 50); justify-content: center; }
+.moment.m-band .mo-title { padding: 0; font-size: calc(var(--u) * 16 * var(--ts)); background: none; border: 0; }
+.moment.m-band .mo-kicker { padding: 0; font-size: calc(var(--u) * 8.6 * var(--ts)); color: var(--color-control-focus); background: none; border: 0; }
+.moment.m-area .mo-card { left: calc(var(--u) * 20); right: calc(var(--u) * 20); bottom: calc(var(--u) * 126); align-items: center; }
+.moment.m-lock .mo-card { left: calc(var(--u) * 20); right: calc(var(--u) * 20); top: calc(var(--u) * 164); align-items: center; }
+.moment.m-versus .mo-card { left: 0; right: 0; top: calc(var(--u) * 176); align-items: center; }
+.moment.m-versus .mo-title { font-size: calc(var(--u) * 14 * var(--ts)); }
+.moment.m-versus.short .mo-card { top: calc(var(--u) * 127); translate: 0 -50%; }
+.moment .mo-side { position: absolute; top: calc(var(--u) * -126); display: flex; gap: calc(var(--u) * 3); }
+.moment .mo-side.s0 { left: calc(var(--u) * 8); }
+.moment .mo-side.s1 { right: calc(var(--u) * 8); }
+.moment.short .mo-side { display: none; }
+.moment .mo-name { padding: calc(var(--u) * 1) calc(var(--u) * 5); font-size: calc(var(--u) * 9 * var(--ts)); font-weight: 800; color: var(--color-paper); background: var(--color-ink); }
+.moment.still .mo-card { translate: none; }
+.moment.still:is(.m-boss, .m-versus).short .mo-card { translate: 0 -50%; }
+
+/* Phụ đề nhường chỗ cho thẻ và cho trùm */
+#frame:has(.moment:not([hidden])) .captions { top: auto; bottom: calc(var(--u) * 34 * var(--ts, 1)); left: calc(var(--u) * 8); }
+
+/* Màn sập: cuộn băng ở trên, chữ ở dưới */
+.collapse.rewind { place-items: end center; padding-bottom: calc(var(--u) * 26); }
+.collapse.rewind p { margin: 0; text-align: center; text-wrap: balance; }
+
+/* Mẩu giấy ở góc: không chặn gì */
+.slips { position: absolute; right: calc(var(--u) * 8); top: calc(var(--u) * 34); max-width: calc(var(--u) * 190); pointer-events: none; }
+.slips[hidden] { display: none; }
+.slip { display: flex; flex-direction: column; align-items: flex-start; padding: calc(var(--u) * 4) calc(var(--u) * 7) calc(var(--u) * 5); font-family: var(--font-ui); color: var(--color-ink); background: var(--color-paper); border: calc(var(--u) * 1) solid var(--color-ink); border-left-width: calc(var(--u) * 4); translate: calc((1 - var(--in, 1)) * var(--u) * 210) 0; }
+.slip .mo-kicker { padding: 0; color: var(--color-control-focus); background: none; border: 0; font-size: calc(var(--u) * 7.6 * var(--ts)); }
+.slip .mo-title { font-size: calc(var(--u) * 9 * var(--ts)); font-weight: 700; line-height: 1.3; text-wrap: pretty; }
+/* Lời nhắc phím chờ cảnh xong rồi hiện tiếp */
+.battle:has(.moment:not([hidden])) .hud-hint { visibility: hidden; }

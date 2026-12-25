@@ -1,0 +1,6612 @@
+{
+  "scope": "c",
+  "start": "c.start",
+  "nodes": [
+    {
+      "id": "c.start",
+      "type": "checkpoint",
+      "next": "c.co.01"
+    },
+    {
+      "id": "c.co.01",
+      "type": "set",
+      "cond": {
+        "recruited": "quang"
+      },
+      "effects": [
+        {
+          "set": [
+            "c.co.quang",
+            true
+          ]
+        }
+      ],
+      "next": "c.vao.01"
+    },
+    {
+      "id": "c.vao.01",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.01",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993",
+        "cue": "cue.c.den_sang"
+      },
+      "next": "c.vao.02"
+    },
+    {
+      "id": "c.vao.02",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.02",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.03"
+    },
+    {
+      "id": "c.vao.03",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.04"
+    },
+    {
+      "id": "c.vao.04",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.04",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.05"
+    },
+    {
+      "id": "c.vao.05",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.65"
+    },
+    {
+      "id": "c.vao.65",
+      "type": "narrate",
+      "cond": {
+        "not": {
+          "eq": [
+            "$companion",
+            "dat"
+          ]
+        }
+      },
+      "textKey": "dlg.c.vao.65",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "dat"
+        ]
+      },
+      "next": "c.vao.06"
+    },
+    {
+      "id": "c.vao.06",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.06",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.07"
+    },
+    {
+      "id": "c.vao.07",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.07",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.khu.01",
+      "type": "checkpoint",
+      "next": "c.khu.02"
+    },
+    {
+      "id": "c.khu.02",
+      "type": "room",
+      "roomId": "room.c.zone_lop_hoc",
+      "outcomes": {
+        "door.nen_dau": "c.khu.03",
+        "door.giu_nen": "c.khu.04",
+        "door.lop_1993": "c.bangoi.01",
+        "door.hanh_lang_thu": "c.banve.01",
+        "door.ba_hang_den": "c.vach.23",
+        "exit.d2": "c.d2.01",
+        "door.shop": "c.nuoc.01",
+        "door.che_re": "c.vach.24",
+        "door.hien_xe": "c.cangxe.01",
+        "door.chau_cay": "c.yen_phut.01"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.khu.03",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.vao.13"
+          },
+          "next": "c.vao.15"
+        }
+      ],
+      "else": "c.vao.08"
+    },
+    {
+      "id": "c.vao.08",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.08",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.09"
+    },
+    {
+      "id": "c.vao.09",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.09",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.10"
+    },
+    {
+      "id": "c.vao.10",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.vao.10",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.11"
+    },
+    {
+      "id": "c.vao.11",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.vao.11",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.12"
+    },
+    {
+      "id": "c.vao.12",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "speakerId": "son",
+      "textKey": "dlg.c.vao.12",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.66"
+    },
+    {
+      "id": "c.vao.66",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.vao.66",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat",
+          "dat"
+        ]
+      },
+      "next": "c.vao.13"
+    },
+    {
+      "id": "c.vao.13",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.13",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.15"
+    },
+    {
+      "id": "c.vao.15",
+      "type": "room",
+      "roomId": "room.c.nen_dau",
+      "outcomes": {
+        "win": "c.vao.16"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.vao.16",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.16",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "unknown"
+        ],
+        "bg": "class1993",
+        "cue": "cue.c.phan_roi"
+      },
+      "next": "c.vao.17"
+    },
+    {
+      "id": "c.vao.17",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.17",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.18"
+    },
+    {
+      "id": "c.vao.18",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.18",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.19"
+    },
+    {
+      "id": "c.vao.19",
+      "type": "beat",
+      "ms": 700,
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.20"
+    },
+    {
+      "id": "c.vao.20",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.20",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.21"
+    },
+    {
+      "id": "c.vao.21",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.21",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.22"
+    },
+    {
+      "id": "c.vao.22",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.22",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.23"
+    },
+    {
+      "id": "c.vao.23",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.23",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.24"
+    },
+    {
+      "id": "c.vao.24",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.24",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.67"
+    },
+    {
+      "id": "c.vao.67",
+      "type": "narrate",
+      "cond": {
+        "not": {
+          "eq": [
+            "$companion",
+            "dat"
+          ]
+        }
+      },
+      "textKey": "dlg.c.vao.67",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat",
+          "dat"
+        ]
+      },
+      "next": "c.vao.68"
+    },
+    {
+      "id": "c.vao.68",
+      "type": "narrate",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "textKey": "dlg.c.vao.68",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat",
+          "dat"
+        ]
+      },
+      "next": "c.vao.27"
+    },
+    {
+      "id": "c.vao.27",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.27",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.57"
+    },
+    {
+      "id": "c.vao.57",
+      "type": "interact",
+      "interactionId": "ix.c.cho_nhay",
+      "outcomes": {
+        "mot_hai": "c.vao.58",
+        "hai_ba": "c.vao.30",
+        "ba_bon": "c.vao.59"
+      }
+    },
+    {
+      "id": "c.vao.58",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.58",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.vao.57"
+    },
+    {
+      "id": "c.vao.59",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.59",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.vao.57"
+    },
+    {
+      "id": "c.vao.30",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.30",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.31"
+    },
+    {
+      "id": "c.vao.31",
+      "type": "interact",
+      "interactionId": "ix.c.giang_lai",
+      "outcomes": {
+        "hien_nhien": "c.vao.32",
+        "cong_nhan": "c.vao.34",
+        "gia_su": "c.vao.36"
+      }
+    },
+    {
+      "id": "c.vao.32",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.32",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.33"
+    },
+    {
+      "id": "c.vao.33",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.33",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.31"
+    },
+    {
+      "id": "c.vao.34",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.34",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.35"
+    },
+    {
+      "id": "c.vao.35",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.35",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.31"
+    },
+    {
+      "id": "c.vao.36",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.36",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.37"
+    },
+    {
+      "id": "c.vao.37",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.37",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.60"
+    },
+    {
+      "id": "c.vao.60",
+      "type": "interact",
+      "interactionId": "ix.c.giang_lai_hai",
+      "outcomes": {
+        "ket": "c.vao.61",
+        "ve": "c.vao.62",
+        "lui": "c.vao.38"
+      }
+    },
+    {
+      "id": "c.vao.61",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.61",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.vao.60"
+    },
+    {
+      "id": "c.vao.62",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.62",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.vao.60"
+    },
+    {
+      "id": "c.vao.38",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.38",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.39"
+    },
+    {
+      "id": "c.vao.39",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.39",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.40"
+    },
+    {
+      "id": "c.vao.40",
+      "type": "beat",
+      "ms": 900,
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.41"
+    },
+    {
+      "id": "c.vao.41",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.41",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.42"
+    },
+    {
+      "id": "c.vao.42",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.42",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.khu.11"
+    },
+    {
+      "id": "c.khu.11",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.nen_dau",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.khu.04",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.vao.43"
+          },
+          "next": "c.vao.47"
+        }
+      ],
+      "else": "c.vao.43"
+    },
+    {
+      "id": "c.vao.43",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.43",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.44"
+    },
+    {
+      "id": "c.vao.44",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.44",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.47"
+    },
+    {
+      "id": "c.vao.47",
+      "type": "room",
+      "roomId": "room.c.giu_nen",
+      "outcomes": {
+        "win": "c.vao.48"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.vao.48",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.48",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.49"
+    },
+    {
+      "id": "c.vao.49",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vao.49",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.50"
+    },
+    {
+      "id": "c.vao.50",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.50",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.63"
+    },
+    {
+      "id": "c.vao.63",
+      "type": "interact",
+      "interactionId": "ix.c.danh_sach",
+      "outcomes": {
+        "doan": "c.vao.64",
+        "trong": "c.vao.53"
+      }
+    },
+    {
+      "id": "c.vao.64",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.64",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.vao.63"
+    },
+    {
+      "id": "c.vao.53",
+      "type": "narrate",
+      "textKey": "dlg.c.vao.53",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.54"
+    },
+    {
+      "id": "c.vao.54",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.vao.54",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.55"
+    },
+    {
+      "id": "c.vao.55",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.vao.55",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.vao.56"
+    },
+    {
+      "id": "c.vao.56",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.khu.12"
+    },
+    {
+      "id": "c.khu.12",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.giu_nen",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.bangoi.01",
+      "type": "checkpoint",
+      "next": "c.bangoi.02"
+    },
+    {
+      "id": "c.bangoi.02",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.02",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.01",
+      "type": "room",
+      "roomId": "room.c.lop_1993",
+      "outcomes": {
+        "look.bang": "c.lop.32",
+        "look.vo": "c.lop.33",
+        "look.tran": "c.lop.08",
+        "look.ban": "c.lop.16",
+        "look.cua_so": "c.lop.34",
+        "ngoi": "c.lop.31"
+      }
+    },
+    {
+      "id": "c.lop.32",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.xem_bang"
+          },
+          "next": "c.lop.35"
+        }
+      ],
+      "else": "c.lop.03"
+    },
+    {
+      "id": "c.lop.35",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.35",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.03",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.03",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.38"
+    },
+    {
+      "id": "c.lop.38",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_bang",
+            true
+          ]
+        }
+      ],
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.33",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.xem_vo"
+          },
+          "next": "c.lop.36"
+        }
+      ],
+      "else": "c.lop.06"
+    },
+    {
+      "id": "c.lop.36",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.36",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.06",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.06",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.07"
+    },
+    {
+      "id": "c.lop.07",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.07",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.39"
+    },
+    {
+      "id": "c.lop.39",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_vo",
+            true
+          ]
+        }
+      ],
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.08",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.den_dau_treo"
+          },
+          "next": "c.lop.27"
+        }
+      ],
+      "else": "c.lop.09"
+    },
+    {
+      "id": "c.lop.09",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.09",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.10"
+    },
+    {
+      "id": "c.lop.10",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.10",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.11"
+    },
+    {
+      "id": "c.lop.11",
+      "type": "interact",
+      "interactionId": "ix.c.moc_tran",
+      "outcomes": {
+        "may_chieu": "c.lop.12",
+        "quat": "c.lop.13",
+        "den_dau": "c.lop.14",
+        "cancel": "c.lop.01"
+      }
+    },
+    {
+      "id": "c.lop.12",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.12",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.11"
+    },
+    {
+      "id": "c.lop.13",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.13",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.11"
+    },
+    {
+      "id": "c.lop.14",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.14",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.15"
+    },
+    {
+      "id": "c.lop.15",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.egg.den_dau",
+            true
+          ]
+        },
+        {
+          "set": [
+            "c.den_dau_treo",
+            true
+          ]
+        },
+        {
+          "journal": "c.egg_den_dau"
+        }
+      ],
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.16",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.xong_cham"
+          },
+          "next": "c.lop.27"
+        }
+      ],
+      "else": "c.lop.17"
+    },
+    {
+      "id": "c.lop.17",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.17",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.18"
+    },
+    {
+      "id": "c.lop.18",
+      "type": "interact",
+      "interactionId": "ix.c.bon_cham",
+      "outcomes": {
+        "trai": "c.lop.19",
+        "giua": "c.lop.19",
+        "mot": "c.lop.20",
+        "cancel": "c.lop.01"
+      }
+    },
+    {
+      "id": "c.lop.19",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.19",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.18"
+    },
+    {
+      "id": "c.lop.20",
+      "type": "interact",
+      "interactionId": "ix.c.noi_cham",
+      "outcomes": {
+        "noi": "c.lop.21"
+      }
+    },
+    {
+      "id": "c.lop.21",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.21",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.23"
+    },
+    {
+      "id": "c.lop.23",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.egg.bon_cham",
+            true
+          ]
+        },
+        {
+          "set": [
+            "c.xong_cham",
+            true
+          ]
+        },
+        {
+          "journal": "c.egg_bon_cham"
+        }
+      ],
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.34",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.xem_san"
+          },
+          "next": "c.lop.37"
+        }
+      ],
+      "else": "c.lop.25"
+    },
+    {
+      "id": "c.lop.37",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.37",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.25",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.25",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.40"
+    },
+    {
+      "id": "c.lop.40",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_san",
+            true
+          ]
+        }
+      ],
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.27",
+      "type": "narrate",
+      "textKey": "dlg.c.lop.27",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.lop.01"
+    },
+    {
+      "id": "c.lop.31",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xong_cham",
+            false
+          ]
+        },
+        {
+          "set": [
+            "c.xem_bang",
+            false
+          ]
+        },
+        {
+          "set": [
+            "c.xem_vo",
+            false
+          ]
+        },
+        {
+          "set": [
+            "c.xem_san",
+            false
+          ]
+        }
+      ],
+      "next": "c.bangoi.16"
+    },
+    {
+      "id": "c.bangoi.16",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.16",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.03"
+    },
+    {
+      "id": "c.bangoi.03",
+      "type": "line",
+      "speakerId": "mien",
+      "textKey": "dlg.c.bangoi.03",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.04"
+    },
+    {
+      "id": "c.bangoi.04",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.04",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.05"
+    },
+    {
+      "id": "c.bangoi.05",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.05",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.06"
+    },
+    {
+      "id": "c.bangoi.06",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.06",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.17"
+    },
+    {
+      "id": "c.bangoi.17",
+      "type": "interact",
+      "interactionId": "ix.c.cam_but",
+      "outcomes": {
+        "ghi": "c.bangoi.19",
+        "yen": "c.bangoi.07"
+      }
+    },
+    {
+      "id": "c.bangoi.19",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.19",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.20"
+    },
+    {
+      "id": "c.bangoi.20",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.20",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.17"
+    },
+    {
+      "id": "c.bangoi.07",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.07",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.24"
+    },
+    {
+      "id": "c.bangoi.24",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.24",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.08"
+    },
+    {
+      "id": "c.bangoi.08",
+      "type": "beat",
+      "ms": 1800,
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.10"
+    },
+    {
+      "id": "c.bangoi.10",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.10",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.21"
+    },
+    {
+      "id": "c.bangoi.21",
+      "type": "interact",
+      "interactionId": "ix.c.ben_le",
+      "outcomes": {
+        "chep": "c.bangoi.22",
+        "vach": "c.bangoi.11"
+      }
+    },
+    {
+      "id": "c.bangoi.22",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.22",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.23"
+    },
+    {
+      "id": "c.bangoi.23",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.23",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "loc",
+          "mien"
+        ]
+      },
+      "next": "c.bangoi.21"
+    },
+    {
+      "id": "c.bangoi.11",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.11",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.12"
+    },
+    {
+      "id": "c.bangoi.12",
+      "type": "line",
+      "speakerId": "mien",
+      "textKey": "dlg.c.bangoi.12",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.13"
+    },
+    {
+      "id": "c.bangoi.13",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.bangoi.13",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.14"
+    },
+    {
+      "id": "c.bangoi.14",
+      "type": "beat",
+      "ms": 900,
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.bangoi.15"
+    },
+    {
+      "id": "c.bangoi.15",
+      "type": "narrate",
+      "textKey": "dlg.c.bangoi.15",
+      "stage": {
+        "cast": [
+          "loc",
+          "mien"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.01"
+    },
+    {
+      "id": "c.doichieu.01",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.doichieu.01",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.03"
+    },
+    {
+      "id": "c.doichieu.03",
+      "type": "line",
+      "speakerId": "loc",
+      "textKey": "dlg.c.doichieu.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "mode": "tape"
+      },
+      "next": "c.doichieu.04"
+    },
+    {
+      "id": "c.doichieu.04",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.04",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "mode": "tape",
+        "cue": "cue.c.bang_nhay"
+      },
+      "next": "c.doichieu.05"
+    },
+    {
+      "id": "c.doichieu.05",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.doichieu.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.06"
+    },
+    {
+      "id": "c.doichieu.06",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.06",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.07"
+    },
+    {
+      "id": "c.doichieu.07",
+      "type": "interact",
+      "interactionId": "ix.c.doi_vach",
+      "outcomes": {
+        "dau": "c.doichieu.08",
+        "nhay": "c.doichieu.09",
+        "cuoi": "c.doichieu.08"
+      }
+    },
+    {
+      "id": "c.doichieu.08",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.08",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.07"
+    },
+    {
+      "id": "c.doichieu.09",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.09",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "mode": "ink"
+      },
+      "next": "c.doichieu.10"
+    },
+    {
+      "id": "c.doichieu.10",
+      "type": "set",
+      "effects": [
+        {
+          "evidence": [
+            "ev.cut_is_question",
+            "confirmed"
+          ]
+        },
+        {
+          "journal": "c.vach_cua_mien"
+        }
+      ],
+      "next": "c.doichieu.12"
+    },
+    {
+      "id": "c.doichieu.12",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.doichieu.12",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.13"
+    },
+    {
+      "id": "c.doichieu.13",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.doichieu.13",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.16"
+    },
+    {
+      "id": "c.doichieu.16",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.doichieu.16",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.17"
+    },
+    {
+      "id": "c.doichieu.17",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.doichieu.17",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.18"
+    },
+    {
+      "id": "c.doichieu.18",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.doichieu.18",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.20"
+    },
+    {
+      "id": "c.doichieu.20",
+      "type": "interact",
+      "interactionId": "ix.c.chu_tat",
+      "outcomes": {
+        "viet": "c.doichieu.21",
+        "lat": "c.doichieu.19"
+      }
+    },
+    {
+      "id": "c.doichieu.21",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.21",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.khu.13"
+    },
+    {
+      "id": "c.doichieu.19",
+      "type": "narrate",
+      "textKey": "dlg.c.doichieu.19",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.doichieu.22"
+    },
+    {
+      "id": "c.doichieu.22",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.hn_voi_ai",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.13"
+    },
+    {
+      "id": "c.khu.13",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.lop_1993",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.banve.01",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.banve.25"
+          },
+          "next": "c.banve.30"
+        }
+      ],
+      "else": "c.banve.02"
+    },
+    {
+      "id": "c.banve.02",
+      "type": "narrate",
+      "textKey": "dlg.c.banve.02",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "cue": "cue.c.giay_truot"
+      },
+      "next": "c.banve.03"
+    },
+    {
+      "id": "c.banve.03",
+      "type": "line",
+      "speakerId": "thu",
+      "textKey": "dlg.c.banve.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "mode": "message"
+      },
+      "next": "c.banve.05"
+    },
+    {
+      "id": "c.banve.05",
+      "type": "line",
+      "speakerId": "thu",
+      "textKey": "dlg.c.banve.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "mode": "message"
+      },
+      "next": "c.banve.36"
+    },
+    {
+      "id": "c.banve.36",
+      "type": "interact",
+      "interactionId": "ix.c.soi_to",
+      "outcomes": {
+        "soi": "c.siso.01"
+      }
+    },
+    {
+      "id": "c.siso.01",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.01",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "mode": "ink"
+      },
+      "next": "c.siso.02"
+    },
+    {
+      "id": "c.siso.02",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.02",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "mode": "ink"
+      },
+      "next": "c.siso.03"
+    },
+    {
+      "id": "c.siso.03",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.03",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.04"
+    },
+    {
+      "id": "c.siso.04",
+      "type": "interact",
+      "interactionId": "ix.c.nguoi_thu_tu",
+      "outcomes": {
+        "bang": "c.siso.05",
+        "vo": "c.siso.05",
+        "giua": "c.siso.05",
+        "tuong": "c.siso.06"
+      }
+    },
+    {
+      "id": "c.siso.05",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.05",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.04"
+    },
+    {
+      "id": "c.siso.06",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.06",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.07"
+    },
+    {
+      "id": "c.siso.07",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.siso.07",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.12"
+    },
+    {
+      "id": "c.siso.12",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.siso.12",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat",
+          "dat"
+        ]
+      },
+      "next": "c.siso.08"
+    },
+    {
+      "id": "c.siso.08",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.siso.08",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.09"
+    },
+    {
+      "id": "c.siso.09",
+      "type": "interact",
+      "interactionId": "ix.c.tra_ghe",
+      "outcomes": {
+        "trong": "c.siso.10"
+      }
+    },
+    {
+      "id": "c.siso.10",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.10",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.13"
+    },
+    {
+      "id": "c.siso.13",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.13",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ],
+        "mode": "ink"
+      },
+      "next": "c.siso.14"
+    },
+    {
+      "id": "c.siso.14",
+      "type": "interact",
+      "interactionId": "ix.c.loi_dien",
+      "outcomes": {
+        "hoi": "c.siso.15",
+        "not": "c.siso.16",
+        "chen": "c.siso.17"
+      }
+    },
+    {
+      "id": "c.siso.15",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.15",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.14"
+    },
+    {
+      "id": "c.siso.16",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.16",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.14"
+    },
+    {
+      "id": "c.siso.17",
+      "type": "line",
+      "speakerId": "paradox",
+      "textKey": "dlg.c.siso.17",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.18"
+    },
+    {
+      "id": "c.siso.18",
+      "type": "narrate",
+      "textKey": "dlg.c.siso.18",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.19"
+    },
+    {
+      "id": "c.siso.19",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.siso.19",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "last_seat"
+        ]
+      },
+      "next": "c.siso.20"
+    },
+    {
+      "id": "c.siso.20",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.bat_loi_dien",
+            true
+          ]
+        },
+        {
+          "journal": "c.loi_dien"
+        }
+      ],
+      "next": "c.siso.11"
+    },
+    {
+      "id": "c.siso.11",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.tra_ghe_trong",
+            true
+          ]
+        },
+        {
+          "journal": "c.ghe_dien"
+        }
+      ],
+      "next": "c.banve.07"
+    },
+    {
+      "id": "c.banve.07",
+      "type": "line",
+      "speakerId": "kien",
+      "textKey": "dlg.c.banve.07",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "mode": "message"
+      },
+      "next": "c.banve.08"
+    },
+    {
+      "id": "c.banve.08",
+      "type": "line",
+      "speakerId": "kien",
+      "textKey": "dlg.c.banve.08",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "mode": "message"
+      },
+      "next": "c.banve.09"
+    },
+    {
+      "id": "c.banve.09",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.banve.09",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.10"
+    },
+    {
+      "id": "c.banve.10",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.banve.10",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.11"
+    },
+    {
+      "id": "c.banve.11",
+      "type": "narrate",
+      "textKey": "dlg.c.banve.11",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.13"
+    },
+    {
+      "id": "c.banve.13",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.banve.13",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.14"
+    },
+    {
+      "id": "c.banve.14",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.14",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.37"
+    },
+    {
+      "id": "c.banve.37",
+      "type": "interact",
+      "interactionId": "ix.c.giu_thuoc",
+      "outcomes": {
+        "do": "c.banve.15"
+      }
+    },
+    {
+      "id": "c.banve.15",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.15",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.16"
+    },
+    {
+      "id": "c.banve.16",
+      "type": "interact",
+      "interactionId": "ix.c.hai_ban_ve",
+      "outcomes": {
+        "khop": "c.banve.17"
+      }
+    },
+    {
+      "id": "c.banve.17",
+      "type": "narrate",
+      "textKey": "dlg.c.banve.17",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1",
+        "mode": "ink"
+      },
+      "next": "c.banve.18"
+    },
+    {
+      "id": "c.banve.18",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.18",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.19"
+    },
+    {
+      "id": "c.banve.19",
+      "type": "set",
+      "effects": [
+        {
+          "journal": "c.cua_1995"
+        },
+        {
+          "set": [
+            "c.cua_1995",
+            true
+          ]
+        }
+      ],
+      "next": "c.banve.20"
+    },
+    {
+      "id": "c.banve.20",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.banve.20",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.21"
+    },
+    {
+      "id": "c.banve.21",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.21",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.23"
+    },
+    {
+      "id": "c.banve.23",
+      "type": "narrate",
+      "textKey": "dlg.c.banve.23",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.25"
+    },
+    {
+      "id": "c.banve.25",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.25",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.26"
+    },
+    {
+      "id": "c.banve.26",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.banve.26",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.27"
+    },
+    {
+      "id": "c.banve.27",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.banve.27",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.28"
+    },
+    {
+      "id": "c.banve.28",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "speakerId": "son",
+      "textKey": "dlg.c.banve.28",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.38"
+    },
+    {
+      "id": "c.banve.38",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.banve.38",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat"
+        ]
+      },
+      "next": "c.banve.30"
+    },
+    {
+      "id": "c.banve.30",
+      "type": "room",
+      "roomId": "room.c.hanh_lang_thu",
+      "outcomes": {
+        "win": "c.banve.31"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.banve.31",
+      "type": "narrate",
+      "textKey": "dlg.c.banve.31",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.32"
+    },
+    {
+      "id": "c.banve.32",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.32",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.33"
+    },
+    {
+      "id": "c.banve.33",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.banve.33",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.34"
+    },
+    {
+      "id": "c.banve.34",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.banve.34",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.banve.35"
+    },
+    {
+      "id": "c.banve.35",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.moi.01"
+    },
+    {
+      "id": "c.moi.01",
+      "type": "checkpoint",
+      "next": "c.moi.02"
+    },
+    {
+      "id": "c.moi.02",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.02",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.03"
+    },
+    {
+      "id": "c.moi.03",
+      "type": "line",
+      "speakerId": "tung",
+      "textKey": "dlg.c.moi.03",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.04"
+    },
+    {
+      "id": "c.moi.04",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.04",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.05"
+    },
+    {
+      "id": "c.moi.05",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.05",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.06"
+    },
+    {
+      "id": "c.moi.06",
+      "type": "interact",
+      "interactionId": "ix.c.buoi_tron",
+      "outcomes": {
+        "buoc_ba": "c.moi.07",
+        "cau_hoi": "c.moi.08",
+        "xong": "c.moi.10"
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      }
+    },
+    {
+      "id": "c.moi.07",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.07",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.06"
+    },
+    {
+      "id": "c.moi.08",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.moi.08",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.09"
+    },
+    {
+      "id": "c.moi.09",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.09",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.06"
+    },
+    {
+      "id": "c.moi.10",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.10",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.11"
+    },
+    {
+      "id": "c.moi.11",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.11",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.12"
+    },
+    {
+      "id": "c.moi.12",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.12",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.13"
+    },
+    {
+      "id": "c.moi.13",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.moi.13",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.14"
+    },
+    {
+      "id": "c.moi.14",
+      "type": "line",
+      "speakerId": "linh",
+      "textKey": "dlg.c.moi.14",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.15"
+    },
+    {
+      "id": "c.moi.15",
+      "type": "line",
+      "speakerId": "son",
+      "textKey": "dlg.c.moi.15",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.16"
+    },
+    {
+      "id": "c.moi.16",
+      "type": "line",
+      "speakerId": "dat",
+      "textKey": "dlg.c.moi.16",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.17"
+    },
+    {
+      "id": "c.moi.17",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.17",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.18"
+    },
+    {
+      "id": "c.moi.18",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.moi.18",
+      "cond": {
+        "eq": [
+          "$companion",
+          ""
+        ]
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.19"
+    },
+    {
+      "id": "c.moi.19",
+      "type": "choice",
+      "promptKey": "choice.c.moi.19.prompt",
+      "options": [
+        {
+          "id": "diem",
+          "textKey": "choice.c.moi.19.diem",
+          "previewKeys": [
+            "preview.c.moi.19.diem.1",
+            "preview.c.moi.19.diem.2"
+          ],
+          "effects": [
+            {
+              "set": [
+                "c.khep.nhan",
+                true
+              ]
+            }
+          ],
+          "next": "c.moi.20"
+        },
+        {
+          "id": "tra",
+          "textKey": "choice.c.moi.19.tra",
+          "previewKeys": [
+            "preview.c.moi.19.tra.1"
+          ],
+          "next": "c.moi.24"
+        }
+      ],
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      }
+    },
+    {
+      "id": "c.moi.20",
+      "type": "interact",
+      "interactionId": "ix.c.diem_ho",
+      "outcomes": {
+        "done": "c.moi.21"
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      }
+    },
+    {
+      "id": "c.moi.21",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.21",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.22"
+    },
+    {
+      "id": "c.moi.22",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.moi.23"
+    },
+    {
+      "id": "c.moi.23",
+      "type": "line",
+      "speakerId": "tung",
+      "textKey": "dlg.c.moi.23",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.27"
+    },
+    {
+      "id": "c.moi.24",
+      "type": "interact",
+      "interactionId": "ix.c.tra_but",
+      "outcomes": {
+        "done": "c.moi.25"
+      },
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      }
+    },
+    {
+      "id": "c.moi.25",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.25",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.26"
+    },
+    {
+      "id": "c.moi.26",
+      "type": "line",
+      "speakerId": "huan",
+      "textKey": "dlg.c.moi.26",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.27"
+    },
+    {
+      "id": "c.moi.27",
+      "type": "narrate",
+      "textKey": "dlg.c.moi.27",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.28"
+    },
+    {
+      "id": "c.moi.28",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.moi.28",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.29"
+    },
+    {
+      "id": "c.moi.29",
+      "type": "line",
+      "speakerId": "tung",
+      "textKey": "dlg.c.moi.29",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "tung",
+          "huan"
+        ]
+      },
+      "next": "c.moi.30"
+    },
+    {
+      "id": "c.moi.30",
+      "type": "set",
+      "effects": [
+        {
+          "journal": "c.don_12"
+        }
+      ],
+      "next": "c.vach.01"
+    },
+    {
+      "id": "c.vach.01",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.01",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.02"
+    },
+    {
+      "id": "c.vach.02",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.02",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.03"
+    },
+    {
+      "id": "c.vach.03",
+      "type": "line",
+      "speakerId": "vy",
+      "textKey": "dlg.c.vach.03",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.khu.15"
+    },
+    {
+      "id": "c.khu.15",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.hanh_lang_thu",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.vach.23",
+      "cond": {
+        "not": {
+          "seen": "c.vach.23"
+        }
+      },
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.vach.23",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ]
+      },
+      "next": "c.vach.04"
+    },
+    {
+      "id": "c.vach.04",
+      "type": "choice",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "options": [
+        {
+          "id": "doi",
+          "textKey": "choice.c.vach.04.doi",
+          "previewKeys": [
+            "preview.c.vach.04.doi.1"
+          ],
+          "next": "c.vach.24"
+        },
+        {
+          "id": "nay",
+          "textKey": "choice.c.vach.04.nay",
+          "previewKeys": [
+            "preview.c.vach.04.nay.1"
+          ],
+          "next": "c.vach.09"
+        }
+      ],
+      "promptKey": "choice.c.vach.04.prompt"
+    },
+    {
+      "id": "c.vach.24",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.vach.05"
+          },
+          "next": "c.vach.20"
+        }
+      ],
+      "else": "c.vach.05"
+    },
+    {
+      "id": "c.vach.05",
+      "type": "line",
+      "speakerId": "vy",
+      "textKey": "dlg.c.vach.05",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ]
+      },
+      "next": "c.vach.20"
+    },
+    {
+      "id": "c.vach.20",
+      "type": "room",
+      "roomId": "room.c.che_re",
+      "outcomes": {
+        "win": "c.vach.21"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.vach.21",
+      "type": "interact",
+      "interactionId": "ix.c.re_moc",
+      "outcomes": {
+        "moc": "c.vach.06"
+      }
+    },
+    {
+      "id": "c.vach.06",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.06",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.07"
+    },
+    {
+      "id": "c.vach.07",
+      "type": "line",
+      "speakerId": "vy",
+      "textKey": "dlg.c.vach.07",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.22"
+    },
+    {
+      "id": "c.vach.22",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.side.re_cay",
+            true
+          ]
+        },
+        {
+          "journal": "c.side_re_cay"
+        }
+      ],
+      "next": "c.vach.08"
+    },
+    {
+      "id": "c.vach.08",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.vach.12"
+    },
+    {
+      "id": "c.vach.09",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.09",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.10"
+    },
+    {
+      "id": "c.vach.10",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.vach.10",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.11"
+    },
+    {
+      "id": "c.vach.11",
+      "type": "line",
+      "speakerId": "vy",
+      "textKey": "dlg.c.vach.11",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.12"
+    },
+    {
+      "id": "c.vach.12",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.12",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1",
+        "cue": "cue.c.gio_lua"
+      },
+      "next": "c.vach.13"
+    },
+    {
+      "id": "c.vach.13",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.13",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.27"
+    },
+    {
+      "id": "c.vach.27",
+      "type": "interact",
+      "interactionId": "ix.c.dang_nhap",
+      "outcomes": {
+        "go": "c.vach.28",
+        "cho": "c.vach.14"
+      }
+    },
+    {
+      "id": "c.vach.28",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.28",
+      "stage": {
+        "bg": "t1",
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ]
+      },
+      "next": "c.vach.27"
+    },
+    {
+      "id": "c.vach.14",
+      "type": "beat",
+      "ms": 1200,
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.15"
+    },
+    {
+      "id": "c.vach.15",
+      "type": "narrate",
+      "textKey": "dlg.c.vach.15",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.16"
+    },
+    {
+      "id": "c.vach.16",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.vach.16",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.17"
+    },
+    {
+      "id": "c.vach.17",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.vach.17",
+      "stage": {
+        "cast": [
+          "an",
+          "mai",
+          "vy"
+        ],
+        "bg": "t1"
+      },
+      "next": "c.vach.25"
+    },
+    {
+      "id": "c.vach.25",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.che_re",
+            true
+          ]
+        }
+      ],
+      "next": "c.den.01"
+    },
+    {
+      "id": "c.cangxe.01",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.cangxe.01",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen"
+        ]
+      },
+      "next": "c.cangxe.02"
+    },
+    {
+      "id": "c.cangxe.02",
+      "type": "choice",
+      "promptKey": "choice.c.cangxe.02.prompt",
+      "options": [
+        {
+          "id": "xem",
+          "textKey": "choice.c.cangxe.02.xem",
+          "next": "c.cangxe.03"
+        },
+        {
+          "id": "sau",
+          "textKey": "choice.c.cangxe.02.sau",
+          "next": "c.khu.01"
+        }
+      ],
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.03",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.03",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.04"
+    },
+    {
+      "id": "c.cangxe.04",
+      "type": "interact",
+      "interactionId": "ix.c.rut_giac",
+      "outcomes": {
+        "rut": "c.cangxe.05"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.05",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.05",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.06"
+    },
+    {
+      "id": "c.cangxe.06",
+      "type": "line",
+      "speakerId": "dat",
+      "textKey": "dlg.c.cangxe.06",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "dat"
+        ]
+      },
+      "next": "c.cangxe.07"
+    },
+    {
+      "id": "c.cangxe.07",
+      "type": "interact",
+      "interactionId": "ix.c.nhan_xe",
+      "outcomes": {
+        "ao_mua": "c.cangxe.08",
+        "giua": "c.cangxe.09",
+        "ngoai": "c.cangxe.10"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.08",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.08",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.07"
+    },
+    {
+      "id": "c.cangxe.09",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.09",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.07"
+    },
+    {
+      "id": "c.cangxe.10",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.10",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.11"
+    },
+    {
+      "id": "c.cangxe.11",
+      "type": "interact",
+      "interactionId": "ix.c.moc_xe",
+      "outcomes": {
+        "done": "c.cangxe.12"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.12",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.12",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.13"
+    },
+    {
+      "id": "c.cangxe.13",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.cangxe.13",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.14"
+    },
+    {
+      "id": "c.cangxe.14",
+      "type": "interact",
+      "interactionId": "ix.c.vet_la",
+      "outcomes": {
+        "yen": "c.cangxe.15",
+        "lo": "c.cangxe.16"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.15",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.15",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.14"
+    },
+    {
+      "id": "c.cangxe.16",
+      "type": "line",
+      "speakerId": "paradox",
+      "textKey": "dlg.c.cangxe.16",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.17"
+    },
+    {
+      "id": "c.cangxe.17",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.17",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.cangxe.18"
+    },
+    {
+      "id": "c.cangxe.18",
+      "type": "interact",
+      "interactionId": "ix.c.be_xe",
+      "outcomes": {
+        "done": "c.cangxe.19"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an"
+        ]
+      }
+    },
+    {
+      "id": "c.cangxe.19",
+      "type": "narrate",
+      "textKey": "dlg.c.cangxe.19",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen"
+        ]
+      },
+      "next": "c.cangxe.20"
+    },
+    {
+      "id": "c.cangxe.20",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.cangxe.20",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen"
+        ]
+      },
+      "next": "c.cangxe.21"
+    },
+    {
+      "id": "c.cangxe.21",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.side.cang_xe",
+            true
+          ]
+        },
+        {
+          "set": [
+            "c.bat_may_sai",
+            true
+          ]
+        },
+        {
+          "journal": "c.side_cang_xe"
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.yen_phut.01",
+      "type": "checkpoint",
+      "next": "c.yen_phut.02"
+    },
+    {
+      "id": "c.yen_phut.02",
+      "type": "narrate",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "textKey": "dlg.c.yen_phut.02",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.03"
+    },
+    {
+      "id": "c.yen_phut.03",
+      "type": "narrate",
+      "cond": {
+        "not": {
+          "eq": [
+            "$companion",
+            "quang"
+          ]
+        }
+      },
+      "textKey": "dlg.c.yen_phut.03",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.04"
+    },
+    {
+      "id": "c.yen_phut.04",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.yen_phut.04",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.05"
+    },
+    {
+      "id": "c.yen_phut.05",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.05",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.06"
+    },
+    {
+      "id": "c.yen_phut.06",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.yen_phut.06",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.07"
+    },
+    {
+      "id": "c.yen_phut.07",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.yen_phut.07",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.08"
+    },
+    {
+      "id": "c.yen_phut.08",
+      "type": "choice",
+      "promptKey": "choice.c.yen_phut.08.prompt",
+      "options": [
+        {
+          "id": "nap",
+          "textKey": "choice.c.yen_phut.08.nap",
+          "previewKeys": [
+            "preview.c.yen_phut.08.nap.1"
+          ],
+          "next": "c.yen_phut.09"
+        },
+        {
+          "id": "sau",
+          "textKey": "choice.c.yen_phut.08.sau",
+          "previewKeys": [
+            "preview.c.yen_phut.08.sau.1"
+          ],
+          "next": "c.khu.01"
+        }
+      ],
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      }
+    },
+    {
+      "id": "c.yen_phut.09",
+      "type": "room",
+      "roomId": "room.c.yen_phut",
+      "outcomes": {
+        "win": "c.yen_phut.10"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.yen_phut.10",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.10",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.11"
+    },
+    {
+      "id": "c.yen_phut.11",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.yen_phut.11",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.12"
+    },
+    {
+      "id": "c.yen_phut.12",
+      "type": "choice",
+      "promptKey": "choice.c.yen_phut.12.prompt",
+      "options": [
+        {
+          "id": "im",
+          "textKey": "choice.c.yen_phut.12.im",
+          "previewKeys": [
+            "preview.c.yen_phut.12.im.1"
+          ],
+          "next": "c.yen_phut.13"
+        },
+        {
+          "id": "canh",
+          "textKey": "choice.c.yen_phut.12.canh",
+          "previewKeys": [
+            "preview.c.yen_phut.12.canh.1"
+          ],
+          "next": "c.yen_phut.16"
+        },
+        {
+          "id": "mot_minh",
+          "textKey": "choice.c.yen_phut.12.mot_minh",
+          "previewKeys": [
+            "preview.c.yen_phut.12.mot_minh.1"
+          ],
+          "next": "c.khu.01"
+        }
+      ],
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      }
+    },
+    {
+      "id": "c.yen_phut.13",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.13",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.14"
+    },
+    {
+      "id": "c.yen_phut.14",
+      "type": "room",
+      "roomId": "room.c.yen_phut_2",
+      "outcomes": {
+        "win": "c.yen_phut.15"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.yen_phut.15",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.15",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.12"
+    },
+    {
+      "id": "c.yen_phut.16",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.16",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.17"
+    },
+    {
+      "id": "c.yen_phut.17",
+      "type": "room",
+      "roomId": "room.c.ngoi_canh",
+      "outcomes": {
+        "win": "c.yen_phut.18"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.yen_phut.18",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.18",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.19"
+    },
+    {
+      "id": "c.yen_phut.19",
+      "type": "beat",
+      "ms": 1600,
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.20"
+    },
+    {
+      "id": "c.yen_phut.20",
+      "type": "interact",
+      "interactionId": "ix.c.dung_day",
+      "outcomes": {
+        "done": "c.yen_phut.21"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      }
+    },
+    {
+      "id": "c.yen_phut.21",
+      "type": "narrate",
+      "textKey": "dlg.c.yen_phut.21",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.22"
+    },
+    {
+      "id": "c.yen_phut.22",
+      "type": "beat",
+      "ms": 1200,
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.23"
+    },
+    {
+      "id": "c.yen_phut.23",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.yen_phut.23",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.24"
+    },
+    {
+      "id": "c.yen_phut.24",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.yen_phut.24",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.25"
+    },
+    {
+      "id": "c.yen_phut.25",
+      "type": "line",
+      "speakerId": "quang",
+      "textKey": "dlg.c.yen_phut.25",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "quang"
+        ]
+      },
+      "next": "c.yen_phut.26"
+    },
+    {
+      "id": "c.yen_phut.26",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.side.ngoi_yen",
+            true
+          ]
+        },
+        {
+          "journal": "c.side_ngoi_yen"
+        }
+      ],
+      "next": "c.yen_phut.27"
+    },
+    {
+      "id": "c.yen_phut.27",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.den.01",
+      "type": "checkpoint",
+      "next": "c.den.02"
+    },
+    {
+      "id": "c.den.02",
+      "type": "narrate",
+      "textKey": "dlg.c.den.02",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.36"
+    },
+    {
+      "id": "c.den.36",
+      "cond": {
+        "flag": "c.side.cang_xe"
+      },
+      "type": "narrate",
+      "textKey": "dlg.c.den.36",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.01"
+    },
+    {
+      "id": "c.boctem.01",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "all": [
+              {
+                "flag": "c.khep.nhan"
+              },
+              {
+                "not": {
+                  "flag": "c.khep.boc"
+                }
+              }
+            ]
+          },
+          "next": "c.boctem.02"
+        }
+      ],
+      "else": "c.den.03"
+    },
+    {
+      "id": "c.boctem.02",
+      "type": "narrate",
+      "textKey": "dlg.c.boctem.02",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.03"
+    },
+    {
+      "id": "c.boctem.03",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.boctem.03",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.04"
+    },
+    {
+      "id": "c.boctem.04",
+      "type": "narrate",
+      "textKey": "dlg.c.boctem.04",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.05"
+    },
+    {
+      "id": "c.boctem.05",
+      "type": "interact",
+      "interactionId": "ix.c.boc_tem",
+      "outcomes": {
+        "done": "c.boctem.06"
+      },
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      }
+    },
+    {
+      "id": "c.boctem.06",
+      "type": "narrate",
+      "textKey": "dlg.c.boctem.06",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.07"
+    },
+    {
+      "id": "c.boctem.07",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.boctem.07",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.boctem.08"
+    },
+    {
+      "id": "c.boctem.08",
+      "type": "room",
+      "roomId": "room.c.dung_lai_bac",
+      "outcomes": {
+        "win": "c.boctem.09"
+      },
+      "onLose": "c.hub.01"
+    },
+    {
+      "id": "c.boctem.09",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khep.boc",
+            true
+          ]
+        }
+      ],
+      "next": "c.boctem.10"
+    },
+    {
+      "id": "c.boctem.10",
+      "type": "checkpoint",
+      "next": "c.den.03"
+    },
+    {
+      "id": "c.den.03",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.den.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.05",
+      "type": "room",
+      "roomId": "room.c.ba_hang_den",
+      "outcomes": {
+        "look.tuong": "c.den.25",
+        "look.may": "c.den.08",
+        "look.cong_tac": "c.den.33",
+        "xong": "c.den.12"
+      }
+    },
+    {
+      "id": "c.den.25",
+      "cond": {
+        "flag": "c.xem_tuong"
+      },
+      "type": "narrate",
+      "textKey": "dlg.c.den.25",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.den.06"
+    },
+    {
+      "id": "c.den.06",
+      "cond": {
+        "not": {
+          "flag": "c.xem_tuong"
+        }
+      },
+      "type": "narrate",
+      "textKey": "dlg.c.den.06",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.07"
+    },
+    {
+      "id": "c.den.07",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_tuong",
+            true
+          ]
+        }
+      ],
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.08",
+      "type": "narrate",
+      "cond": {
+        "flag": "c.xem_may"
+      },
+      "textKey": "dlg.c.den.08",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.09"
+    },
+    {
+      "id": "c.den.09",
+      "type": "narrate",
+      "cond": {
+        "not": {
+          "flag": "c.xem_may"
+        }
+      },
+      "textKey": "dlg.c.den.09",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "cue": "cue.c.so_dem"
+      },
+      "next": "c.den.10"
+    },
+    {
+      "id": "c.den.10",
+      "type": "narrate",
+      "cond": {
+        "not": {
+          "flag": "c.xem_may"
+        }
+      },
+      "textKey": "dlg.c.den.10",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.11"
+    },
+    {
+      "id": "c.den.11",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_may",
+            true
+          ]
+        }
+      ],
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.33",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.xem_cong_tac"
+          },
+          "next": "c.den.34"
+        }
+      ],
+      "else": "c.den.28"
+    },
+    {
+      "id": "c.den.34",
+      "type": "narrate",
+      "textKey": "dlg.c.den.34",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.28",
+      "type": "narrate",
+      "textKey": "dlg.c.den.28",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.den.35"
+    },
+    {
+      "id": "c.den.35",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.xem_cong_tac",
+            true
+          ]
+        }
+      ],
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.12",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "all": [
+              {
+                "flag": "c.xem_tuong"
+              },
+              {
+                "flag": "c.xem_may"
+              }
+            ]
+          },
+          "next": "c.den.13"
+        }
+      ],
+      "else": "c.den.30"
+    },
+    {
+      "id": "c.den.30",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.den.30",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.den.05"
+    },
+    {
+      "id": "c.den.13",
+      "type": "interact",
+      "interactionId": "ix.c.tua_bang",
+      "outcomes": {
+        "het": "c.den.14"
+      }
+    },
+    {
+      "id": "c.den.14",
+      "type": "narrate",
+      "textKey": "dlg.c.den.14",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "cue": "cue.c.den_tat"
+      },
+      "next": "c.den.31"
+    },
+    {
+      "id": "c.den.31",
+      "cond": {
+        "flag": "c.den_dau_treo"
+      },
+      "type": "narrate",
+      "textKey": "dlg.c.den.31",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.den.32"
+    },
+    {
+      "id": "c.den.32",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.den_dau_treo",
+            false
+          ]
+        },
+        {
+          "set": [
+            "c.xem_cong_tac",
+            false
+          ]
+        }
+      ],
+      "next": "c.den.15"
+    },
+    {
+      "id": "c.den.15",
+      "type": "beat",
+      "ms": 1400,
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.16"
+    },
+    {
+      "id": "c.den.16",
+      "type": "narrate",
+      "textKey": "dlg.c.den.16",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.17"
+    },
+    {
+      "id": "c.den.17",
+      "type": "narrate",
+      "textKey": "dlg.c.den.17",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.18"
+    },
+    {
+      "id": "c.den.18",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.den.18",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.19"
+    },
+    {
+      "id": "c.den.19",
+      "type": "interact",
+      "interactionId": "ix.c.dat_phan",
+      "outcomes": {
+        "tuong": "c.den.20",
+        "may": "c.den.21"
+      }
+    },
+    {
+      "id": "c.den.20",
+      "type": "narrate",
+      "textKey": "dlg.c.den.20",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.den.19"
+    },
+    {
+      "id": "c.den.21",
+      "type": "narrate",
+      "textKey": "dlg.c.den.21",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "mode": "ink"
+      },
+      "next": "c.den.22"
+    },
+    {
+      "id": "c.den.22",
+      "type": "set",
+      "effects": [
+        {
+          "evidence": [
+            "ev.two_clocks",
+            "confirmed"
+          ]
+        },
+        {
+          "journal": "c.hai_dong_ho"
+        }
+      ],
+      "next": "c.den.24"
+    },
+    {
+      "id": "c.den.24",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.den.24",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.mic.01"
+    },
+    {
+      "id": "c.mic.01",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.mic.01",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.02"
+    },
+    {
+      "id": "c.mic.02",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.mic.02",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.03"
+    },
+    {
+      "id": "c.mic.03",
+      "type": "beat",
+      "ms": 900,
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.04"
+    },
+    {
+      "id": "c.mic.04",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.mic.04",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.05"
+    },
+    {
+      "id": "c.mic.05",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.mic.05",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.06"
+    },
+    {
+      "id": "c.mic.06",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.mic.06",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.07"
+    },
+    {
+      "id": "c.mic.07",
+      "type": "interact",
+      "interactionId": "ix.c.den_mic",
+      "outcomes": {
+        "xin": "c.mic.08",
+        "up": "c.mic.09",
+        "rut": "c.mic.10"
+      }
+    },
+    {
+      "id": "c.mic.08",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.mic.08",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.07"
+    },
+    {
+      "id": "c.mic.09",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.mic.09",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.07"
+    },
+    {
+      "id": "c.mic.10",
+      "type": "interact",
+      "interactionId": "ix.c.rut_day",
+      "outcomes": {
+        "rut": "c.mic.11"
+      }
+    },
+    {
+      "id": "c.mic.11",
+      "type": "narrate",
+      "textKey": "dlg.c.mic.11",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ],
+        "mode": "ink"
+      },
+      "next": "c.mic.12"
+    },
+    {
+      "id": "c.mic.12",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.mic.12",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.13"
+    },
+    {
+      "id": "c.mic.13",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.mic.13",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ]
+      },
+      "next": "c.mic.14"
+    },
+    {
+      "id": "c.mic.14",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.rut_day_mic",
+            true
+          ]
+        },
+        {
+          "journal": "c.day_mic"
+        }
+      ],
+      "next": "c.khu.14"
+    },
+    {
+      "id": "c.khu.14",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.ba_hang_den",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.d2.01",
+      "type": "checkpoint",
+      "next": "c.d2.02"
+    },
+    {
+      "id": "c.d2.02",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.02",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.03"
+    },
+    {
+      "id": "c.d2.03",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.05"
+    },
+    {
+      "id": "c.d2.05",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.d2.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.06"
+    },
+    {
+      "id": "c.d2.06",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.d2.06",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.07"
+    },
+    {
+      "id": "c.d2.07",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.07",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.10"
+    },
+    {
+      "id": "c.d2.10",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.d2.10",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.44"
+    },
+    {
+      "id": "c.d2.44",
+      "type": "interact",
+      "interactionId": "ix.c.tam_hai",
+      "outcomes": {
+        "chep": "c.d2.11"
+      }
+    },
+    {
+      "id": "c.d2.11",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.11",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993",
+        "mode": "pencil"
+      },
+      "next": "c.d2.12"
+    },
+    {
+      "id": "c.d2.12",
+      "type": "beat",
+      "ms": 700,
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.13"
+    },
+    {
+      "id": "c.d2.13",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.13",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.46",
+      "type": "room",
+      "roomId": "room.c.hoi_lop",
+      "outcomes": {
+        "look.ve": "c.d2.48",
+        "look.do": "c.d2.49",
+        "look.cuoi": "c.d2.50",
+        "look.mai": "c.d2.51",
+        "look.canh": "c.d2.52",
+        "bang": "c.d2.54"
+      }
+    },
+    {
+      "id": "c.d2.47",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.47",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.48",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.d2.14"
+          },
+          "next": "c.d2.47"
+        }
+      ],
+      "else": "c.d2.14"
+    },
+    {
+      "id": "c.d2.49",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.d2.15"
+          },
+          "next": "c.d2.47"
+        }
+      ],
+      "else": "c.d2.15"
+    },
+    {
+      "id": "c.d2.50",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.d2.17"
+          },
+          "next": "c.d2.47"
+        }
+      ],
+      "else": "c.d2.16"
+    },
+    {
+      "id": "c.d2.51",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "seen": "c.d2.19"
+          },
+          "next": "c.d2.47"
+        }
+      ],
+      "else": "c.d2.45"
+    },
+    {
+      "id": "c.d2.52",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "flag": "c.hoi_canh"
+          },
+          "next": "c.d2.47"
+        }
+      ],
+      "else": "c.d2.20"
+    },
+    {
+      "id": "c.d2.20",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.d2.20",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.32"
+    },
+    {
+      "id": "c.d2.32",
+      "type": "line",
+      "cond": {
+        "all": [
+          {
+            "eq": [
+              "$companion",
+              "quang"
+            ]
+          },
+          {
+            "not": {
+              "flag": "c.side.ngoi_yen"
+            }
+          }
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.d2.32",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.60"
+    },
+    {
+      "id": "c.d2.60",
+      "type": "line",
+      "cond": {
+        "all": [
+          {
+            "eq": [
+              "$companion",
+              "quang"
+            ]
+          },
+          {
+            "flag": "c.side.ngoi_yen"
+          }
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.d2.60",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.22"
+    },
+    {
+      "id": "c.d2.22",
+      "type": "line",
+      "cond": {
+        "all": [
+          {
+            "eq": [
+              "$companion",
+              "linh"
+            ]
+          },
+          {
+            "not": {
+              "seen": "c.d2.15"
+            }
+          }
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.d2.22",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.34"
+    },
+    {
+      "id": "c.d2.34",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.d2.34",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.24"
+    },
+    {
+      "id": "c.d2.24",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "speakerId": "son",
+      "textKey": "dlg.c.d2.24",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.36"
+    },
+    {
+      "id": "c.d2.36",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "speakerId": "son",
+      "textKey": "dlg.c.d2.36",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.56"
+    },
+    {
+      "id": "c.d2.56",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.d2.56",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat"
+        ]
+      },
+      "next": "c.d2.57"
+    },
+    {
+      "id": "c.d2.57",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.d2.57",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat"
+        ]
+      },
+      "next": "c.d2.26"
+    },
+    {
+      "id": "c.d2.26",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          ""
+        ]
+      },
+      "speakerId": "yen",
+      "textKey": "dlg.c.d2.26",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.27"
+    },
+    {
+      "id": "c.d2.27",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          ""
+        ]
+      },
+      "speakerId": "yen",
+      "textKey": "dlg.c.d2.27",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.53"
+    },
+    {
+      "id": "c.d2.53",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.hoi_canh",
+            true
+          ]
+        }
+      ],
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.54",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "all": [
+              {
+                "seen": "c.d2.14"
+              },
+              {
+                "seen": "c.d2.15"
+              },
+              {
+                "flag": "c.hoi_canh"
+              }
+            ]
+          },
+          "next": "c.d2.18"
+        }
+      ],
+      "else": "c.d2.55"
+    },
+    {
+      "id": "c.d2.55",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.d2.55",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.14",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.d2.14",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.15",
+      "type": "line",
+      "speakerId": "unknown",
+      "textKey": "dlg.c.d2.15",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat",
+          "unknown"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.16",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.d2.16",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.17"
+    },
+    {
+      "id": "c.d2.17",
+      "type": "line",
+      "speakerId": "last_seat",
+      "textKey": "dlg.c.d2.17",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.18",
+      "type": "choice",
+      "promptKey": "choice.c.d2.18.prompt",
+      "options": [
+        {
+          "id": "cau",
+          "textKey": "choice.c.d2.18.cau",
+          "previewKeys": [
+            "preview.c.d2.18.cau.1",
+            "preview.c.d2.18.cau.2",
+            "preview.c.d2.18.cau.3"
+          ],
+          "next": "c.d2.21"
+        },
+        {
+          "id": "giu",
+          "textKey": "choice.c.d2.18.giu",
+          "previewKeys": [
+            "preview.c.d2.18.giu.1",
+            "preview.c.d2.18.giu.2",
+            "preview.c.d2.18.giu.3"
+          ],
+          "next": "c.d2.33"
+        },
+        {
+          "id": "hoi",
+          "textKey": "choice.c.d2.18.hoi",
+          "next": "c.d2.46"
+        }
+      ],
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      }
+    },
+    {
+      "id": "c.d2.45",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.d2.45",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ]
+      },
+      "next": "c.d2.09"
+    },
+    {
+      "id": "c.d2.09",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.09",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.19"
+    },
+    {
+      "id": "c.d2.19",
+      "type": "line",
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.19",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.46"
+    },
+    {
+      "id": "c.d2.21",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.d2.21",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.23"
+    },
+    {
+      "id": "c.d2.23",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.d2.23",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.25"
+    },
+    {
+      "id": "c.d2.25",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "son"
+        ]
+      },
+      "speakerId": "son",
+      "textKey": "dlg.c.d2.25",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.58"
+    },
+    {
+      "id": "c.d2.58",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.d2.58",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat"
+        ]
+      },
+      "next": "c.d2.28"
+    },
+    {
+      "id": "c.d2.28",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.28",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.29"
+    },
+    {
+      "id": "c.d2.29",
+      "type": "interact",
+      "interactionId": "ix.c.thao_oc",
+      "outcomes": {
+        "xong": "c.d2.31",
+        "cancel": "c.d2.30"
+      }
+    },
+    {
+      "id": "c.d2.30",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.30",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.18"
+    },
+    {
+      "id": "c.d2.31",
+      "type": "lock",
+      "decision": "D2",
+      "value": "C1",
+      "next": "c1.start"
+    },
+    {
+      "id": "c.d2.33",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "quang"
+        ]
+      },
+      "speakerId": "quang",
+      "textKey": "dlg.c.d2.33",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.35"
+    },
+    {
+      "id": "c.d2.35",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "linh"
+        ]
+      },
+      "speakerId": "linh",
+      "textKey": "dlg.c.d2.35",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.59"
+    },
+    {
+      "id": "c.d2.59",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          "dat"
+        ]
+      },
+      "speakerId": "dat",
+      "textKey": "dlg.c.d2.59",
+      "stage": {
+        "bg": "class1993",
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "dat"
+        ]
+      },
+      "next": "c.d2.38"
+    },
+    {
+      "id": "c.d2.38",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          ""
+        ]
+      },
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.38",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.39"
+    },
+    {
+      "id": "c.d2.39",
+      "type": "line",
+      "cond": {
+        "eq": [
+          "$companion",
+          ""
+        ]
+      },
+      "speakerId": "mai",
+      "textKey": "dlg.c.d2.39",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.40"
+    },
+    {
+      "id": "c.d2.40",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.40",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.41"
+    },
+    {
+      "id": "c.d2.41",
+      "type": "interact",
+      "interactionId": "ix.c.dong_dinh",
+      "outcomes": {
+        "xong": "c.d2.43",
+        "cancel": "c.d2.42"
+      }
+    },
+    {
+      "id": "c.d2.42",
+      "type": "narrate",
+      "textKey": "dlg.c.d2.42",
+      "stage": {
+        "cast": [
+          "an",
+          "yen",
+          "mai",
+          "last_seat"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.d2.18"
+    },
+    {
+      "id": "c.d2.43",
+      "type": "lock",
+      "decision": "D2",
+      "value": "C2",
+      "next": "c2.start"
+    },
+    {
+      "id": "c.nuoc.01",
+      "type": "narrate",
+      "textKey": "dlg.c.nuoc.01",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.nuoc.02"
+    },
+    {
+      "id": "c.nuoc.02",
+      "type": "interact",
+      "interactionId": "ix.c.hang_nuoc",
+      "outcomes": {
+        "giay": "c.nuoc.03",
+        "tra": "c.nuoc.04"
+      }
+    },
+    {
+      "id": "c.nuoc.03",
+      "type": "narrate",
+      "textKey": "dlg.c.nuoc.03",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.nuoc.05"
+    },
+    {
+      "id": "c.nuoc.04",
+      "type": "narrate",
+      "textKey": "dlg.c.nuoc.04",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "class1993"
+      },
+      "next": "c.nuoc.05"
+    },
+    {
+      "id": "c.nuoc.05",
+      "type": "reward",
+      "pool": "pool.basic",
+      "next": "c.nuoc.06"
+    },
+    {
+      "id": "c.nuoc.06",
+      "type": "set",
+      "effects": [
+        {
+          "set": [
+            "c.khu.shop",
+            true
+          ]
+        }
+      ],
+      "next": "c.khu.01"
+    },
+    {
+      "id": "c.hub.01",
+      "type": "branch",
+      "cases": [
+        {
+          "cond": {
+            "all": [
+              {
+                "gte": [
+                  "$roomDeaths",
+                  2
+                ]
+              },
+              {
+                "not": {
+                  "seen": "c.hubyen.03"
+                }
+              }
+            ]
+          },
+          "next": "c.hubyen.03"
+        },
+        {
+          "cond": {
+            "not": {
+              "seen": "c.hub.02"
+            }
+          },
+          "next": "c.hub.02"
+        },
+        {
+          "cond": {
+            "not": {
+              "seen": "c.hubthu.01"
+            }
+          },
+          "next": "c.hubthu.01"
+        },
+        {
+          "cond": {
+            "not": {
+              "seen": "c.hubthu.08"
+            }
+          },
+          "next": "c.hubthu.08"
+        },
+        {
+          "cond": {
+            "not": {
+              "seen": "c.hubthu.13"
+            }
+          },
+          "next": "c.hubthu.13"
+        },
+        {
+          "cond": {
+            "all": [
+              {
+                "gte": [
+                  "$roomDeaths",
+                  3
+                ]
+              },
+              {
+                "not": {
+                  "seen": "c.hubyen.05"
+                }
+              }
+            ]
+          },
+          "next": "c.hubyen.05"
+        },
+        {
+          "cond": {
+            "not": {
+              "seen": "c.hubyen.01"
+            }
+          },
+          "next": "c.hubyen.01"
+        }
+      ],
+      "else": "c.hub.08"
+    },
+    {
+      "id": "c.hubyen.05",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.hubyen.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubyen.06"
+    },
+    {
+      "id": "c.hubyen.06",
+      "type": "resume"
+    },
+    {
+      "id": "c.hubyen.03",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.hubyen.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubyen.04"
+    },
+    {
+      "id": "c.hubyen.04",
+      "type": "resume"
+    },
+    {
+      "id": "c.hub.02",
+      "type": "narrate",
+      "textKey": "dlg.c.hub.02",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic",
+        "cue": "cue.c.bang_tua"
+      },
+      "next": "c.hub.03"
+    },
+    {
+      "id": "c.hub.03",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.hub.03",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hub.04"
+    },
+    {
+      "id": "c.hub.04",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.hub.04",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hub.05"
+    },
+    {
+      "id": "c.hub.05",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.hub.05",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hub.06"
+    },
+    {
+      "id": "c.hub.06",
+      "type": "beat",
+      "ms": 900,
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hub.07"
+    },
+    {
+      "id": "c.hub.07",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.hub.07",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hub.08"
+    },
+    {
+      "id": "c.hub.08",
+      "type": "resume"
+    },
+    {
+      "id": "c.hubthu.01",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.01",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.02"
+    },
+    {
+      "id": "c.hubthu.02",
+      "type": "line",
+      "speakerId": "thu",
+      "textKey": "dlg.c.hubthu.02",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.03"
+    },
+    {
+      "id": "c.hubthu.03",
+      "type": "line",
+      "speakerId": "an",
+      "textKey": "dlg.c.hubthu.03",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.04"
+    },
+    {
+      "id": "c.hubthu.04",
+      "type": "line",
+      "speakerId": "thu",
+      "textKey": "dlg.c.hubthu.04",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.05"
+    },
+    {
+      "id": "c.hubthu.05",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.05",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.07"
+    },
+    {
+      "id": "c.hubthu.07",
+      "type": "resume"
+    },
+    {
+      "id": "c.hubthu.08",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.08",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.09"
+    },
+    {
+      "id": "c.hubthu.09",
+      "type": "line",
+      "speakerId": "thu",
+      "textKey": "dlg.c.hubthu.09",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "hamic",
+        "mode": "message"
+      },
+      "next": "c.hubthu.10"
+    },
+    {
+      "id": "c.hubthu.10",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.10",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.15"
+    },
+    {
+      "id": "c.hubthu.15",
+      "type": "interact",
+      "interactionId": "ix.c.tay_dat_san",
+      "outcomes": {
+        "yen": "c.hubthu.16",
+        "nhac": "c.hubthu.11"
+      }
+    },
+    {
+      "id": "c.hubthu.16",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.16",
+      "stage": {
+        "bg": "hamic",
+        "cast": [
+          "an"
+        ]
+      },
+      "next": "c.hubthu.15"
+    },
+    {
+      "id": "c.hubthu.11",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.11",
+      "stage": {
+        "cast": [
+          "an"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.12"
+    },
+    {
+      "id": "c.hubthu.12",
+      "type": "resume"
+    },
+    {
+      "id": "c.hubthu.13",
+      "type": "narrate",
+      "textKey": "dlg.c.hubthu.13",
+      "stage": {
+        "cast": [
+          "an",
+          "thu"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubthu.14"
+    },
+    {
+      "id": "c.hubthu.14",
+      "type": "resume"
+    },
+    {
+      "id": "c.hubyen.01",
+      "type": "line",
+      "speakerId": "yen",
+      "textKey": "dlg.c.hubyen.01",
+      "stage": {
+        "cast": [
+          "an",
+          "yen"
+        ],
+        "bg": "hamic"
+      },
+      "next": "c.hubyen.02"
+    },
+    {
+      "id": "c.hubyen.02",
+      "type": "resume"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "key": "prop/prop.the_trang",
+  "note": "Thẻ trắng buộc dây, có lỗ xỏ, mặt thẻ để trống.",
+  "render": "strip",
+  "size": [44,33],
+  "anchor": [22,25],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pk":"c.prop.a.to_goc:1","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0"},
+  "shapes": [
+    {"t":"line","c":"w1","p":[11,17,8,12,12,7,16,9,13,16]},
+    {"t":"poly","c":"pk","p":[10,17,15,11,36,11,36,25,15,25]},
+    {"t":"poly","c":"pa","p":[9,17,14,10,35,10,35,24,14,24]},
+    {"t":"poly","c":"pw","p":[10,17,14,10,34,10,34,22,15,22]},
+    {"t":"rect","c":"w2","x":12,"y":15,"w":4,"h":4},
+    {"t":"rect","c":"ink","x":13,"y":16,"w":2,"h":2}
+  ]
+}

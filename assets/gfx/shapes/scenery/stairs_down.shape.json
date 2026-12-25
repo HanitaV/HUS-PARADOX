@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "scenery/stairs_down",
+  "note": "Lỗ thang đi xuống, lan can hai bên.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"ink":"ink","w0":"c.scene.tone.archive.a:1","w1":"c.scene.oak:0","w2":"c.scene.oak:2","w3":"c.npc.nguoi_di_theo:0"},
+  "shapes": [
+    {"t":"rect","c":"ink","x":10,"y":99,"w":44,"h":5},
+    {"t":"rect","c":"w3","x":12,"y":99,"w":10,"h":2},
+    {"t":"rect","c":"w2","x":22,"y":100,"w":10,"h":2},
+    {"t":"rect","c":"w1","x":32,"y":101,"w":10,"h":2},
+    {"t":"rect","c":"w0","x":42,"y":102,"w":10,"h":2},
+    {"t":"rect","c":"w2","x":8,"y":77,"w":48,"h":2},
+    {"t":"rect","c":"w3","x":8,"y":77,"w":48,"h":1},
+    {"t":"rect","c":"w1","x":8,"y":79,"w":2,"h":25},
+    {"t":"rect","c":"w1","x":20,"y":79,"w":2,"h":20},
+    {"t":"rect","c":"w1","x":42,"y":79,"w":2,"h":20},
+    {"t":"rect","c":"w1","x":54,"y":79,"w":2,"h":25}
+  ]
+}

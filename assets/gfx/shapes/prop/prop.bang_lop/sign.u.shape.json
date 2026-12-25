@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "key": "prop/prop.bang_lop/sign.u",
+  "note": "Bảng lớp vẽ một mũi tên phấn dày.",
+  "render": "strip",
+  "size": [32,40],
+  "anchor": [16,40],
+  "palette": {"pw":"c.prop.c.cho_doi:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0","w0":"c.prop.a1.nua_muc_luc:1","g1":"c.scene.t5_roof:0","g0":"c.scene.t5_roof:1"},
+  "shapes": [
+    {"t":"rect","c":"w0","x":6,"y":30,"w":3,"h":10},
+    {"t":"rect","c":"w0","x":23,"y":30,"w":3,"h":10},
+    {"t":"rect","c":"w1","x":6,"y":30,"w":1,"h":10},
+    {"t":"rect","c":"w1","x":23,"y":30,"w":1,"h":10},
+    {"t":"rect","c":"w0","x":2,"y":9,"w":28,"h":22},
+    {"t":"rect","c":"w2","x":2,"y":9,"w":28,"h":1},
+    {"t":"rect","c":"w1","x":2,"y":10,"w":1,"h":21},
+    {"t":"rect","c":"g0","x":4,"y":11,"w":24,"h":18},
+    {"t":"rect","c":"g1","x":4,"y":11,"w":24,"h":1},
+    {"t":"poly","c":"pw","p":[16,12,24,20,19,20,19,28,13,28,13,20,8,20]},
+    {"t":"rect","c":"w1","x":4,"y":29,"w":24,"h":1},
+    {"t":"rect","c":"pw","x":7,"y":28,"w":4,"h":1}
+  ]
+}

@@ -1,0 +1,224 @@
+{
+ "v": 1,
+ "key": "prop/obj.huan_stamp",
+ "note": "Cột tem của Huân. Sinh từ tools/gfx/actors/khep/huan.mts. Lòng hai ray (x -19..-17 và 17..19, y -42..-3) để trống cho renderer vẽ mức niêm.",
+ "size": [
+  48,
+  56
+ ],
+ "anchor": [
+  24,
+  52
+ ],
+ "hitbox": [
+  40,
+  44
+ ],
+ "palette": {
+  "main": "c.huan:0",
+  "dark": "c.huan:1",
+  "light": "c.huan:2",
+  "mid": "#d583bd"
+ },
+ "parts": [
+  {
+   "id": "rails",
+   "pivot": [
+    0,
+    0
+   ],
+   "z": 0,
+   "shapes": [
+    {
+     "t": "rect",
+     "c": "dark",
+     "x": -20,
+     "y": -44,
+     "w": 4,
+     "h": 44
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": -20,
+     "y": -44,
+     "w": 4,
+     "h": 2
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": -20,
+     "y": -3,
+     "w": 4,
+     "h": 3
+    },
+    {
+     "t": "rect",
+     "c": "dark",
+     "x": 16,
+     "y": -44,
+     "w": 4,
+     "h": 44
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": 16,
+     "y": -44,
+     "w": 4,
+     "h": 2
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": 16,
+     "y": -3,
+     "w": 4,
+     "h": 3
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": -20,
+     "y": -3,
+     "w": 40,
+     "h": 3
+    },
+    {
+     "t": "rect",
+     "c": "light",
+     "x": -16,
+     "y": -3,
+     "w": 32,
+     "h": 1
+    },
+    {
+     "t": "rect",
+     "c": "dark",
+     "x": -16,
+     "y": -1,
+     "w": 32,
+     "h": 1
+    }
+   ]
+  },
+  {
+   "id": "stamp",
+   "pivot": [
+    0,
+    -24
+   ],
+   "z": 1,
+   "shapes": [
+    {
+     "t": "rect",
+     "c": "light",
+     "x": -11,
+     "y": -13,
+     "w": 22,
+     "h": 26
+    },
+    {
+     "t": "repeat",
+     "nx": 6,
+     "ny": 2,
+     "dx": 4,
+     "dy": 27,
+     "shapes": [
+      {
+       "t": "rect",
+       "c": "light",
+       "x": -11,
+       "y": -14,
+       "w": 2,
+       "h": 1
+      }
+     ]
+    },
+    {
+     "t": "repeat",
+     "nx": 2,
+     "ny": 7,
+     "dx": 23,
+     "dy": 4,
+     "shapes": [
+      {
+       "t": "rect",
+       "c": "light",
+       "x": -12,
+       "y": -13,
+       "w": 1,
+       "h": 2
+      }
+     ]
+    },
+    {
+     "t": "rect",
+     "c": "main",
+     "x": -9,
+     "y": -11,
+     "w": 18,
+     "h": 22
+    },
+    {
+     "t": "rect",
+     "c": "dark",
+     "x": -8,
+     "y": -10,
+     "w": 16,
+     "h": 20
+    },
+    {
+     "t": "rect",
+     "c": "mid",
+     "x": -8,
+     "y": -5,
+     "w": 4,
+     "h": 15
+    },
+    {
+     "t": "rect",
+     "c": "mid",
+     "x": -4,
+     "y": 0,
+     "w": 4,
+     "h": 10
+    },
+    {
+     "t": "rect",
+     "c": "mid",
+     "x": 0,
+     "y": 5,
+     "w": 4,
+     "h": 5
+    }
+   ]
+  }
+ ],
+ "anims": {
+  "base": {
+   "ticks": 96,
+   "loop": true,
+   "step": 12,
+   "keys": [
+    {
+     "t": 0,
+     "parts": {
+      "stamp": {
+       "y": 0
+      }
+     }
+    },
+    {
+     "t": 48,
+     "parts": {
+      "stamp": {
+       "y": -1.6
+      }
+     }
+    }
+   ]
+  }
+ }
+}

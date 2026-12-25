@@ -1,0 +1,35 @@
+{ "_note": "Khu tập. Theme gt chưa khu nào dùng nên mảnh ở đây không lọt vào khu khác; mọi nút ép đúng mảnh bằng chunkId.",
+  "chunks": [
+    {"id":"chunk.gt.tap_vao","theme":"gt","roles":["entry"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":330,"y":194,"w":100,"h":6}],"slots":[{"kind":"spawn","x":80,"y":236},{"kind":"door","x":400,"y":236},{"kind":"prop","x":140,"y":236,"tag":"prop.bang_lop"}]},
+    {"id":"chunk.gt.tap_trang","theme":"gt","roles":["path"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":320,"y":194,"w":110,"h":6}],"slots":[{"kind":"pickup","x":375,"y":236,"tag":"trang"},{"kind":"prop","x":120,"y":236,"tag":"prop.loa"}]},
+    {"id":"chunk.gt.tap_ke","theme":"gt","roles":["path"],"open":["l","r"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[],"slots":[{"kind":"prop","x":180,"y":236,"tag":"crank:0"},{"kind":"prop","x":300,"y":236,"tag":"crank:0"}],"gates":[{"rect":{"x":228,"y":12,"w":24,"h":224},"openH":128}]},
+    {"id":"chunk.gt.tap_ghe","theme":"gt","roles":["path"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[],"slots":[{"kind":"prop","x":110,"y":236,"tag":"rest"}]},
+    {"id":"chunk.gt.tap_quai","theme":"gt","roles":["path"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":50,"y":194,"w":100,"h":6}],"slots":[{"kind":"enemy","x":370,"y":236,"tag":"ground"}]},
+    {"id":"chunk.gt.tap_ra","theme":"gt","roles":["exit"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":40,"y":194,"w":100,"h":6}],"slots":[{"kind":"door","x":390,"y":236},{"kind":"prop","x":330,"y":236,"tag":"prop.bang_cau"}]},
+    {"id":"chunk.gt.tap_re","theme":"gt","roles":["path"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":40,"y":194,"w":100,"h":6}],"slots":[{"kind":"prop","x":380,"y":236,"tag":"prop.hom_phieu"}]},
+    {"id":"chunk.gt.tap_goc","theme":"gt","roles":["secret"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[{"x":40,"y":194,"w":100,"h":6}],"slots":[{"kind":"pickup","x":90,"y":194,"tag":"bi_mat"},{"kind":"prop","x":390,"y":236,"tag":"prop.ban_nhap_an"}]},
+    {"id":"chunk.gt.tap_quay","theme":"gt","roles":["shop"],"open":["l","r","u","d"],"solids":[{"x":0,"y":236,"w":480,"h":34}],"platforms":[],"slots":[{"kind":"door","x":120,"y":236},{"kind":"prop","x":380,"y":236,"tag":"prop.loa"}]}
+  ],
+  "zones": [
+    { "id": "zone.tut.khu", "theme": "gt", "bias": "flat", "gentle": true,
+      "nodes": [
+        {"id":"entry","role":"entry","chunkId":"chunk.gt.tap_vao"},
+        {"id":"trang","role":"path","chunkId":"chunk.gt.tap_trang"},
+        {"id":"ke","role":"path","chunkId":"chunk.gt.tap_ke"},
+        {"id":"ghe","role":"path","chunkId":"chunk.gt.tap_ghe"},
+        {"id":"quai","role":"path","chunkId":"chunk.gt.tap_quai"},
+        {"id":"exit","role":"exit","outcome":"exit.xong","labelKey":"tut.khu.ra","needFlag":"tut.ghe_quay","lockedKey":"tut.khu.khoa","chunkId":"chunk.gt.tap_ra"},
+        {"id":"re","role":"path","from":"ghe","chunkId":"chunk.gt.tap_re","optional":true},
+        {"id":"goc","role":"secret","from":"re","chunkId":"chunk.gt.tap_goc","optional":true},
+        {"id":"shop","role":"shop","from":"goc","outcome":"door.shop","labelKey":"zone.tut.khu.shop","chunkId":"chunk.gt.tap_quay","optional":true}
+      ],
+      "enemies": [{"tag":"ground","pool":[{"defId":"enemy.ban_nhap","weight":1}],"perSlot":[1,1]}],
+      "loot": [
+        {"tag":"trang","pool":[{"id":"currency","weight":1,"amount":[20,20]}]},
+        {"tag":"bi_mat","pool":[{"id":"up.but_chi_hai_dau","weight":1}]},
+        {"tag":"quay","pool":[{"id":"tool.ghim_bam","weight":1},{"id":"tool.giay_can","weight":1},{"id":"up.day_keo_dai","weight":1},{"id":"up.kinh_doi_co_so","weight":1}]}
+      ],
+      "prompts": {"crankKey":"tut.khu.quay_tay","restKey":"tut.khu.ghe"}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "_note": "Phản ứng tra theo CẶP TAG, không theo cặp nhân vật. trigger 'aura': đòn mang tag này trúng mục tiêu còn dính tag kia. 'object': đòn/vật mang tag này chạm vật cùng đội mang tag kia. Số liệu là giả thuyết.",
+  "tags": ["echo", "kinetic", "chem", "crystal", "wind", "spore", "coord", "vine", "vector"],
+  "reactions": [
+    { "id": "reaction.lap_lo_lung", "nameKey": "reaction.lap_lo_lung.name", "a": "echo", "b": "kinetic", "trigger": "aura", "effect": "lift", "cooldown": 100, "params": { "float": 48, "up": 4.4, "damage": 24 } },
+    { "id": "reaction.no_lai", "nameKey": "reaction.no_lai.name", "a": "echo", "b": "chem", "trigger": "object", "objects": ["obj.chem_residue"], "effect": "redetonate", "cooldown": 90, "params": { "scale": 0.7 } },
+    { "id": "reaction.vo_tinh_the", "nameKey": "reaction.vo_tinh_the.name", "a": "echo", "b": "crystal", "trigger": "object", "objects": ["obj.crystal"], "effect": "shatter", "cooldown": 90, "params": {} },
+    { "id": "reaction.keo_vung", "nameKey": "reaction.keo_vung.name", "a": "kinetic", "b": "chem", "trigger": "object", "objects": ["obj.chem_zone"], "effect": "drag", "cooldown": 120, "params": { "ticks": 170, "speed": 3 } },
+    { "id": "reaction.song_chan", "nameKey": "reaction.song_chan.name", "a": "kinetic", "b": "crystal", "trigger": "object", "objects": ["obj.crystal"], "moves": ["move.quang.skill2"], "effect": "shockwave", "cooldown": 90, "params": { "vx": 5.4 } },
+    { "id": "reaction.ket_tinh", "nameKey": "reaction.ket_tinh.name", "a": "crystal", "b": "chem", "trigger": "object", "objects": ["obj.chem_zone"], "effect": "trap", "cooldown": 120, "params": { "root": 54, "immune": 200 } }
+  ]
+}

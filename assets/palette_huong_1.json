@@ -1,0 +1,91 @@
+{
+  "colors": {
+    "ink": "#17202E",
+    "ink2": "#2F3E55",
+    "slate": "#55677F",
+    "mist": "#8597A8",
+    "haze": "#AFBEC6",
+    "paper3": "#C9D5D6",
+    "paper2": "#DCE5E2",
+    "paper1": "#F3F6EF",
+    "night": "#243B5A",
+    "skin": "#E3A77C",
+    "skin2": "#A9674A",
+    "an": "#1F55C4",
+    "anL": "#86AAEE",
+    "quang": "#CF5614",
+    "quangL": "#F5B26B",
+    "linh": "#0B7A5E",
+    "linhL": "#7FD1B0",
+    "son": "#7443AC",
+    "sonL": "#C3A6E6",
+    "red": "#C4183A",
+    "redL": "#F0909A",
+    "amber": "#E3A008",
+    "cyan": "#0A6F96",
+    "wood": "#8A6A3F"
+  },
+  "roles": {
+    "ink": "Mực liền: viền nhân vật, chứng cứ, nét chính",
+    "ink2": "Vải tối, chi sau, tóc sáng",
+    "slate": "Kim loại, bóng vật",
+    "mist": "Nét chì đứt (suy diễn), nét nền",
+    "haze": "Bóng giấy, khe gạch",
+    "paper3": "Giấy can lớp dưới, chân tường",
+    "paper2": "Giấy can lớp trên, mặt tường",
+    "paper1": "Vệt đèn tuýp, giấy trắng, điểm sáng",
+    "night": "Trời đêm ngoài cửa sổ, lòng cầu thang",
+    "skin": "Da",
+    "skin2": "Da phần tối, dây da",
+    "an": "An (xanh bút bi)",
+    "anL": "An, phần sáng",
+    "quang": "Quang (cam đồng)",
+    "quangL": "Quang, phần sáng",
+    "linh": "Linh (lục ống nghiệm)",
+    "linhL": "Linh, phần sáng",
+    "son": "Sơn (tím thạch anh)",
+    "sonL": "Sơn, phần sáng",
+    "red": "Bút đỏ chấm bài: CHỈ dùng cho nguy hiểm và PARADOX",
+    "redL": "Tia quét, vùng cảnh báo",
+    "amber": "Mục tiêu cần giữ",
+    "cyan": "Vùng an toàn, nếp gấp",
+    "wood": "Gỗ, vật thật của thập niên 90"
+  },
+  "eraOverrides": {
+    "1993": {
+      "haze": "#C0AF8A",
+      "paper3": "#D8C9A2",
+      "paper2": "#E9DEBE",
+      "paper1": "#FAF5E1",
+      "night": "#4A4036"
+    },
+    "1995": {
+      "haze": "#C4ADB0",
+      "paper3": "#DCC6C2",
+      "paper2": "#EFDED5",
+      "paper1": "#FFF4E6",
+      "night": "#A8566A"
+    },
+    "2026": {}
+  },
+  "colorKeys": {
+    "c.an": "#1F55C4",
+    "c.quang": "#CF5614",
+    "c.linh": "#0B7A5E",
+    "c.son": "#7443AC",
+    "c.enemy.ban_nhap": "#F3F6EF",
+    "c.enemy.tia_quet": "#55677F",
+    "c.enemy.vi_phan": "#F3F6EF",
+    "c.boss.gt": "#F3F6EF"
+  },
+  "signalColors": {
+    "sig.strike": "#C4183A",
+    "sig.unblockable": "#C4183A",
+    "sig.parryable": "#17202E",
+    "sig.zone": "#F0909A",
+    "sig.certain": "#C4183A",
+    "sig.probable": "#17202E",
+    "sig.safe": "#0A6F96",
+    "sig.objective": "#E3A008"
+  }
+}

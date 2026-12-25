@@ -1,0 +1,19 @@
+/** Nạp mọi phần mở rộng (tự đăng ký khi import). Lõi trước, ext sau để ext có thể ghi đè. */
+import '../objectives';
+import '../enemies';
+import './objectives';
+import './tutorial';
+import './escort';
+import './sort';
+import './enemies';
+import './beasts_gt';
+import './beasts_ds';
+import './beasts_xs';
+import './beasts_lab';
+import './upgrades';
+import './tools';
+import './boss_gt';
+import './boss_ds';
+import './boss_xs';
+import './boss_tcc';
+import './nhot';

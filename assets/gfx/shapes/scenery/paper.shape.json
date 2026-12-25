@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "key": "scenery/paper",
+  "note": "Hai tờ giấy rơi trên sàn, trống.",
+  "render": "strip",
+  "size": [64,104],
+  "anchor": [32,104],
+  "outline": true,
+  "palette": {"p0":"c.scene.tone.t1.b:2","p1":"c.prop.a.to_goc:0","p2":"c.scene.paper:0"},
+  "shapes": [
+    {"t":"poly","c":"p0","p":[16,104,21,98,40,100,36,104]},
+    {"t":"poly","c":"p2","p":[27,99,34,91,49,95,42,102]},
+    {"t":"poly","c":"p1","p":[42,102,49,95,49,98,44,103]}
+  ]
+}

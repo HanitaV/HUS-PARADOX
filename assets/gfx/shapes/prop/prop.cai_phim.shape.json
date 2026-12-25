@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "key": "prop/prop.cai_phim",
+  "note": "Phím khởi động lại đã tháo: chóp nhựa kem, mũi tên đỏ, chân cắm thò dưới.",
+  "render": "strip",
+  "size": [38,35],
+  "anchor": [19,27],
+  "flip": false,
+  "outline": true,
+  "palette": {"pw":"c.prop.c.cho_doi:2","pa":"c.prop.fold:0","pd":"c.prop.fold:1","pk":"c.prop.a.to_goc:1","sk":"c.scene.metal:1","r2":"c.kien:2","r1":"c.prop.a.to_goc:2","q0":"c.prop.cai_phim:1"},
+  "shapes": [
+    {"t":"poly","c":"pk","p":[8,26,11,16,27,16,30,26]},
+    {"t":"poly","c":"q0","p":[21,26,23,16,27,16,30,26]},
+    {"t":"rect","c":"q0","x":8,"y":25,"w":22,"h":1},
+    {"t":"poly","c":"pd","p":[11,21,12,9,26,9,27,21]},
+    {"t":"poly","c":"pa","p":[11,19,12,9,26,9,27,19]},
+    {"t":"rect","c":"pw","x":12,"y":9,"w":14,"h":1},
+    {"t":"poly","c":"r1","p":[16,11,24,15,16,19]},
+    {"t":"rect","c":"r2","x":16,"y":12,"w":1,"h":6},
+    {"t":"rect","c":"sk","x":16,"y":26,"w":6,"h":2}
+  ]
+}

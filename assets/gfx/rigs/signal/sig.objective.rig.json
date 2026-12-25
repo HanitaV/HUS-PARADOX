@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "key": "signal/sig.objective",
+  "note": "Mục tiêu cần giữ: cờ đuôi nheo trên cọc có đế. Cờ phất. Vòng 90 tick, ba nhịp dồn dần (36, 30, 24 tick, luôn dưới 3 lần/giây). Khi nối vào game: tick = 90 - ticksLeft để nhịp cuối rơi đúng lúc đòn nổ.",
+  "size": [17,17],
+  "anchor": [8,8],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","rim":"paper","main":"sig.objective"},
+  "parts": [
+    {"id":"pole","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"rim","x":-5,"y":-7,"w":2,"h":13}]},
+    {"id":"foot","pivot":[0,0],"z":1,"shapes":[{"t":"rect","c":"rim","x":-7,"y":6,"w":7,"h":2}]},
+    {"id":"f1","pivot":[0,0],"z":2,"shapes":[{"t":"rect","c":"ink","x":-3,"y":-6,"w":1,"h":8},{"t":"rect","c":"main","x":-2,"y":-6,"w":6,"h":1},{"t":"rect","c":"main","x":-2,"y":-5,"w":9,"h":2},{"t":"rect","c":"main","x":-2,"y":-3,"w":7,"h":1},{"t":"rect","c":"ink","x":5,"y":-3,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":-2,"w":6,"h":1},{"t":"rect","c":"ink","x":4,"y":-2,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":-1,"w":8,"h":1},{"t":"rect","c":"main","x":-2,"y":0,"w":9,"h":1},{"t":"rect","c":"main","x":1,"y":1,"w":6,"h":1}]},
+    {"id":"f2","pivot":[0,0],"z":2,"hidden":true,"shapes":[{"t":"rect","c":"ink","x":-3,"y":-6,"w":1,"h":8},{"t":"rect","c":"main","x":1,"y":-6,"w":6,"h":1},{"t":"rect","c":"main","x":-2,"y":-5,"w":9,"h":1},{"t":"rect","c":"main","x":-2,"y":-4,"w":8,"h":1},{"t":"rect","c":"main","x":-2,"y":-3,"w":6,"h":1},{"t":"rect","c":"ink","x":4,"y":-3,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":-2,"w":7,"h":1},{"t":"rect","c":"ink","x":5,"y":-2,"w":1,"h":1},{"t":"rect","c":"main","x":-2,"y":-1,"w":9,"h":2},{"t":"rect","c":"main","x":-2,"y":1,"w":6,"h":1}]}
+  ],
+  "anims": {
+    "base": { "ticks":90,"loop":true,"step":15, "keys": [
+      {"t":0,"ease":"step","parts":{"f1":{"show":true},"f2":{"show":false}}},
+      {"t":30,"ease":"step","parts":{"f1":{"show":false},"f2":{"show":true}}},
+      {"t":60,"ease":"step","parts":{"f1":{"show":true},"f2":{"show":false}}},
+      {"t":75,"ease":"step","parts":{"f1":{"show":false},"f2":{"show":true}}}
+    ] }
+  }
+}

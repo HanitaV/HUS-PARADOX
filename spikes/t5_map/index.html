@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<title>Thử khu T5 vẽ bằng mã</title>
+<style>
+  body{margin:0;background:#0b0d16;color:#cfd3e2;font:14px/1.5 system-ui,sans-serif}
+  header,footer{max-width:1440px;margin:0 auto;padding:10px 16px}
+  h1{font-size:17px;margin:0 0 4px}
+  p{margin:4px 0;max-width:110ch}
+  button{font:inherit;color:#e9ecf6;background:#232a42;border:1px solid #46507a;border-radius:4px;padding:5px 12px;margin:4px 6px 4px 0;cursor:pointer}
+  button:hover{background:#2f3858} button:focus-visible{outline:2px solid #ffd98a}
+  #wrap{overflow:auto;text-align:center;background:#05060b}
+  canvas{image-rendering:pixelated;display:inline-block;vertical-align:top}
+  kbd{background:#232a42;border-radius:3px;padding:0 5px}
+</style>
+<header>
+  <h1>Khu mẫu: nhà giảng đường lúc 23:59</h1>
+  <p><kbd>←</kbd> <kbd>→</kbd> đi · <kbd>Cách</kbd> hoặc <kbd>↑</kbd> nhảy · <kbd>↓</kbd> xuống tầng dưới qua nền mỏng · <kbd>T</kbd> bật/tắt trang trí · <kbd>M</kbd> toàn cảnh · <kbd>G</kbd> thang xám</p>
+  <button id="bT">Trang trí: bật</button><button id="bM">Toàn cảnh</button><button id="bL">Đổi bố cục</button><button id="bG">Thang xám</button><span id="info"></span>
+</header>
+<div id="wrap"><canvas id="cv" width="480" height="270"></canvas></div>
+<footer>
+  <p>Số đo người chơi là của người nhảy thấp nhất trong game (18×32, nhảy 6,1, trọng lực 0,38). Mặt đứng được có mép sáng. Không có logo, biển tên, số phòng.
+  Nội thất hội trường, cửa chớp, hành lang giữa và phòng đọc dựa theo ảnh hoặc sơ đồ; mặt tiền, mái chi tiết, phòng thí nghiệm, tủ đá và giảng đường bậc là phỏng đoán (xem docs/research/06_tham_chieu_T5.md).</p>
+</footer>
+<script>
+'use strict';
+const LAYOUTS = /*LAYOUT*/[{"seed":261,"cols":6,"rows":5,"cells":[{"cx":0,"cy":4,"role":"entry","links":"r","main":true,"id":"san_truoc","label":"Sân trước, bậc vào sảnh","S":[[0,1316,480,34],[48,1296,84,20],[330,1302,24,14],[354,1288,70,28],[424,1302,24,14],[0,1080,480,12],[0,1080,12,236],[468,1080,12,146]],"P":[[344,1248,90,6]],"own":{"s":[[0,236,480,34],[48,216,84,20],[330,222,24,14],[354,208,70,28],[424,222,24,14]],"p":[[344,168,90,6]]},"slots":[["spawn",160,236,""],["door",300,236,""],["prop",90,216,"prop.hom_phieu"],["prop",440,222,"prop.loa"]]},{"cx":1,"cy":4,"role":"landmark","links":"lru","main":true,"id":"phong_may","label":"Phòng máy tầng một","S":[[480,1316,480,34],[806,1286,40,30],[480,1080,192,12],[768,1080,192,12],[480,1080,12,146],[948,1080,12,146]],"P":[[520,1290,60,6],[592,1290,60,6],[796,1250,60,6],[672,1277,62,6],[706,1239,62,6],[672,1200,62,6],[706,1162,62,6],[672,1123,62,6],[706,1085,62,6]],"own":{"s":[[0,236,480,34],[326,206,40,30]],"p":[[40,210,60,6],[112,210,60,6],[316,170,60,6]]},"slots":[["door",420,236,""],["prop",345,170,"prop.hom_phieu"],["prop",346,206,"prop.ban_nhap_an"]]},{"cx":1,"cy":3,"role":"path","links":"rd","main":true,"id":"hanh_lang_cua_chop","S":[[480,1046,192,34],[768,1046,192,34],[532,1022,84,24],[818,1022,84,24],[480,810,480,12],[480,810,12,236],[948,810,12,146]],"P":[[810,984,100,6],[672,1046,96,6]],"own":{"s":[[0,236,480,34],[52,212,84,24],[338,212,84,24]],"p":[[330,174,100,6]]},"slots":[["enemy",150,236,"ground"],["pickup",380,174,"path"],["prop",90,212,"prop.ban_nhap_an"],["prop",400,212,"prop.hom_phieu"]]},{"cx":2,"cy":3,"role":"landmark","links":"lu","main":true,"id":"giang_duong_bac","label":"Giảng đường còn sáng đèn","S":[[960,1046,480,34],[1272,1026,34,20],[1306,1006,34,40],[1340,986,40,60],[1380,1016,20,30],[960,810,192,12],[1248,810,192,12],[960,810,12,146],[1428,810,12,236]],"P":[[996,1010,60,6],[1152,1007,62,6],[1186,969,62,6],[1152,930,62,6],[1186,892,62,6],[1152,853,62,6],[1186,815,62,6]],"own":{"s":[[0,236,480,34],[312,216,34,20],[346,196,34,40],[380,176,40,60],[420,206,20,30]],"p":[[36,200,60,6]]},"slots":[["door",136,236,""],["enemy",400,176,"ground"],["prop",66,200,"prop.ban_nhap_an"]]},{"cx":2,"cy":2,"role":"landmark","links":"rd","main":true,"id":"tu_mau_da","label":"Tủ mẫu đá cuối dãy","S":[[960,776,192,34],[1248,776,192,34],[1004,742,100,34],[960,540,480,12],[960,540,12,236],[1428,540,12,146]],"P":[[1290,738,90,6],[1300,700,80,6],[1152,776,96,6]],"own":{"s":[[0,236,480,34],[44,202,100,34]],"p":[[330,198,90,6],[340,160,80,6]]},"slots":[["door",166,236,""],["prop",94,202,"prop.hom_phieu"],["pickup",380,160,"path"]]},{"cx":3,"cy":2,"role":"path","links":"lu","main":true,"id":"ban_cong_sanh","S":[[1440,776,480,34],[1500,758,90,18],[1770,758,90,18],[1440,540,192,12],[1728,540,192,12],[1440,540,12,146],[1908,540,12,236]],"P":[[1780,722,80,6],[1632,737,62,6],[1666,699,62,6],[1632,660,62,6],[1666,622,62,6],[1632,583,62,6],[1666,545,62,6]],"own":{"s":[[0,236,480,34],[60,218,90,18],[330,218,90,18]],"p":[[340,182,80,6]]},"slots":[["enemy",380,236,"ground"],["pickup",380,182,"path"],["prop",100,218,"prop.loa"]]},{"cx":3,"cy":1,"role":"landmark","links":"lrd","main":true,"id":"hoi_truong","label":"Hội trường ghế lật","S":[[1440,506,192,34],[1728,506,192,34],[1762,478,120,28],[1746,492,16,14],[1882,492,16,14],[1440,270,480,12],[1440,270,12,146],[1908,270,12,146]],"P":[[1476,476,40,6],[1530,476,40,6],[1502,442,60,6],[1632,506,96,6]],"own":{"s":[[0,236,480,34],[322,208,120,28],[306,222,16,14],[442,222,16,14]],"p":[[36,206,40,6],[90,206,40,6],[62,172,60,6]]},"slots":[["door",416,208,""],["hazard",56,206,"hazard.farewell1995.ghe_gap"],["hazard",110,206,"hazard.farewell1995.ghe_gap"],["pickup",92,172,"path"],["prop",340,208,"prop.loa"]]},{"cx":4,"cy":1,"role":"landmark","links":"lru","main":true,"id":"ban_thi_nghiem","label":"Bàn thí nghiệm chưa rửa","S":[[1920,506,480,34],[2246,478,108,28],[1920,270,192,12],[2208,270,192,12],[1920,270,12,146],[2388,270,12,146]],"P":[[2256,440,90,6],[1956,470,64,6],[2112,467,62,6],[2146,429,62,6],[2112,390,62,6],[2146,352,62,6],[2112,313,62,6],[2146,275,62,6]],"own":{"s":[[0,236,480,34],[326,208,108,28]],"p":[[336,170,90,6],[36,200,64,6]]},"slots":[["door",142,236,""],["prop",360,208,"prop.hom_phieu"],["pickup",380,170,"path"],["enemy",160,236,"ground"]]},{"cx":4,"cy":0,"role":"exit","links":"d","main":true,"id":"mai_ton","label":"Mái tôn, bồn nước","S":[[1920,236,192,34],[2208,236,192,34],[1964,206,90,30],[2250,216,30,20],[1920,0,480,12],[1920,0,12,236],[2388,0,12,236]],"P":[[1980,168,70,6],[2270,182,46,6],[2112,236,96,6]],"own":{"s":[[0,236,480,34],[44,206,90,30],[330,216,30,20]],"p":[[60,168,70,6],[350,182,46,6]]},"slots":[["door",430,236,""],["prop",90,206,"prop.hom_phieu"],["pickup",94,168,"path"],["prop",374,182,"prop.loa"]]},{"cx":2,"cy":4,"role":"path","links":"lr","main":false,"id":"gieng_thang","S":[[960,1316,480,34],[960,1080,480,12],[960,1080,12,146],[1428,1080,12,146]],"P":[[1000,1278,110,6],[1000,1240,80,6],[1030,1202,90,6],[1290,1278,110,6],[1320,1240,80,6],[1290,1202,90,6]],"own":{"s":[[0,236,480,34]],"p":[[40,198,110,6],[40,160,80,6],[70,122,90,6],[330,198,110,6],[360,160,80,6],[330,122,90,6]]},"slots":[["enemy",100,236,"ground"],["enemy",390,84,"air"],["pickup",110,122,"path"],["prop",400,160,"prop.hom_phieu"]]},{"cx":3,"cy":4,"role":"path","links":"lr","main":false,"id":"kho_ghe","S":[[1440,1316,480,34],[1484,1286,60,30],[1544,1256,50,60],[1594,1286,24,30],[1440,1080,480,12],[1440,1080,12,146],[1908,1080,12,146]],"P":[[1776,1280,96,6],[1790,1242,70,6]],"own":{"s":[[0,236,480,34],[44,206,60,30],[104,176,50,60],[154,206,24,30]],"p":[[336,200,96,6],[350,162,70,6]]},"slots":[["enemy",330,236,"ground"],["pickup",385,162,"path"],["prop",130,176,"prop.ban_nhap_an"]]},{"cx":4,"cy":4,"role":"shop","links":"lr","main":false,"id":"quay_nuoc","label":"Bàn nước cạnh nhà xe","S":[[1920,1316,480,34],[2250,1292,96,24],[1920,1080,480,12],[1920,1080,12,146],[2388,1080,12,146]],"P":[[1956,1278,54,6]],"own":{"s":[[0,236,480,34],[330,212,96,24]],"p":[[36,198,54,6]]},"slots":[["door",126,236,""],["prop",360,212,"prop.hom_phieu"],["prop",400,212,"prop.loa"]]},{"cx":5,"cy":4,"role":"secret","links":"l","main":false,"id":"gam_thang","label":"Gầm cầu thang phụ","S":[[2400,1316,480,34],[2444,1296,30,20],[2474,1276,70,40],[2400,1080,480,12],[2400,1080,12,146],[2868,1080,12,236]],"P":[[2460,1238,90,6],[2740,1280,90,6]],"own":{"s":[[0,236,480,34],[44,216,30,20],[74,196,70,40]],"p":[[60,158,90,6],[340,200,90,6]]},"slots":[["pickup",100,158,"secret"],["pickup",385,200,"secret"],["prop",110,196,"prop.hom_phieu"],["enemy",390,236,"ground"]]},{"cx":2,"cy":1,"role":"path","links":"lr","main":false,"id":"hanh_lang_giua","S":[[960,506,480,34],[960,270,480,12],[960,270,12,146],[1428,270,12,146]],"P":[[1004,468,90,6],[1112,434,84,6],[1216,468,84,6],[1320,434,84,6]],"own":{"s":[[0,236,480,34]],"p":[[44,198,90,6],[152,164,84,6],[256,198,84,6],[360,164,84,6]]},"slots":[["enemy",300,236,"ground"],["pickup",400,164,"path"],["prop",90,198,"prop.ban_nhap_an"],["hazard",195,236,"hazard.t1.den_chap_chon"]]},{"cx":1,"cy":1,"role":"landmark","links":"lr","main":false,"id":"thu_vien","label":"Phòng đọc sau hội trường","S":[[480,506,480,34],[524,474,96,32],[480,270,480,12],[480,270,12,146],[948,270,12,146]],"P":[[524,436,96,6],[816,474,96,6],[830,436,82,6]],"own":{"s":[[0,236,480,34],[44,204,96,32]],"p":[[44,166,96,6],[336,204,96,6],[350,166,82,6]]},"slots":[["door",164,236,""],["prop",90,204,"prop.ban_nhap_an"],["pickup",390,166,"path"]]},{"cx":0,"cy":1,"role":"secret","links":"r","main":false,"id":"sau_ke_sach","label":"Khe sau kệ sách","S":[[0,506,480,34],[330,474,100,32],[0,270,480,12],[0,270,12,236],[468,270,12,146]],"P":[[44,470,96,6],[44,432,80,6],[340,436,80,6]],"own":{"s":[[0,236,480,34],[330,204,100,32]],"p":[[44,200,96,6],[44,162,80,6],[340,166,80,6]]},"slots":[["pickup",80,162,"secret"],["pickup",380,166,"secret"],["prop",90,200,"prop.ban_nhap_an"],["prop",360,204,"prop.loa"]]},{"cx":5,"cy":1,"role":"path","links":"ld","main":false,"id":"hanh_lang_toi","S":[[2400,506,192,34],[2688,506,192,34],[2400,270,480,12],[2400,270,12,146],[2868,270,12,236]],"P":[[2440,468,100,6],[2740,468,100,6],[2756,430,70,6],[2592,506,96,6]],"own":{"s":[[0,236,480,34]],"p":[[40,198,100,6],[340,198,100,6],[356,160,70,6]]},"slots":[["hazard",90,236,"hazard.t1.den_chap_chon"],["hazard",390,236,"hazard.t1.den_chap_chon"],["enemy",370,236,"ground"],["enemy",100,120,"air"],["pickup",390,160,"path"]]},{"cx":5,"cy":2,"role":"path","links":"ud","main":false,"id":"lop_hoc","S":[[2400,776,192,34],[2688,776,192,34],[2730,762,110,14],[2400,540,192,12],[2688,540,192,12],[2400,540,12,236],[2868,540,12,236]],"P":[[2444,750,36,6],[2492,750,36,6],[2540,750,36,6],[2752,726,80,6],[2592,776,96,6],[2592,737,62,6],[2626,699,62,6],[2592,660,62,6],[2626,622,62,6],[2592,583,62,6],[2626,545,62,6]],"own":{"s":[[0,236,480,34],[330,222,110,14]],"p":[[44,210,36,6],[92,210,36,6],[140,210,36,6],[352,186,80,6]]},"slots":[["enemy",390,222,"ground"],["pickup",392,186,"path"],["prop",62,210,"prop.ban_nhap_an"],["prop",420,222,"prop.bang_lop"]]},{"cx":5,"cy":3,"role":"shortcut","links":"u","main":false,"id":"cua_thang_may","label":"Thang máy về sảnh","S":[[2400,1046,480,34],[2400,810,192,12],[2688,810,192,12],[2400,810,12,236],[2868,810,12,236]],"P":[[2440,1008,90,6],[2706,1008,80,6],[2592,1007,62,6],[2626,969,62,6],[2592,930,62,6],[2626,892,62,6],[2592,853,62,6],[2626,815,62,6]],"own":{"s":[[0,236,480,34]],"p":[[40,198,90,6],[306,198,80,6]]},"slots":[["door",426,236,""],["pickup",84,198,"path"],["prop",130,236,"prop.bang_lop"]]}]},{"seed":656,"cols":7,"rows":5,"cells":[{"cx":0,"cy":4,"role":"entry","links":"r","main":true,"id":"san_truoc","label":"Sân trước, bậc vào sảnh","S":[[0,1316,480,34],[48,1296,84,20],[330,1302,24,14],[354,1288,70,28],[424,1302,24,14],[0,1080,480,12],[0,1080,12,236],[468,1080,12,146]],"P":[[344,1248,90,6]],"own":{"s":[[0,236,480,34],[48,216,84,20],[330,222,24,14],[354,208,70,28],[424,222,24,14]],"p":[[344,168,90,6]]},"slots":[["spawn",160,236,""],["door",300,236,""],["prop",90,216,"prop.hom_phieu"],["prop",440,222,"prop.loa"]]},{"cx":1,"cy":4,"role":"landmark","links":"lru","main":true,"id":"phong_may","label":"Phòng máy tầng một","S":[[480,1316,480,34],[806,1286,40,30],[480,1080,192,12],[768,1080,192,12],[480,1080,12,146],[948,1080,12,146]],"P":[[520,1290,60,6],[592,1290,60,6],[796,1250,60,6],[672,1277,62,6],[706,1239,62,6],[672,1200,62,6],[706,1162,62,6],[672,1123,62,6],[706,1085,62,6]],"own":{"s":[[0,236,480,34],[326,206,40,30]],"p":[[40,210,60,6],[112,210,60,6],[316,170,60,6]]},"slots":[["door",420,236,""],["prop",345,170,"prop.hom_phieu"],["prop",346,206,"prop.ban_nhap_an"]]},{"cx":1,"cy":3,"role":"path","links":"rd","main":true,"id":"chieu_nghi","S":[[480,1046,192,34],[768,1046,192,34],[524,1026,30,20],[554,1006,30,40],[584,986,50,60],[634,1010,24,36],[782,1010,24,36],[806,986,50,60],[856,1006,30,40],[886,1026,30,20],[480,810,480,12],[480,810,12,236],[948,810,12,146]],"P":[[580,948,60,6],[672,1046,96,6]],"own":{"s":[[0,236,480,34],[44,216,30,20],[74,196,30,40],[104,176,50,60],[154,200,24,36],[302,200,24,36],[326,176,50,60],[376,196,30,40],[406,216,30,20]],"p":[[100,138,60,6]]},"slots":[["pickup",130,138,"path"],["prop",350,176,"prop.loa"],["prop",130,176,"rest"]]},{"cx":2,"cy":3,"role":"landmark","links":"lr","main":true,"id":"giang_duong_bac","label":"Giảng đường còn sáng đèn","S":[[960,1046,480,34],[1272,1026,34,20],[1306,1006,34,40],[1340,986,40,60],[1380,1016,20,30],[960,810,480,12],[960,810,12,146],[1428,810,12,146]],"P":[[996,1010,60,6]],"own":{"s":[[0,236,480,34],[312,216,34,20],[346,196,34,40],[380,176,40,60],[420,206,20,30]],"p":[[36,200,60,6]]},"slots":[["door",136,236,""],["enemy",400,176,"ground"],["prop",66,200,"prop.ban_nhap_an"]]},{"cx":3,"cy":3,"role":"landmark","links":"lu","main":true,"id":"tu_mau_da","label":"Tủ mẫu đá cuối dãy","S":[[1440,1046,480,34],[1484,1012,100,34],[1440,810,192,12],[1728,810,192,12],[1440,810,12,146],[1908,810,12,236]],"P":[[1770,1008,90,6],[1780,970,80,6],[1632,1007,62,6],[1666,969,62,6],[1632,930,62,6],[1666,892,62,6],[1632,853,62,6],[1666,815,62,6]],"own":{"s":[[0,236,480,34],[44,202,100,34]],"p":[[330,198,90,6],[340,160,80,6]]},"slots":[["door",166,236,""],["prop",94,202,"prop.hom_phieu"],["pickup",380,160,"path"]]},{"cx":3,"cy":2,"role":"path","links":"rd","main":true,"id":"hang_ghe_lat","S":[[1440,776,192,34],[1728,776,192,34],[1440,540,480,12],[1440,540,12,236],[1908,540,12,146]],"P":[[1480,744,50,6],[1544,712,50,6],[1766,744,50,6],[1830,712,50,6],[1632,776,96,6]],"own":{"s":[[0,236,480,34]],"p":[[40,204,50,6],[104,172,50,6],[326,204,50,6],[390,172,50,6]]},"slots":[["hazard",65,204,"hazard.farewell1995.ghe_gap"],["hazard",351,204,"hazard.farewell1995.ghe_gap"],["enemy",400,236,"ground"],["pickup",415,172,"path"],["prop",60,236,"prop.loa"]]},{"cx":4,"cy":2,"role":"landmark","links":"lud","main":true,"id":"hoi_truong","label":"Hội trường ghế lật","S":[[1920,776,192,34],[2208,776,192,34],[2242,748,120,28],[2226,762,16,14],[2362,762,16,14],[1920,540,192,12],[2208,540,192,12],[1920,540,12,146],[2388,540,12,236]],"P":[[1956,746,40,6],[2010,746,40,6],[1982,712,60,6],[2112,776,96,6],[2112,737,62,6],[2146,699,62,6],[2112,660,62,6],[2146,622,62,6],[2112,583,62,6],[2146,545,62,6]],"own":{"s":[[0,236,480,34],[322,208,120,28],[306,222,16,14],[442,222,16,14]],"p":[[36,206,40,6],[90,206,40,6],[62,172,60,6]]},"slots":[["door",416,208,""],["hazard",56,206,"hazard.farewell1995.ghe_gap"],["hazard",110,206,"hazard.farewell1995.ghe_gap"],["pickup",92,172,"path"],["prop",340,208,"prop.loa"]]},{"cx":4,"cy":1,"role":"landmark","links":"lud","main":true,"id":"ban_thi_nghiem","label":"Bàn thí nghiệm chưa rửa","S":[[1920,506,192,34],[2208,506,192,34],[2246,478,108,28],[1920,270,192,12],[2208,270,192,12],[1920,270,12,146],[2388,270,12,236]],"P":[[2256,440,90,6],[1956,470,64,6],[2112,506,96,6],[2112,467,62,6],[2146,429,62,6],[2112,390,62,6],[2146,352,62,6],[2112,313,62,6],[2146,275,62,6]],"own":{"s":[[0,236,480,34],[326,208,108,28]],"p":[[336,170,90,6],[36,200,64,6]]},"slots":[["door",142,236,""],["prop",360,208,"prop.hom_phieu"],["pickup",380,170,"path"],["enemy",160,236,"ground"]]},{"cx":4,"cy":0,"role":"exit","links":"d","main":true,"id":"mai_ton","label":"Mái tôn, bồn nước","S":[[1920,236,192,34],[2208,236,192,34],[1964,206,90,30],[2250,216,30,20],[1920,0,480,12],[1920,0,12,236],[2388,0,12,236]],"P":[[1980,168,70,6],[2270,182,46,6],[2112,236,96,6]],"own":{"s":[[0,236,480,34],[44,206,90,30],[330,216,30,20]],"p":[[60,168,70,6],[350,182,46,6]]},"slots":[["door",430,236,""],["prop",90,206,"prop.hom_phieu"],["pickup",94,168,"path"],["prop",374,182,"prop.loa"]]},{"cx":2,"cy":4,"role":"path","links":"lr","main":false,"id":"khe_noi","S":[[960,1316,170,34],[1174,1316,92,34],[1310,1316,130,34],[1130,1344,44,6],[1266,1344,44,6],[960,1080,480,12],[960,1080,12,146],[1428,1080,12,146]],"P":[[1110,1278,80,6],[1250,1278,80,6]],"own":{"s":[[0,236,170,34],[214,236,92,34],[350,236,130,34]],"p":[[150,198,80,6],[290,198,80,6]]},"slots":[["enemy",260,236,"ground"],["pickup",330,198,"path"],["prop",60,236,"prop.bang_lop"]]},{"cx":3,"cy":4,"role":"shop","links":"lr","main":false,"id":"quay_nuoc","label":"Bàn nước cạnh nhà xe","S":[[1440,1316,480,34],[1770,1292,96,24],[1440,1080,480,12],[1440,1080,12,146],[1908,1080,12,146]],"P":[[1476,1278,54,6]],"own":{"s":[[0,236,480,34],[330,212,96,24]],"p":[[36,198,54,6]]},"slots":[["door",126,236,""],["prop",360,212,"prop.hom_phieu"],["prop",400,212,"prop.loa"]]},{"cx":4,"cy":4,"role":"secret","links":"l","main":false,"id":"gam_thang","label":"Gầm cầu thang phụ","S":[[1920,1316,480,34],[1964,1296,30,20],[1994,1276,70,40],[1920,1080,480,12],[1920,1080,12,146],[2388,1080,12,236]],"P":[[1980,1238,90,6],[2260,1280,90,6]],"own":{"s":[[0,236,480,34],[44,216,30,20],[74,196,70,40]],"p":[[60,158,90,6],[340,200,90,6]]},"slots":[["pickup",100,158,"secret"],["pickup",385,200,"secret"],["prop",110,196,"prop.hom_phieu"],["enemy",390,236,"ground"]]},{"cx":4,"cy":3,"role":"path","links":"ru","main":false,"id":"hanh_lang_toi","S":[[1920,1046,480,34],[1920,810,192,12],[2208,810,192,12],[1920,810,12,236],[2388,810,12,146]],"P":[[1960,1008,100,6],[2260,1008,100,6],[2276,970,70,6],[2112,1007,62,6],[2146,969,62,6],[2112,930,62,6],[2146,892,62,6],[2112,853,62,6],[2146,815,62,6]],"own":{"s":[[0,236,480,34]],"p":[[40,198,100,6],[340,198,100,6],[356,160,70,6]]},"slots":[["hazard",90,236,"hazard.t1.den_chap_chon"],["hazard",390,236,"hazard.t1.den_chap_chon"],["enemy",370,236,"ground"],["enemy",100,120,"air"],["pickup",390,160,"path"]]},{"cx":5,"cy":3,"role":"landmark","links":"lr","main":false,"id":"thu_vien","label":"Phòng đọc sau hội trường","S":[[2400,1046,480,34],[2444,1014,96,32],[2400,810,480,12],[2400,810,12,146],[2868,810,12,146]],"P":[[2444,976,96,6],[2736,1014,96,6],[2750,976,82,6]],"own":{"s":[[0,236,480,34],[44,204,96,32]],"p":[[44,166,96,6],[336,204,96,6],[350,166,82,6]]},"slots":[["door",164,236,""],["prop",90,204,"prop.ban_nhap_an"],["pickup",390,166,"path"]]},{"cx":6,"cy":3,"role":"secret","links":"l","main":false,"id":"sau_ke_sach","label":"Khe sau kệ sách","S":[[2880,1046,480,34],[3210,1014,100,32],[2880,810,480,12],[2880,810,12,146],[3348,810,12,236]],"P":[[2924,1010,96,6],[2924,972,80,6],[3220,976,80,6]],"own":{"s":[[0,236,480,34],[330,204,100,32]],"p":[[44,200,96,6],[44,162,80,6],[340,166,80,6]]},"slots":[["pickup",80,162,"secret"],["pickup",380,166,"secret"],["prop",90,200,"prop.ban_nhap_an"],["prop",360,204,"prop.loa"]]},{"cx":3,"cy":1,"role":"path","links":"lr","main":false,"id":"sanh_thang_may","S":[[1440,506,480,34],[1780,484,90,22],[1440,270,480,12],[1440,270,12,146],[1908,270,12,146]],"P":[[1480,468,90,6]],"own":{"s":[[0,236,480,34],[340,214,90,22]],"p":[[40,198,90,6]]},"slots":[["prop",385,214,"rest"],["pickup",84,198,"path"],["prop",110,236,"prop.hom_phieu"]]},{"cx":2,"cy":1,"role":"path","links":"lr","main":false,"id":"kho_ghe","S":[[960,506,480,34],[1004,476,60,30],[1064,446,50,60],[1114,476,24,30],[960,270,480,12],[960,270,12,146],[1428,270,12,146]],"P":[[1296,470,96,6],[1310,432,70,6]],"own":{"s":[[0,236,480,34],[44,206,60,30],[104,176,50,60],[154,206,24,30]],"p":[[336,200,96,6],[350,162,70,6]]},"slots":[["enemy",330,236,"ground"],["pickup",385,162,"path"],["prop",130,176,"prop.ban_nhap_an"]]},{"cx":1,"cy":1,"role":"path","links":"lr","main":false,"id":"ghe_lat_doi","S":[[480,506,480,34],[480,270,480,12],[480,270,12,146],[948,270,12,146]],"P":[[540,472,50,6],[606,438,50,6],[672,406,96,6],[784,438,50,6],[850,472,50,6]],"own":{"s":[[0,236,480,34]],"p":[[60,202,50,6],[126,168,50,6],[192,136,96,6],[304,168,50,6],[370,202,50,6]]},"slots":[["hazard",85,202,"hazard.farewell1995.ghe_gap"],["hazard",151,168,"hazard.farewell1995.ghe_gap"],["hazard",329,168,"hazard.farewell1995.ghe_gap"],["hazard",395,202,"hazard.farewell1995.ghe_gap"],["enemy",240,236,"ground"],["enemy",330,96,"air"],["pickup",240,136,"path"]]},{"cx":0,"cy":1,"role":"shortcut","links":"r","main":false,"id":"cua_thang_may","label":"Thang máy về sảnh","S":[[0,506,480,34],[0,270,480,12],[0,270,12,236],[468,270,12,146]],"P":[[40,468,90,6],[306,468,80,6]],"own":{"s":[[0,236,480,34]],"p":[[40,198,90,6],[306,198,80,6]]},"slots":[["door",426,236,""],["pickup",84,198,"path"],["prop",130,236,"prop.bang_lop"]]}]}]/*END*/;
+const W = 480, H = 270, FL = 236;
+const q = new URLSearchParams(location.search);
+
+/* ---------- bảng màu: xem docs/art/07_t5_visual_language.md ---------- */
+const C = {
+  ink:'#0e1120', cut:'#171c2e', cutHi:'#2c3450', cutLo:'#10141f', tile:'#b9c0bd', tileLo:'#8b9492', edge:'#f1e2b4',
+  ochre:'#b98a33', ochreLo:'#8d6826', ochreHi:'#cda04a', cream:'#d8cc9a', creamLo:'#a39768',
+  slat:'#b3a077', slatLo:'#9b8961', wood:'#6e4027', woodLo:'#44261a', woodHi:'#94603a', redwood:'#7a3a2c',
+  ceil:'#c9cecb', ceilLo:'#8e9696', lamp:'#f6fbf4', fan:'#4fa394', fanLo:'#2f6d64', ac:'#d9d6c6', acLo:'#8f8d80',
+  pale:'#a9c4c2', paleLo:'#86a3a3', yellow:'#d9c069', yellowLo:'#a48d43', metal:'#8a8f92', metalLo:'#54595f', metalHi:'#c3c9cb',
+  roof:'#4a7476', roofLo:'#345457', roofGrey:'#8f9a8a', red:'#a2453a', pink:'#a08078', leaf:'#23402c', leafHi:'#35583a', leafLo:'#172c20', bark:'#3a3130',
+  white:'#dfe3de', screen:'#7fb6d8', blue:'#3a5a94', green:'#2f5a48',
+};
+const hash = (a, b = 0, c = 0) => { let h = (a * 374761393 + b * 668265263 + c * 2147483647) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+let g; // ngữ cảnh đang vẽ
+const R = (c, x, y, w, h) => { g.fillStyle = c; g.fillRect(x | 0, y | 0, w | 0, h | 0); };
+const box = (c, x, y, w, h, o = C.ink) => { R(o, x - 1, y - 1, w + 2, h + 2); R(c, x, y, w, h); };
+
+/* ---------- loại phòng của từng mảnh ---------- */
+const KIND = { san_truoc:'yard', nha_xe:'park', ban_cong_sanh:'open', hanh_lang_lan_can:'open', mai_ton:'roof', hoi_truong:'hall', hang_ghe_lat:'hall', ghe_lat_doi:'hall',
+  thu_vien:'lib', sau_ke_sach:'lib', phong_may:'pc', lop_hoc:'class', giang_duong_bac:'class', ban_thi_nghiem:'lab', tu_mau_da:'geo', sanh_thang_may:'lift', cua_thang_may:'lift' };
+const kind = c => KIND[c.id] || 'cor';
+const OPEN = new Set(['yard', 'park', 'open', 'roof']);
+/* Vỏ của từng khối/nền dựng tay, theo đúng thứ tự trong mảnh (bỏ khối sàn). */
+const SKIN = {
+  san_truoc:[['planter','step','step','step'],['awning']], sanh:[['desk'],['board']],
+  hanh_lang_giua:[[],['board','lintel','ac','lintel']], hanh_lang_cua_chop:[['desk','desk'],['ac']], hanh_lang_toi:[[],['board','board','lintel']],
+  hanh_lang_lan_can:[['bench','bench'],['rail']], ban_cong_sanh:[['planter','planter'],['awning']], khe_noi:[[],['pipe','pipe']],
+  thang_len:[['stair','stair','stair','stair'],['board']], thang_xuong:[['stair','stair','stair','stair'],['board']],
+  gieng_thang:[[],['landing','landing','landing','landing','landing','landing']], chieu_nghi:[['stair','stair','stair','stair','stair','stair','stair','stair'],['board']],
+  sanh_thang_may:[['bench'],['board']], lop_hoc:[['podium'],['table','table','table','board']],
+  hang_ghe_lat:[[],['seat','speaker','seat','speaker']], ghe_lat_doi:[[],['seat','seat','ac','seat','seat']], kho_ghe:[['crate','crate','crate'],['shelf','shelf']],
+  phong_may:[['rack'],['pctable','pctable','shelf']], giang_duong_bac:[['tier','tier','tier','tier'],['board']], tu_mau_da:[['rocks'],['rockshelf','rockshelf']],
+  hoi_truong:[['stage','step2','step2'],['seat','seat','speaker']], thu_vien:[['books'],['bookshelf','books_p','bookshelf']], ban_thi_nghiem:[['labbench'],['labshelf','table']],
+  mai_ton:[['tank','step'],['tanktop','shed']], nha_xe:[[],['shed','shed']], quay_nuoc:[['desk'],['board']], cua_thang_may:[[],['board','board']],
+  gam_thang:[['stair','stair'],['landing','board']], sau_ke_sach:[['books'],['bookshelf','bookshelf','bookshelf']],
+};
+
+/* ---------- nhịp cột – cửa sổ ---------- */
+function louvre(x, y, w, h, fr, frLo, lv, lvLo, openPane) { // cửa chớp nhiều cánh; openPane: cánh mở nhìn thấy trời
+  box(fr, x, y, w, h); const n = Math.max(2, Math.round(w / 16)), pw = (w - 2) / n;
+  for (let i = 0; i < n; i++) {
+    const px = Math.round(x + 1 + i * pw) + 1, qw = Math.round(pw) - 2;
+    if (i === openPane) { g.clearRect(px, y + 3, qw, h - 6); g.fillStyle = 'rgba(120,150,190,.10)'; g.fillRect(px, y + 3, qw, h - 6);
+      for (let k = y + 10; k < y + h - 6; k += 11) R(frLo, px, k, qw, 1); R(frLo, px + (qw >> 1), y + 3, 1, h - 6); continue; }
+    R(lvLo, px, y + 3, qw, h - 6); for (let k = y + 4; k < y + h - 4; k += 3) R(lv, px, k, qw, 1);
+    R(frLo, px, y + (h >> 1) - 1, qw, 2);
+  }
+}
+function glass(x, y, w, h, fr) { box(fr, x, y, w, h); g.clearRect(x + 2, y + 2, w - 4, h - 4); g.fillStyle = 'rgba(110,150,200,.12)'; g.fillRect(x + 2, y + 2, w - 4, h - 4);
+  R(fr, x + (w >> 1) - 1, y, 2, h); R(fr, x, y + (h * .32 | 0), w, 2); }
+function door(x, w, h, col, lo, lit) { const y = FL - h; box(col, x - w / 2, y, w, h); R(lo, x - 1, y + 14, 2, h - 14); R(lit ? '#ffe3a0' : '#2b3146', x - w / 2 + 3, y + 3, w - 6, 9);
+  for (const s of [-1, 1]) { const px = s < 0 ? x - w / 2 + 3 : x + 3; R(lo, px, y + 17, w / 2 - 6, 18); R(lo, px, y + 39, w / 2 - 6, h - 43); R(lit ? '#e9bb62' : '#39405a', px + 2, y + 19, w / 2 - 10, 14); }
+  R(C.edge, x + 4, y + h * .55, 2, 4); }
+function beamCeiling(k) { // dầm và máng cáp hạ thấp trần thị giác: phòng cao 224 px nhưng mắt đọc trần ở khoảng y = 62
+  const top = k === 'hall' ? C.ceil : '#6d6a58', lo = k === 'hall' ? C.ceilLo : '#4d4c42';
+  R(lo, 0, 12, W, 50);
+  if (k === 'hall') { for (let x = 0; x < W; x += 96) { R(top, x + 8, 18, 80, 34); R(C.lamp, x + 10, 48, 76, 2); R(C.lamp, x + 30, 26, 36, 9); R(lo, x + 30, 30, 36, 1); } R('#5d3226', 0, 58, W, 4); }
+  else { R('#5a584b', 0, 12, W, 8); for (let x = 0; x < W; x += 120) R('#7b7762', x, 12, 14, 50); R(C.metalLo, 0, 26, W, 6); R(C.metal, 0, 26, W, 1); R('#3c3b36', 0, 58, W, 4); R('#7d8a86', 0, 40, W, 3); for (let x = 30; x < W; x += 60) R(C.metalLo, x, 38, 2, 7); }
+}
+const shaft = c => c.links.includes('u') || c.links.includes('d');
+function bays(c, fn) { for (let i = 0; i < 4; i++) { const x = i * 120; if (shaft(c) && x + 110 > 186 && x + 14 < 294) { fn(x, i, true); continue; } fn(x, i, false); } }
+
+function backWall(c) {
+  const k = kind(c), s = c.cx * 7 + c.cy * 13;
+  if (k === 'yard' || k === 'park') return yardBack(c, k);
+  if (k === 'roof') return roofBack(c);
+  if (k === 'open') return openBack(c);
+  const wall = { cor:C.ochre, hall:C.slat, lib:C.pale, pc:C.cream, class:'#c9b583', lab:'#b9c2bd', geo:'#bda268', lift:'#c0a35a' }[k];
+  const low = { cor:C.ochreLo, hall:C.wood, lib:C.paleLo, pc:C.creamLo, class:'#9a8457', lab:'#8d9a98', geo:'#8b7040', lift:'#8f743a' }[k];
+  R(wall, 0, 12, W, FL - 12);
+  if (k === 'hall') for (let x = 0; x < W; x += 4) R(C.slatLo, x, 62, 1, FL - 62);
+  else { R(low, 0, FL - 34, W, 34); R(C.ink, 0, FL - 35, W, 1); for (let i = 0; i < 26; i++) R(low, hash(i, s) * W, 70 + hash(s, i) * 120, 5 + hash(i, 3) * 12, 1); }
+  beamCeiling(k);
+  bays(c, (x, i, cutBay) => {
+    if (!(cutBay && x > 180 && x < 294)) { const pc = k === 'hall' ? C.redwood : wall; R(C.ink, x - 1, 62, 1, FL - 62); R(pc, x, 62, 14, FL - 62); R(k === 'hall' ? '#93503c' : C.edge, x, 62, 1, FL - 62); R(low, x + 12, 62, 3, FL - 62); }
+    if (cutBay) return;
+    const wx = x + 32, pane = hash(s, i) < .6 ? (hash(i, s) * 4 | 0) : -1;
+    if (k === 'cor') { if (i % 2 === (c.cx & 1)) louvre(wx, 104, 64, 78, C.cream, C.creamLo, '#b6ab7c', '#8f8559', pane); else plainDoor(x + 64, k); }
+    if (k === 'hall') louvre(wx - 4, 118, 72, 86, C.wood, C.woodLo, '#8c5a3a', '#532f20', pane);
+    if (k === 'lib') louvre(wx + 6, 96, 52, 50, C.yellow, C.yellowLo, '#e8d58b', '#b59c4c', -1);
+    if (k === 'pc' || k === 'class') { if (i === (k === 'pc' ? 0 : 1) || i === 3) louvre(wx, 98, 64, 58, C.white, '#a7aca4', '#b08a6c', '#8a6a52', pane); }
+    if (k === 'lab' || k === 'geo') { if (i % 2) glass(wx, 96, 60, 62, k === 'lab' ? C.white : C.cream); }
+    if (k === 'lift') { if (i % 2) lift(x + 66); else louvre(wx, 104, 64, 70, C.cream, C.creamLo, '#b6ab7c', '#8f8559', pane); }
+  });
+  if (k === 'hall') { // máy lạnh treo tường và các hàng ghế lật phía sau, chỉ là nền
+    for (const x of [52, 172, 412]) { if (shaft(c) && x === 172) continue; if (c.id === 'hoi_truong' && x > 300) continue; box(C.ac, x, 84, 42, 13); R(C.acLo, x + 3, 91, 36, 1); R(C.acLo, x + 3, 94, 36, 1); }
+    for (const [y, st, col] of [[190, 11, '#5d3a2a'], [202, 0, '#6b3f2d']]) for (let x = 18 + st; x < (c.id === 'hoi_truong' ? 290 : 456); x += 23) { if (c.links.includes('u') && x > 168 && x < 292) continue; R(C.woodLo, x - 1, y - 1, 19, 28); R(col, x, y, 17, 17); R(C.woodHi, x + 1, y, 15, 1); R(C.woodLo, x + 1, y + 20, 15, 4); R('#8f9596', x + 2, y + 24, 2, FL - y - 24); R('#8f9596', x + 13, y + 24, 2, FL - y - 24); } }
+  if (k === 'class') { blackboard(c.id === 'lop_hoc' ? 318 : 34, 108, 100, 52); }
+  if (k === 'hall' && c.id === 'hoi_truong') { box('#7d2b2a', 310, 86, 144, 118); for (let x = 312; x < 454; x += 6) R('#64201f', x, 86, 2, 118); box('#cfd6d2', 322, 112, 66, 42); R('#b9c4c4', 322, 149, 66, 5); }
+  if (k === 'lab') { R('#8d9a98', 0, 206, W, 1); for (let x = 20; x < W; x += 20) R('#a8b3ae', x, 176, 1, 60); }
+}
+function plainDoor(x) { door(x, 40, 74, '#8a6a35', '#5f4720', false); }
+function blackboard(x, y, w, h) { box(C.wood, x - 3, y - 3, w + 6, h + 6); R(C.green, x, y, w, h); for (let i = 0; i < 7; i++) R('#54796a', x + 6 + hash(i) * (w * .5), y + 7 + i * 6, 12 + hash(i, 9) * 26, 1); R(C.white, x + 4, y + h + 1, 10, 2); }
+function lift(x) { box(C.metalLo, x - 24, FL - 76, 48, 76); R(C.metal, x - 20, FL - 70, 40, 70); R(C.metalHi, x - 18, FL - 68, 3, 66); R(C.metalHi, x + 8, FL - 68, 2, 66); R(C.ink, x - 1, FL - 70, 2, 70); R(C.ink, x - 9, FL - 87, 18, 8); R('#ff8d5c', x - 3, FL - 85, 5, 4); box(C.metalHi, x + 29, FL - 44, 5, 12); R('#ffcf70', x + 30, FL - 41, 3, 3); }
+
+function tree(x, base, h, s, big) { R(C.bark, x - 3, base - h, 6, h); R('#574a45', x - 3, base - h, 2, h); R('#c9c7bb', x - 4, base - 16, 8, 16); // gốc quét vôi trắng
+  for (let i = 0; i < 22; i++) { const a = hash(i, s) * 6.28, r = Math.sqrt(hash(s, i)), w = 12 + hash(i, s, 2) * 16; R([C.leaf, C.leafLo, C.leafHi][i % 3], x + Math.cos(a) * r * big - w / 2, base - h - 8 + Math.sin(a) * r * big * .55, w, 7); } }
+function yardBack(c, k) { // sân gạch, tường nhà phía sau, cây
+  const y0 = 58; R('#8a6b30', 250, y0, 230, FL - y0); R('#6d5324', 250, FL - 30, 230, 30);
+  for (let x = 262; x < 480; x += 74) { R('#a58342', x - 10, y0, 9, FL - y0); if (k === 'park' || x > 300) louvre(x + 6, 96, 48, 60, C.cream, C.creamLo, '#b6ab7c', '#8f8559', 1); }
+  R(C.cream, 246, y0 - 6, 234, 6); R(C.ink, 246, y0, 234, 1);
+  if (k === 'yard') { door(300, 44, 80, C.wood, C.woodLo, true); }
+  tree(92, FL, 96, 3, 74); tree(196, FL, 78, 8, 50);
+  if (k === 'park') for (const x of [40, 118, 300, 352]) moto(x);
+  R('#5b4a44', 0, FL - 3, W, 3);
+}
+function moto(x) { const y = FL; for (const d of [0, 26]) { R(C.ink, x + d, y - 11, 11, 11); R('#4a4f5c', x + d + 3, y - 8, 5, 5); } R(['#8e3b34', '#3a5a94', '#49545f'][x % 3], x + 5, y - 19, 22, 8); R(C.ink, x + 3, y - 22, 14, 4); R(C.metal, x + 28, y - 26, 2, 14); R(C.metal, x + 25, y - 26, 6, 2); }
+function openBack(c) { // ban công / hành lang ngoài: cột và lan can, phía sau là trời
+  R('#8a6b30', 0, 12, W, 40); R('#a58342', 0, 46, W, 6); R(C.ink, 0, 52, W, 1);
+  for (let x = 4; x < W; x += 116) { if (shaft(c) && x > 180 && x < 290) continue; R(C.ink, x - 1, 52, 16, FL - 52); R(C.ochre, x, 52, 14, FL - 52); R(C.ochreHi, x, 52, 2, FL - 52); R(C.ochreLo, x + 11, 52, 3, FL - 52); }
+  R(C.ink, 0, FL - 31, W, 1); R(C.cream, 0, FL - 30, W, 4); R(C.creamLo, 0, FL - 26, W, 1); for (let x = 6; x < W; x += 9) { R(C.creamLo, x, FL - 25, 4, 21); R(C.cream, x, FL - 25, 1, 21); } R(C.creamLo, 0, FL - 4, W, 4);
+}
+function roofBack(c) { // chỉ có lan can mái, cột thu lôi, dây; trời chiếm phần lớn
+  R(C.roofLo, 0, FL - 40, W, 40); for (let x = 0; x < W; x += 8) { R(C.roof, x, FL - 40, 4, 40); R('#5f8b8c', x, FL - 40, 1, 40); } R(C.ink, 0, FL - 41, W, 1); R('#6f9999', 0, FL - 40, W, 2);
+  R(C.metal, 316, 70, 2, FL - 110); R(C.metal, 308, 82, 18, 1); R(C.metal, 311, 92, 12, 1);
+  if (shaft(c)) { box('#8a6b30', 176, 128, 128, FL - 128); R(C.roof, 170, 120, 140, 8); R(C.ink, 170, 128, 140, 1); }
+}
+function stairwell(c) { // ống leo của máy = lồng cầu thang: hốc tối, chiếu nghỉ so le, vế thang, tay vịn
+  const u = c.links.includes('u'), d = c.links.includes('d'), k = kind(c);
+  if (u) { R(C.ink, 187, 0, 106, FL); R('#5b471f', 188, 0, 104, FL); for (let y = 6; y < FL; y += 30) R('#665024', 188, y, 104, 1); R('#3f3118', 188, 0, 5, FL);
+    const pts = []; for (let i = 0; i <= 7; i++) pts.push([i === 0 ? 270 : (i % 2 ? 223 : 257), FL - Math.round(i * H / 7)]);
+    for (let i = 0; i < 7; i++) { const [xa, ya] = pts[i], [xb, yb] = pts[i + 1], n = 6; for (let j = 0; j < n; j++) { const x = xa + (xb - xa) * (j + .5) / n, y = ya + (yb - ya) * (j + 1) / n; R('#3a2d15', x - 9, y, 18, 8); R('#8a7a52', x - 9, y, 18, 1); } }
+    for (let i = 1; i < 7; i++) { const [x, y] = pts[i]; for (let j = -28; j <= 28; j += 8) R('#4c4a40', x + j, y - 15, 1, 15); R(C.woodHi, x - 30, y - 16, 60, 2); } }
+  else if (d && !OPEN.has(k)) { for (let x = 192; x < 290; x += 9) R('#8a7a52', x, FL - 24, 1, 24); R(C.woodHi, 190, FL - 26, 100, 3); for (const x of [188, 288]) box(C.woodHi, x, FL - 30, 4, 30); }
+}
+/* ánh đèn: chùm bậc thang, không làm mờ */
+function lightCone(x, y, w, col, a) { for (const [m, k] of [[1, .5], [1.7, .35]]) { g.fillStyle = `rgba(${col},${a * k * 1.3})`; for (let i = y; i < FL; i += 2) { const ww = w * m + (i - y) * .62 * m; g.fillRect(x - ww / 2 | 0, i, ww | 0, 2); } } }
+
+/* ---------- vỏ khối chơi được ---------- */
+function lip(x, y, w) { R(C.edge, x, y, w, 2); }
+function skinSolid(t, x, y, w, h, c) {
+  const o = () => R(C.ink, x - 1, y, w + 2, h);
+  switch (t) {
+    case 'planter': o(); R('#8c5a48', x, y, w, h); for (let i = 0; i < w; i += 10) R('#6e4437', x + i, y + 7, 1, h - 7); R('#a57462', x, y + 2, w, 4); break;
+    case 'step': case 'step2': case 'podium': o(); R(t === 'step' ? '#8d5b50' : C.wood, x, y, w, h); R(t === 'step' ? '#6b423a' : C.woodLo, x, y + 8, w, 1); break;
+    case 'desk': o(); R(C.wood, x, y, w, h); R(C.woodHi, x, y + 2, w, 3); for (let i = 5; i + 16 < w; i += 20) { R(C.woodLo, x + i, y + 8, 15, h - 11); R(C.woodHi, x + i + 2, y + 10, 11, 1); } break;
+    case 'bench': o(); R('#7f7f78', x, y, w, 6); R('#55564f', x + 5, y + 6, 8, h - 6); R('#55564f', x + w - 13, y + 6, 8, h - 6); R('#2a2c33', x + 13, y + 6, w - 26, h - 6); break;
+    case 'stair': o(); R('#9a8f76', x, y, w, h); R('#6f6650', x, y + 5, w, h - 5); for (let i = y + 12; i < y + h; i += 9) R('#5d553f', x, i, w, 1); if (y > 160) break; break;
+    case 'crate': o(); R(C.wood, x, y, w, h); for (let j = y + 4; j < y + h - 3; j += 9) { R(C.woodLo, x + 2, j, w - 4, 7); R(C.woodHi, x + 3, j + 1, w - 6, 1); } break;
+    case 'rack': o(); R('#22262f', x, y, w, h); for (let j = y + 4; j < y + h - 2; j += 5) { R('#3c434f', x + 3, j, w - 6, 3); R(hash(j) < .5 ? '#6fe0a0' : '#ffb45c', x + w - 7, j + 1, 2, 1); } break;
+    case 'tier': o(); R(C.wood, x, y, w, h); R(C.woodHi, x, y + 2, w, 2); R(C.woodLo, x + w - 2, y + 4, 2, h - 4); for (let j = y + 10; j < y + h; j += 10) R(C.woodLo, x, j, w, 1); break;
+    case 'stage': o(); R(C.woodHi, x, y, w, 5); R(C.slat, x, y + 5, w, h - 5); for (let i = 0; i < w; i += 5) R(C.slatLo, x + i, y + 6, 1, h - 6); break;
+    case 'books': case 'rocks': o(); R(C.metalLo, x, y, w, h); for (let j = y + 4; j + 10 < y + h; j += 14) { R('#2b2e36', x + 2, j, w - 4, 11); for (let i = 3; i < w - 5;) { const ww = 2 + (hash(i, j) * 3 | 0); if (t === 'books') R(['#a9b0a6', '#7a4038', '#3f5f7d', '#b99a56', '#55705a'][hash(j, i) * 5 | 0], x + i, j + 2 + hash(i, i) * 3, ww, 9); else { R(['#8b7f76', '#6c7f72', '#9d6f5a', '#a9a48f'][hash(j, i) * 4 | 0], x + i, j + 5, ww + 4, 6); i += 6; } i += ww + 1; } } break;
+    case 'labbench': o(); R('#5b6a6c', x, y, w, 5); R('#aab4ae', x, y + 5, w, h - 5); for (let i = 4; i + 22 < w; i += 26) { R('#7f8c88', x + i, y + 8, 22, h - 11); R(C.metalHi, x + i + 9, y + 10, 5, 1); } break;
+    case 'tank': o(); R('#4b4f57', x, y + h - 6, w, 6); for (let i = 0; i < 2; i++) { const tx = x + 2 + i * (w / 2); R(C.metal, tx, y + 2, w / 2 - 4, h - 8); R(C.metalHi, tx + 5, y + 2, 4, h - 8); R(C.metalLo, tx + w / 2 - 9, y + 2, 5, h - 8); R(C.metalLo, tx, y + 9, w / 2 - 4, 1); R(C.metalLo, tx, y + 17, w / 2 - 4, 1); } break;
+    default: o(); R('#777', x, y, w, h);
+  }
+  lip(x, y, w);
+}
+function legs(x, y, w, col) { R(C.ink, x + 3, y + 6, 4, FL - y - 6); R(col, x + 4, y + 6, 2, FL - y - 6); R(C.ink, x + w - 7, y + 6, 4, FL - y - 6); R(col, x + w - 6, y + 6, 2, FL - y - 6); }
+function bracket(x, y, w) { for (const bx of [x + 6, x + w - 10]) { R(C.ink, bx, y + 6, 4, 9); R(C.metalLo, bx + 1, y + 6, 2, 8); } }
+function skinPlat(t, x, y, w, h) {
+  const slab = col => { R(C.ink, x - 1, y - 0, w + 2, h + 1); R(col, x, y, w, h); lip(x, y, w); };
+  switch (t) {
+    case 'board': { R(C.ink, x + 5, y + 6, w - 10, 27); R(C.wood, x + 6, y + 6, w - 12, 26); R('#3d5f57', x + 8, y + 8, w - 16, 21); for (let i = 0; i < (w - 24) / 15; i++) R(i % 3 ? '#cfcab4' : '#d3b777', x + 11 + i * 15, y + 10 + (i % 2) * 3, 10, 12); slab(C.woodHi); break; }
+    case 'lintel': bracket(x, y, w); slab(C.cream); break;
+    case 'ac': R(C.ink, x + 3, y + 5, w - 6, 16); R(C.ac, x + 4, y + 5, w - 8, 14); R(C.acLo, x + 8, y + 14, w - 16, 1); R(C.acLo, x + 8, y + 16, w - 16, 1); slab(C.ac); break;
+    case 'speaker': bracket(x, y, w); R(C.ink, x + w / 2 - 8, y + 6, 16, 22); R('#30343f', x + w / 2 - 7, y + 6, 14, 21); R('#5d6474', x + w / 2 - 4, y + 9, 8, 6); R('#5d6474', x + w / 2 - 4, y + 18, 8, 6); slab(C.wood); break;
+    case 'landing': bracket(x, y, w); for (let i = 3; i < w; i += 9) R('#4c4a40', x + i, y - 13, 1, 13); R(C.woodHi, x, y - 14, w, 2); slab('#9a8f76'); break;
+    case 'pipe': bracket(x, y, w); slab(C.metal); break;
+    case 'rail': R(C.ink, x + 2, y + 6, w - 4, 1); for (let i = 5; i < w; i += 10) R(C.creamLo, x + i, y + 6, 2, FL - y - 6); slab(C.cream); break;
+    case 'awning': case 'shed': { legs(x, y, w, C.metal); slab(C.roof); for (let i = 0; i < w; i += 6) R(C.roofLo, x + i, y + 2, 2, 4); break; }
+    case 'tanktop': legs(x, y, w, C.metal); slab(C.metal); break;
+    case 'table': legs(x, y, w, C.metalLo); slab(C.woodHi); break;
+    case 'pctable': legs(x, y, w, C.metalHi); for (const i of [8, 34]) { R(C.ink, x + i, y - 15, 18, 13); R('#1d2a3a', x + i + 1, y - 14, 16, 10); R(C.screen, x + i + 3, y - 12, 7, 1); R(C.screen, x + i + 3, y - 9, 10, 1); R(C.ink, x + i + 7, y - 2, 4, 2); } slab(C.white); break;
+    case 'shelf': case 'labshelf': case 'rockshelf': bracket(x, y, w); for (let i = 6; i < w - 8; i += 13) { if (t === 'labshelf') { R(['#c08a3a', '#5b8fae', '#8fae7a'][i % 3], x + i, y - 8, 5, 8); R('#dfe3de', x + i + 1, y - 10, 3, 2); } else if (t === 'rockshelf') R(['#8b7f76', '#6c7f72', '#9d6f5a'][i % 3], x + i, y - 5, 9, 5); } slab(t === 'labshelf' ? C.metalHi : C.wood); break;
+    case 'bookshelf': case 'books_p': legs(x, y, w, C.metal); R(C.ink, x + 3, y + 6, w - 6, 18); R('#2b2e36', x + 4, y + 6, w - 8, 17); for (let i = 5; i < w - 8;) { const ww = 2 + (hash(i, y) * 3 | 0); R(['#a9b0a6', '#7a4038', '#3f5f7d', '#b99a56', '#55705a'][hash(y, i) * 5 | 0], x + i, y + 9 + hash(i) * 3, ww, 14 - hash(i) * 3); i += ww + 1; } slab(C.metal); break;
+    default: slab(C.woodHi);
+  }
+}
+function seat(x, y, w, up, warn) { // ghế gỗ lật: mặt ghế gập lên thì mất chỗ đứng
+  const n = 2, sw = w / n; if (y < 190) { R(C.ink, x + 1, y + 8, w - 2, FL - y - 8); R('#3b2822', x + 2, y + 9, w - 4, FL - y - 9); for (let j = y + 18; j < FL; j += 10) R('#2c1d1a', x + 2, j, w - 4, 1); } for (let i = 0; i < n; i++) { const sx = x + i * sw | 0; const leg = y < 190 ? 8 : FL - y; R(C.ink, sx + 1, y - 17, 4, leg + 17); R(C.woodLo, sx + 2, y - 16, 2, leg + 16); R(C.metalHi, sx + sw - 7, y + 5, 2, leg - 5);
+    if (up) { R(C.ink, sx + 4, y - 12, 6, 18); R(C.redwood, sx + 5, y - 11, 4, 16); } }
+  if (!up) { const s = warn ? (tick >> 2 & 1) : 0; R(C.ink, x - 1, y + s, w + 2, 7); R(C.redwood, x, y + s, w, 6); R(warn ? '#ffcf70' : C.edge, x, y + s, w, 2); }
+}
+const SEAT = { on: 240, off: 90, warn: 45 };
+const seatState = i => { const t = (tick + i * 97) % (SEAT.on + SEAT.off); return t >= SEAT.on ? 'up' : t >= SEAT.on - SEAT.warn ? 'warn' : 'down'; };
+
+/* ---------- đồ nhỏ ---------- */
+function prop(tag, x, y) {
+  if (tag === 'prop.bang_lop') { R(C.ink, x - 11, y - 30, 22, 18); R(C.green, x - 10, y - 29, 20, 15); R(C.wood, x - 10, y - 14, 20, 1); R(C.wood, x - 8, y - 13, 2, 13); R(C.wood, x + 6, y - 13, 2, 13); }
+  else if (tag === 'prop.hom_phieu') { R(C.ink, x - 8, y - 14, 16, 14); R('#a06a3a', x - 7, y - 13, 14, 13); R(C.ink, x - 4, y - 11, 8, 2); }
+  else if (tag === 'prop.loa') { R(C.ink, x - 7, y - 20, 14, 20); R('#3a3f4d', x - 6, y - 19, 12, 18); R('#6a7182', x - 3, y - 16, 6, 5); R('#6a7182', x - 4, y - 9, 8, 7); }
+  else if (tag === 'prop.ban_nhap_an') { R(C.ink, x - 9, y - 7, 18, 7); R('#d8d3bd', x - 8, y - 6, 16, 2); R('#b8b39c', x - 8, y - 3, 16, 2); }
+  else if (tag === 'rest') { R(C.ink, x - 10, y - 13, 20, 13); R('#3f6f8c', x - 9, y - 12, 18, 4); R('#345a73', x - 9, y - 6, 18, 3); }
+}
+
+/* ---------- dựng ô ---------- */
+let L, cells, grid, world, deco = q.get('deco') !== '0', tick = 0;
+const at = (cx, cy) => (cx < 0 || cy < 0 || cx >= L.cols || cy >= L.rows ? null : grid[cy * L.cols + cx]);
+function geometryPaint(c) { // tường, trần, sàn do máy thêm: lát cắt màu mực
+  const ox = c.cx * W, oy = c.cy * H, k = kind(c), n = c.own.s.length;
+  const own = new Set(c.own.s.filter(r => r[1] + r[3] < H).map(r => r.join()));
+  for (const s of c.S) { const [x, y, w, h] = [s[0] - ox, s[1] - oy, s[2], s[3]];
+    if (own.has([x, y, w, h].join())) continue;
+    const roofless = (k === 'yard' || k === 'park' || k === 'roof') && y === 0 && h === 12;
+    if (roofless) continue;
+    if (OPEN.has(k) && w === 12 && x === 0 && k !== 'open') continue;
+    if (k === 'roof' && w === 12) { box(C.creamLo, x, FL - 52, 12, 52); R(C.cream, x - (x ? 2 : 0), FL - 52, 14, 4); continue; }
+    R(C.cut, x, y, w, h);
+    if (y >= FL && h > 10) { // sàn
+      const ground = k === 'yard' || k === 'park'; R(ground ? '#8a6a5e' : k === 'hall' ? '#8a5a38' : k === 'roof' ? C.roofGrey : C.tile, x, y, w, 7); lip(x, y, w);
+      for (let i = x - x % 24; i < x + w; i += 24) if (i > x) R(ground ? '#6a5048' : k === 'hall' ? '#6b4329' : C.tileLo, i, y + 2, 1, 5); R(C.ink, x, y + 7, w, 1);
+      for (let i = 0; i < w; i += 16) R(C.cutLo, x + i + (hash(i, c.cx) * 8 | 0), y + 13 + (hash(i, 5) * 14 | 0), 6, 1); }
+    else if (h > 12 && w === 12) { R(C.cutHi, x === 0 ? 11 : x, y, 1, h); for (let i = y + 8; i < y + h; i += 9) R(C.cutLo, x + 2, i, 8, 1); if (h < 200) R(C.cutHi, x, y + h - 1, w, 1); }
+    else if (h === 12) R(C.cutHi, x, 11, w, 1);
+  }
+  void n;
+}
+function buildCell(c) {
+  const k = kind(c), bg = mk(W, H), fg = mk(W, H); g = bg.getContext('2d');
+  backWall(c); stairwell(c);
+  // lớp đêm: nền tối và lạnh hơn, chỉ phủ chỗ đã vẽ để ô cửa sổ vẫn nhìn ra ngoài
+  g.globalCompositeOperation = 'source-atop'; g.fillStyle = { hall:'rgba(24,18,40,.42)', cor:'rgba(18,18,46,.46)', lift:'rgba(18,18,46,.44)' }[k] || 'rgba(16,22,50,.44)'; g.fillRect(0, 0, W, H);
+  if (k !== 'roof' && k !== 'yard' && k !== 'park' && k !== 'open') { const xs = k === 'hall' ? [48, 144, 336, 432] : [90, 390]; for (const x of xs) { if (c.id === 'hanh_lang_toi' && x === 90) continue; lightCone(x, 62, k === 'hall' ? 50 : 72, k === 'hall' ? '255,226,170' : '214,236,226', .13); } }
+  if (k === 'yard') lightCone(300, 84, 60, '255,214,140', .16);
+  if (k === 'open') for (const x of [62, 412]) lightCone(x, 52, 40, '255,214,140', .12);
+  g.globalCompositeOperation = 'source-over';
+  if (k !== 'roof' && k !== 'yard' && k !== 'park' && k !== 'open' && k !== 'hall') for (const x of [90, 390]) { R(C.metalLo, x - 24, 58, 48, 3); R(c.id === 'hanh_lang_toi' && x === 90 ? '#59605f' : C.lamp, x - 22, 61, 44, 2); }
+  g = fg.getContext('2d');
+  const sk = SKIN[c.id] || [[], []]; let i = 0;
+  geometryPaint(c);
+  for (const s of c.own.s) if (s[1] + s[3] < H) skinSolid(sk[0][i++], ...s, c);
+  c.own.p.forEach((p, j) => { if (sk[1][j] !== 'seat') skinPlat(sk[1][j], ...p); });
+  // nền do máy thêm: chiếu nghỉ và nắp ống
+  for (const p of c.P.slice(c.own.p.length)) { const [x, y, w, h] = [p[0] - c.cx * W, p[1] - c.cy * H, p[2], p[3]]; R(C.ink, x - 1, y, w + 2, h + 1); R('#a2977d', x, y, w, h); lip(x, y, w); if (w > 90) for (let j = 0; j < w; j += 8) R('#6f6650', x + j, y + 2, 1, 4); }
+  if (c.links.includes('d')) { R(C.cutLo, 192, 243, 96, 27); for (let j = 0; j < 4; j++) R('#5d553f', 226 + j * 8, 245 + j * 6, 30, 2); }
+  const door0 = c.slots.find(s => s[0] === 'door');
+  if (door0) { g = bg.getContext('2d'); const save = FL; if (kind(c) !== 'yard') { const dy = door0[2] - save; g.save(); g.translate(0, dy); if (k === 'lift' && c.role === 'shortcut') lift(door0[1]); else door(door0[1], 42, 70, k === 'hall' || k === 'lib' ? C.woodHi : '#a87c3a', C.woodLo, true); g.restore(); } }
+  g = fg.getContext('2d'); for (const s of c.slots) if (s[0] === 'prop') prop(s[3], s[1], s[2]);
+  c.bg = bg; c.fg = fg;
+}
+/* Ô trống nằm dưới ô có phòng = mặt ngoài nhà; ô trống trên cùng = trời, có dải mái tôn đậy ô bên dưới. */
+function voidKind(cx, cy) { for (let y = cy - 1; y >= 0; y--) { const c = at(cx, y); if (c) return 'facade'; } return at(cx, cy + 1) || (cy + 1 < L.rows && voidKind(cx, cy + 1) === 'facade') ? 'roofcap' : 'sky'; }
+function buildVoid(cx, cy) {
+  const k = voidKind(cx, cy), cv = mk(W, H); g = cv.getContext('2d'); if (k === 'sky') return cv;
+  if (k === 'roofcap') { const b = at(cx, cy + 1); if (b && (kind(b) === 'yard' || kind(b) === 'park' || kind(b) === 'roof')) return cv; R(C.ink, 0, 221, W, 49); R(C.roofLo, 0, 222, W, 40); for (let x = 0; x < W; x += 8) { R(C.roof, x, 222, 4, 40); } R('#6f9999', 0, 222, W, 2); R(C.cream, 0, 260, W, 10); R(C.creamLo, 0, 266, W, 1); }
+  else { R('#9c7836', 0, 0, W, H);
+    for (const y0 of [0, 135]) { R(C.cream, 0, y0, W, 5); R(C.creamLo, 0, y0 + 5, W, 2); for (let i = 0; i < 5; i++) { const x = i * 96, lit = hash(cx * 5 + i, cy * 3 + y0) < .16; R('#a98644', x, y0 + 7, 11, 128); R('#6c5226', x + 11, y0 + 7, 2, 128);
+      louvre(x + 27, y0 + 36, 54, 66, C.cream, C.creamLo, lit ? '#ffd98a' : '#aca074', lit ? '#c99a4a' : '#83794f', -1); R(C.cream, x + 23, y0 + 104, 62, 4); if (hash(i, cy, cx + y0) < .3) { R(C.ink, x + 41, y0 + 110, 25, 15); R(C.ac, x + 42, y0 + 111, 23, 13); R(C.acLo, x + 45, y0 + 113, 10, 9); } } } }
+  g.globalCompositeOperation = 'source-atop'; g.fillStyle = 'rgba(14,20,40,.44)'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over';
+  return cv;
+}
+function load(i) {
+  L = LAYOUTS[i % LAYOUTS.length]; cells = L.cells; grid = Array(L.cols * L.rows).fill(null); for (const c of cells) grid[c.cy * L.cols + c.cx] = c;
+  world = { w: L.cols * W, h: L.rows * H }; cells.forEach(buildCell);
+  L.voids = []; for (let y = 0; y < L.rows; y++) for (let x = 0; x < L.cols; x++) if (!at(x, y)) L.voids.push({ cx: x, cy: y, cv: buildVoid(x, y) });
+  L.seats = []; cells.forEach((c, ci) => c.own.p.forEach((p, j) => { if ((SKIN[c.id] || [[], []])[1][j] === 'seat') L.seats.push({ x: p[0] + c.cx * W, y: p[1] + c.cy * H, w: p[2], n: ci * 3 + j, fold: c.slots.some(s => s[0] === 'hazard' && s[3].endsWith('ghe_gap') && s[1] >= p[0] && s[1] <= p[0] + p[2] && Math.abs(s[2] - p[1]) <= 2) }); }));
+  L.solids = cells.flatMap(c => c.S).concat(L.voids.map(v => [v.cx * W, v.cy * H, W, H]), [[-20, -200, 20, world.h + 400], [world.w, -200, 20, world.h + 400], [0, -20, world.w, 20]]);
+  const isSeat = p => L.seats.find(s => s.fold && s.x === p[0] && s.y === p[1] && s.w === p[2]);
+  L.plats = cells.flatMap(c => c.P).map(p => ({ r: p, seat: isSeat(p) }));
+  const e = cells.find(c => c.role === 'entry'), s = e.slots.find(s => s[0] === 'spawn'); Object.assign(me, { x: e.cx * W + s[1] - 9, y: e.cy * H + s[2] - 32, vx: 0, vy: 0 });
+  L.seen = new Set(); document.getElementById('info').textContent = ` seed ${L.seed} · ${cells.length} ô · ${L.rows} tầng`;
+}
+
+/* ---------- lớp xa và lớp giữa ---------- */
+const far = (() => { const c = mk(1400, 420); g = c.getContext('2d'); // cao ốc quanh trường, có thật trên bản đồ, vẽ khối
+  let x = 0, i = 0; while (x < 1400) { const w = 34 + hash(i, 1) * 50 | 0, h = 90 + hash(i, 2) * (i % 4 === 1 ? 250 : 110) | 0, y = 420 - h; R(i % 2 ? '#252f5a' : '#1f2850', x, y, w, h); R('#364274', x, y, w, 2); R('#364274', x, y, 1, h);
+    for (let yy = y + 8; yy < 414; yy += 9) for (let xx = x + 5; xx < x + w - 5; xx += 8) if (hash(xx, yy) < .2) R(hash(yy, xx) < .7 ? '#c79b57' : '#7f9ac0', xx, yy, 3, 4); x += w + (hash(i, 4) * 22 | 0); i++; } return c; })();
+const mid = (() => { const c = mk(1600, 300); g = c.getContext('2d'); // dãy giảng đường thấp có vòm và hành lang ngoài, tán cây
+  for (let b = 0; b < 2; b++) { const x0 = 60 + b * 800, w = 560; R('#54452c', x0, 110, w, 190); R('#6b5a38', x0 - 4, 104, w + 8, 7); R('#3d2b2a', x0, 262, w, 38);
+    for (let f = 0; f < 4; f++) for (let i = 0; i < 14; i++) { const x = x0 + 8 + i * 40, y = 118 + f * 45; const lit = hash(b * 20 + i, f) < .13; R(lit ? '#a87b3c' : '#231f2c', x, y + 4, 28, 30); R(lit ? '#a87b3c' : '#231f2c', x + 4, y + 1, 20, 3); R('#6b5a38', x, y + 26, 28, 2); for (let k = 2; k < 28; k += 5) R('#6b5a38', x + k, y + 28, 2, 7); } }
+  for (let i = 0; i < 150; i++) { const x = hash(i, 7) * 1600, y = 224 + hash(i, 8) * 76, w = 26 + hash(i, 9) * 34; R(['#16261f', '#1c3027', '#122019'][i % 3], x, y, w, 12); } return c; })();
+function sky(ctx, cx, cy, vw, vh, all) {
+  const bands = ['#0a0e22', '#0d122b', '#111736', '#161d40', '#1c2449', '#242b50']; bands.forEach((b, i) => { ctx.fillStyle = b; ctx.fillRect(0, Math.floor(i * vh / 6), vw, Math.ceil(vh / 6)); });
+  for (let i = 0; i < 90 * vw / 480; i++) { const x = hash(i, 11) * vw * 1.2 - cx * .04 % vw, y = hash(i, 12) * vh * .75; ctx.fillStyle = i % 5 ? '#56628f' : '#a7b2d6'; ctx.fillRect((x + vw * 2) % vw | 0, y | 0, 1, 1); }
+  const mx = vw * .72 - cx * .03, my = vh * .2; ctx.fillStyle = '#d9d3b4'; for (let y = -9; y <= 9; y++) { const w = Math.sqrt(90 - y * y) | 0; ctx.fillRect(mx - w | 0, my + y | 0, w * 2, 1); } ctx.fillStyle = '#0d122b'; for (let y = -9; y <= 9; y++) { const w = Math.sqrt(90 - y * y) | 0; ctx.fillRect(mx - w + 6 | 0, my + y - 2 | 0, w * 2, 1); }
+  const below = world.h - (cy + vh); // khoảng từ đáy khung nhìn tới mặt đất
+  const strip = (img, f, fy, base) => { const y = vh - img.height + base + Math.round(below * fy); let x = -((cx * f) % img.width) | 0; if (x > 0) x -= img.width; for (; x < vw; x += img.width) ctx.drawImage(img, x, y); };
+  if (all) { const up = (L.rows - 1) * H; strip(far, 0, 0, 60 - up); ctx.fillStyle = '#1b2347'; ctx.fillRect(0, vh + 60 - up, vw, up); strip(mid, 0, 0, -34); return; }
+  strip(far, .12, .04, -40); strip(mid, .35, .15, -50);
+}
+
+/* ---------- người chơi ---------- */
+const me = { x: 0, y: 0, w: 18, h: 32, vx: 0, vy: 0, face: 1, on: false, coy: 0, buf: 0, drop: 0, walk: 0 };
+const key = {}; const hit = (a, b, c, d) => L.solids.some(s => a < s[0] + s[2] && s[0] < a + c && b < s[1] + s[3] && s[1] < b + d);
+function step() {
+  tick++; const dir = (key.ArrowRight || key.KeyD ? 1 : 0) - (key.ArrowLeft || key.KeyA ? 1 : 0);
+  if (dir) { me.face = dir; me.vx += dir * (me.on ? .6 : .34); } else if (me.on) me.vx *= .7; const top = me.on ? 1.95 : 1.6; me.vx = Math.max(-top, Math.min(top, me.vx)); if (Math.abs(me.vx) < .05) me.vx = 0;
+  if (me.buf > 0) me.buf--; if (me.drop > 0) me.drop--;
+  if (key.ArrowDown || key.KeyS) me.drop = 8;
+  if (me.buf && (me.on || me.coy > 0)) { me.vy = -6.1; me.on = false; me.coy = 0; me.buf = 0; }
+  me.vy = Math.min(7, me.vy + .38 * (me.vy > 0 ? 1.15 : 1));
+  let n = me.x + me.vx; if (hit(n, me.y, me.w, me.h)) { while (!hit(me.x + Math.sign(me.vx), me.y, me.w, me.h) && Math.abs(n - me.x) >= 1) me.x += Math.sign(me.vx); me.vx = 0; } else me.x = n;
+  const was = me.on; me.on = false; const feet = me.y + me.h; let ny = me.y + me.vy;
+  if (me.vy >= 0 && !me.drop) for (const p of L.plats) { const [x, y, w] = p.r; if (p.seat && seatState(p.seat.n) === 'up') continue; if (me.x + me.w > x && me.x < x + w && feet <= y + .01 && ny + me.h >= y) { ny = Math.min(ny, y - me.h); me.on = true; } }
+  if (hit(me.x, ny, me.w, me.h)) { const s = Math.sign(ny - me.y) || 1; let y = me.y; for (let i = 0; i < 9 && !hit(me.x, y + s, me.w, me.h); i++) y += s; if (s > 0) { y = Math.floor(y); while (hit(me.x, y, me.w, me.h)) y--; while (!hit(me.x, y + 1, me.w, me.h)) y++; me.on = true; } ny = y; me.vy = 0; }
+  me.y = ny; if (me.on) { me.vy = 0; me.coy = 6; } else if (me.coy > 0) me.coy--; void was;
+  if (me.on && me.vx) me.walk += Math.abs(me.vx); const c = at((me.x + 9) / W | 0, (me.y + 16) / H | 0); if (c) L.seen.add(c);
+}
+function drawMe(ctx, ox, oy) { const x = Math.round(me.x - ox), y = Math.round(me.y - oy), p = g; g = ctx; const s = me.on && me.vx ? Math.sin(me.walk / 5) * 4 | 0 : 0, f = me.face;
+  const parts = [['#43291d', 3, 1, 12, 4], ['#e8b48c', 4, 4, 10, 6], ['#43291d', f > 0 ? 3 : 12, 3, 3, 6], ['#e2703a', 3, 11, 12, 11], ['#2f3e6a', 3 + s, 22, 5, 7], ['#2f3e6a', 10 - s, 22, 5, 7], ['#f4f0e4', 3 + s, 29, 5, 2], ['#f4f0e4', 10 - s, 29, 5, 2]];
+  for (const [o, col] of [[2, '#fff3cf'], [1, C.ink]]) for (const [, a, b, w, h] of parts) R(col, x + a - o, y + b - o, w + 2 * o, Math.min(h + 2 * o, 32 - (b - o))); // viền sáng rồi viền mực, ôm theo dáng
+  for (const [col, a, b, w, h] of parts) R(col, x + a, y + b, w, h);
+  R(C.ink, f > 0 ? x + 11 : x + 5, y + 6, 2, 2); R('#ffb072', x + 3, y + 11, 12, 2); R('#a8461f', f > 0 ? x + 3 : x + 13, y + 13, 2, 9); g = p; }
+
+/* ---------- vẽ khung ---------- */
+function fan(ctx, x, y, t) { const p = g; g = ctx; R(C.fanLo, x - 1, y - 18, 2, 18); R(C.fan, x - 5, y - 3, 10, 5); const a = t * .22; for (let i = 0; i < 3; i++) { const l = Math.cos(a + i * 2.094) * 27; R(i ? C.fan : C.fanLo, l < 0 ? x + l : x, y + (i === 1 ? 1 : 0), Math.abs(l), 2); } g = p; }
+function scene(ctx, camX, camY, vw, vh, all) {
+  ctx.imageSmoothingEnabled = false;
+  if (deco) sky(ctx, camX, camY, vw, vh, all); else { ctx.fillStyle = '#1a1e2c'; ctx.fillRect(0, 0, vw, vh); }
+  const vis = (cx, cy) => cx * W < camX + vw && cx * W + W > camX && cy * H < camY + vh && cy * H + H > camY;
+  if (!deco) { for (const v of L.voids) if (vis(v.cx, v.cy)) { ctx.fillStyle = '#0c0e16'; ctx.fillRect(v.cx * W - camX, v.cy * H - camY, W, H); }
+    ctx.fillStyle = '#6d7488'; for (const c of cells) if (vis(c.cx, c.cy)) for (const s of c.S) ctx.fillRect(s[0] - camX, s[1] - camY, s[2], s[3]);
+    for (const p of L.plats) { ctx.fillStyle = p.seat ? (seatState(p.seat.n) === 'up' ? '#40394a' : '#d08a5a') : '#d9c069'; ctx.fillRect(p.r[0] - camX, p.r[1] - camY, p.r[2], p.r[3]); }
+    ctx.fillStyle = '#6fe0a0'; for (const c of cells) for (const s of c.slots) if (s[0] === 'door') ctx.fillRect(c.cx * W + s[1] - 14 - camX, c.cy * H + s[2] - 44 - camY, 28, 44); }
+  else {
+    for (const v of L.voids) if (vis(v.cx, v.cy)) ctx.drawImage(v.cv, v.cx * W - camX, v.cy * H - camY);
+    for (const c of cells) if (vis(c.cx, c.cy)) { const x = c.cx * W - camX, y = c.cy * H - camY, k = kind(c); ctx.drawImage(c.bg, x, y);
+      if (k === 'hall' || k === 'class') for (const fx of [96, 380]) fan(ctx, x + fx, y + 78, tick + fx); }
+    { const p = g; g = ctx; for (const s of L.seats) { const st = s.fold ? seatState(s.n) : 'down'; ctx.save(); ctx.translate(-camX, -camY + Math.floor(s.y / H) * H); seat(s.x, s.y - Math.floor(s.y / H) * H, s.w, st === 'up', st === 'warn'); ctx.restore(); } g = p; }
+    for (const c of cells) if (vis(c.cx, c.cy)) { const x = c.cx * W - camX, y = c.cy * H - camY; ctx.drawImage(c.fg, x, y);
+      for (const s of c.slots) if (s[0] === 'pickup') { const b = Math.sin(tick / 18 + s[1]) * 2 | 0, p = g; g = ctx; R(C.ink, x + s[1] - 6, y + s[2] - 17 + b, 12, 13); R('#f4edcf', x + s[1] - 5, y + s[2] - 16 + b, 10, 11); R('#c9b98a', x + s[1] - 3, y + s[2] - 13 + b, 6, 1); R('#c9b98a', x + s[1] - 3, y + s[2] - 10 + b, 5, 1); g = p; } }
+  }
+  drawMe(ctx, camX, camY);
+  if (all) return;
+  if (deco) { const e = cells.find(c => kind(c) === 'yard'); if (e) { const fx = e.cx * W - 30 - camX * 1.25 + e.cx * W * .25, fy = e.cy * H - camY; const p = g; g = ctx; if (fy > -H && fy < H) { R('#0d1020', fx + 6, fy, 16, H); for (let i = 0; i < 16; i++) R(['#0f1a1a', '#132322', '#0c1517'][i % 3], fx - 40 + hash(i, 31) * 100, fy + hash(i, 32) * 46, 34, 9); } g = p; } }
+  minimap(ctx, vw);
+}
+function minimap(ctx, vw) { const cw = 11, ch = 7, x0 = vw - L.cols * cw - 8, y0 = 8; ctx.fillStyle = 'rgba(10,12,24,.82)'; ctx.fillRect(x0 - 4, y0 - 4, L.cols * cw + 7, L.rows * ch + 7);
+  const col = { entry:'#8fe0ff', path:'#7d86a8', landmark:'#ffd070', secret:'#b48cf0', shop:'#7fdc9a', shortcut:'#ff9d6a', exit:'#ffffff' }; const here = at((me.x + 9) / W | 0, (me.y + 16) / H | 0);
+  for (const c of cells) { const x = x0 + c.cx * cw, y = y0 + c.cy * ch; ctx.fillStyle = col[c.role]; ctx.globalAlpha = L.seen.has(c) ? 1 : .42; ctx.fillRect(x, y, cw - 2, ch - 2); if (c.links.includes('r')) ctx.fillRect(x + cw - 2, y + 2, 2, 1); if (c.links.includes('d')) ctx.fillRect(x + 4, y + ch - 2, 1, 2); ctx.globalAlpha = 1; if (c === here) { ctx.strokeStyle = '#ff5a4a'; ctx.strokeRect(x - .5, y - .5, cw - 1, ch - 1); } } }
+const cv = document.getElementById('cv'), cx2 = cv.getContext('2d'); let overview = q.get('view') === 'all', li = Math.max(0, LAYOUTS.findIndex(l => l.seed === +q.get('seed'))), grey = false;
+function resize() { if (overview) { cv.width = world.w; cv.height = world.h; const s = Math.min(1, (innerWidth - 4) / world.w); cv.style.width = world.w * s + 'px'; cv.style.height = world.h * s + 'px'; cv.style.imageRendering = s < 1 ? 'auto' : 'pixelated'; } else { cv.width = W; cv.height = H; const s = Math.max(1, Math.min(Math.floor(innerWidth / W), Math.floor((innerHeight - 110) / H))); cv.style.width = W * s + 'px'; cv.style.height = H * s + 'px'; cv.style.imageRendering = 'pixelated'; } }
+let camX = 0, camY = 0, snap = true;
+function frame() {
+  if (overview) { scene(cx2, 0, 0, world.w, world.h, true); }
+  else { const c = at((me.x + 9) / W | 0, (me.y + 16) / H | 0), tx = Math.max(0, Math.min(world.w - W, me.x + 9 - W / 2 + me.face * 24)), ty = Math.max(0, Math.min(world.h - H, me.y + 16 - 172)); void c; if (snap) { camX = tx; camY = ty; snap = false; } camX += (tx - camX) * .1; camY += (ty - camY) * .12; scene(cx2, Math.round(camX), Math.round(camY), W, H, false);
+    const near = c && c.slots.find(s => s[0] === 'door' && Math.abs(c.cx * W + s[1] - me.x - 9) < 30); if (near && c.label) { cx2.font = '10px system-ui,sans-serif'; const w = Math.ceil(cx2.measureText(c.label).width) + 12; const x = Math.round(Math.max(4, Math.min(W - w - 4, c.cx * W + near[1] - camX - w / 2))), y = Math.round(c.cy * H + near[2] - camY - 92); cx2.fillStyle = 'rgba(10,12,24,.9)'; cx2.fillRect(x, y, w, 16); cx2.fillStyle = '#ffe6ae'; cx2.fillText(c.label, x + 6, y + 11); } }
+}
+let last = 0, acc = 0; function loop(t) { acc += Math.min(80, t - last); last = t; while (acc >= 1000 / 60) { step(); acc -= 1000 / 60; } frame(); if (!window.__hold) requestAnimationFrame(loop); }
+const setDeco = () => { deco = !deco; document.getElementById('bT').textContent = 'Trang trí: ' + (deco ? 'bật' : 'tắt'); }, setAll = () => { overview = !overview; snap = true; document.getElementById('bM').textContent = overview ? 'Về góc chơi' : 'Toàn cảnh'; resize(); }, setGrey = () => { grey = !grey; cv.style.filter = grey ? 'grayscale(1)' : ''; }, next = () => { li = (li + 1) % LAYOUTS.length; load(li); snap = true; resize(); };
+for (const [id, f] of [['bT', setDeco], ['bM', setAll], ['bG', setGrey], ['bL', next]]) document.getElementById(id).onclick = e => { f(); e.target.blur(); };
+addEventListener('keydown', e => { if (/^(Arrow|Space)/.test(e.code)) e.preventDefault(); if (e.repeat) return; key[e.code] = 1; if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') me.buf = 6; if (e.code === 'KeyT') setDeco(); if (e.code === 'KeyM') setAll(); if (e.code === 'KeyG') setGrey(); });
+addEventListener('keyup', e => { key[e.code] = 0; if ((e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') && me.vy < 0) me.vy *= .45; }); addEventListener('blur', () => { for (const k in key) key[k] = 0; }); addEventListener('resize', resize);
+load(li); resize();
+/* Móc cho ảnh chụp: đặt người chơi vào ô theo tên mảnh. */
+window.__t5 = { go(id, x = 150, y) { const c = cells.find(c => c.id === id); if (!c) return false; me.x = c.cx * W + x - 9; me.y = c.cy * H + (y ?? FL) - 32; me.vx = me.vy = 0; snap = true; return true; }, me, key, step, at: () => at((me.x + 9) / W | 0, (me.y + 16) / H | 0)?.id, ids: () => cells.map(c => c.id) };
+requestAnimationFrame(t => { last = t; loop(t); });
+</script>
+</html>

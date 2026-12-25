@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "key": "prop/prop.com_pa",
+  "note": "Com-pa sắt: núm đồng, một chân kim, một chân kẹp chì.",
+  "render": "strip",
+  "size": [36,44],
+  "anchor": [18,36],
+  "flip": false,
+  "outline": true,
+  "palette": {"ink":"ink","s2":"c.scene.metal:2","s1":"c.scene.metal:0","s0":"c.scene.glass:1","w2":"c.prop.a1.nua_muc_luc:0","y1":"c.son:2","y0":"c.scene.brass:0"},
+  "shapes": [
+    {"t":"line","c":"s0","p":[18,15,26,28],"w":3},
+    {"t":"line","c":"s1","p":[18,14,25,27],"w":2},
+    {"t":"line","c":"s0","p":[18,15,9,32],"w":3},
+    {"t":"line","c":"s2","p":[17,15,9,31]},
+    {"t":"line","c":"s2","p":[9,32,8,36]},
+    {"t":"rect","c":"y0","x":24,"y":25,"w":5,"h":4},
+    {"t":"rect","c":"y1","x":24,"y":25,"w":4,"h":2},
+    {"t":"line","c":"w2","p":[27,28,28,34],"w":2},
+    {"t":"rect","c":"ink","x":28,"y":34,"w":1,"h":2},
+    {"t":"ellipse","c":"y0","x":18,"y":14,"rx":3.5,"ry":3.5},
+    {"t":"ellipse","c":"y1","x":17.5,"y":13.5,"rx":2.4,"ry":2.4},
+    {"t":"rect","c":"s1","x":17,"y":8,"w":2,"h":4},
+    {"t":"rect","c":"s2","x":17,"y":8,"w":1,"h":3}
+  ]
+}

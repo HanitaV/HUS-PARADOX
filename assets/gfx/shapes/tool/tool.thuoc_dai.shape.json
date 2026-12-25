@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "key": "tool/tool.thuoc_dai",
+  "note": "Thước bảng gỗ dài đặt chéo, vạch chia một mép, lỗ treo ở đầu.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"ink":"ink","pw":"c.prop.c.cho_doi:2","w2":"c.prop.a1.nua_muc_luc:0","w1":"c.scene.wood:0"},
+  "shapes": [
+    {"t":"poly","c":"w1","p":[2,19,18,3,22,7,6,23]},
+    {"t":"poly","c":"w2","p":[2,19,18,3,20,5,4,21]},
+    {"t":"line","c":"pw","p":[2,19,17,4]},
+    {"t":"rect","c":"ink","x":6,"y":20,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":8,"y":17,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":11,"y":15,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":13,"y":12,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":16,"y":10,"w":2,"h":1},
+    {"t":"rect","c":"ink","x":18,"y":7,"w":1,"h":1},
+    {"t":"rect","c":"ink","x":18,"y":6,"w":2,"h":2}
+  ]
+}

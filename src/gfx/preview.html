@@ -1,0 +1,64 @@
+<!doctype html>
+<!--
+  CÔNG CỤ DEV, không thuộc game và không vào bản build. Chuỗi ở đây cố ý viết thẳng, không qua locales.
+  Mở: npx vite  →  http://localhost:5173/src/gfx/preview.html
+  Địa chỉ nhận ?lot=actor-an&key=actor/an/run&scene=1 để agent chụp ảnh đúng chỗ.
+-->
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Xem thử hình (dev)</title>
+    <style>
+      :root { --back: #151b3a; color-scheme: dark; }
+      body { font: 14px/1.4 system-ui, sans-serif; margin: 0; background: #10131f; color: #e9e4d6; }
+      body.paper { --back: #f3ead7; }
+      .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; padding: .6rem 1rem; background: #1b2035; }
+      select, button, input { font: inherit; }
+      main { padding: 1rem; }
+      #grid { display: flex; flex-wrap: wrap; gap: .6rem; }
+      .card { background: #1b2035; border: 2px solid transparent; border-radius: 6px; padding: .4rem; cursor: pointer; text-align: left; color: inherit; }
+      .card[aria-pressed='true'] { border-color: #ffe08a; }
+      .card .pair { display: flex; gap: 4px; align-items: flex-end; }
+      .card small { display: block; max-width: 20rem; overflow-wrap: anywhere; }
+      canvas { image-rendering: pixelated; background: var(--back); display: block; }
+      .none { display: grid; place-items: center; min-width: 48px; min-height: 40px; color: #ff9a8a; border: 1px dashed #ff9a8a; font-size: 12px; }
+      #detail { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin-bottom: 1rem; }
+      #detail[hidden], #scene[hidden] { display: none; }
+      #info { white-space: pre-wrap; max-width: 34rem; font: 12px/1.45 ui-monospace, monospace; }
+      #scene { margin-bottom: 1rem; }
+      #scene .two { display: flex; flex-wrap: wrap; gap: .6rem; }
+      input[type='range'] { width: 22rem; }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <label>Lô <select id="lot"></select></label>
+      <label>Lọc <select id="src"><option value="all">tất cả</option><option value="file">đã có tệp</option><option value="none">còn thiếu</option></select></label>
+      <label>Cỡ <select id="zoom"><option>1</option><option selected>2</option><option>4</option></select>×</label>
+      <label><input type="checkbox" id="paper" /> nền giấy</label>
+      <label><input type="checkbox" id="boxes" checked /> hộp va chạm, điểm neo</label>
+      <label><input type="checkbox" id="bones" /> xương, khớp</label>
+      <label><input type="checkbox" id="onion" /> khung trước/sau</label>
+      <button id="sceneBtn" type="button">Cảnh thật</button>
+      <span id="count" role="status"></span>
+    </div>
+    <main>
+      <section id="scene" hidden>
+        <p>Phòng lưu trữ, mô phỏng thật. Trái: hình cũ. Phải: hình từ tệp.</p>
+        <div class="two"><canvas id="old" width="480" height="270"></canvas><canvas id="new" width="480" height="270"></canvas></div>
+      </section>
+      <section id="detail" hidden>
+        <canvas id="big"></canvas>
+        <div>
+          <p><button id="prev" type="button">◀ khung</button> <button id="play" type="button">Dừng</button> <button id="next" type="button">khung ▶</button></p>
+          <p><input id="tick" type="range" min="0" value="0" aria-label="tick" /> <output id="tickOut"></output></p>
+          <div id="info"></div>
+        </div>
+      </section>
+      <section id="grid"></section>
+    </main>
+    <script type="module" src="./preview.ts"></script>
+  </body>
+</html>

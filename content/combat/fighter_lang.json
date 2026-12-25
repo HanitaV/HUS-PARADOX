@@ -1,0 +1,31 @@
+{
+  "_note": "Chiêu và vật của Lãng (Nhà Khép). Vật nào của đối thủ bị coi là dấu: xem isTrace ở src/sim/fighters/lang.ts. Số cân bằng bằng AI vs AI, chưa đo với người chơi thật.",
+  "moves": {
+    "move.lang.attack": { "kind": "normal", "startup": 7, "active": 3, "recovery": 10, "next": "move.lang.attack2", "motion": [{ "at": 5, "vx": 1.6 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 9, 34, 15], "damage": 32, "hitstun": 18, "kb": [1.2, 0], "hitstop": 3, "poise": 8, "energy": 4 }],
+      "cancel": [{ "into": "normal", "from": "active", "on": "contact" }, { "into": "normal", "from": "recovery", "on": "always" }, { "into": "skill", "from": "active", "on": "contact" }, { "into": "skill", "from": "recovery", "on": "always" }, { "into": "ultimate", "from": "active", "on": "contact" }, { "into": "tag", "from": "active", "on": "hit" }, { "into": "dodge", "from": "recovery", "on": "contact" }, { "into": "jump", "from": "recovery", "on": "hit" }] },
+    "move.lang.attack2": { "kind": "normal", "startup": 7, "active": 3, "recovery": 12, "next": "move.lang.attack3", "motion": [{ "at": 5, "vx": 1.8 }], "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [2, 6, 36, 18], "damage": 35, "hitstun": 21, "kb": [1.2, 0], "hitstop": 3, "poise": 8, "energy": 4 }],
+      "cancel": [{ "into": "normal", "from": "active", "on": "contact" }, { "into": "normal", "from": "recovery", "on": "always" }, { "into": "skill", "from": "active", "on": "contact" }, { "into": "skill", "from": "recovery", "on": "always" }, { "into": "ultimate", "from": "active", "on": "contact" }, { "into": "tag", "from": "active", "on": "hit" }, { "into": "dodge", "from": "recovery", "on": "contact" }, { "into": "jump", "from": "recovery", "on": "hit" }] },
+    "move.lang.attack3": { "kind": "normal", "startup": 12, "active": 4, "recovery": 20, "motion": [{ "at": 8, "vx": 2.4 }], "cue": "cue.sim.swing_heavy",
+      "hits": [{ "box": [0, 2, 42, 24], "damage": 48, "hitstun": 25, "kb": [3, 2.8], "hitstop": 5, "poise": 18, "energy": 7 }],
+      "cancel": [{ "into": "skill", "from": "active", "on": "contact" }, { "into": "skill", "from": "recovery", "on": "always" }, { "into": "ultimate", "from": "active", "on": "contact" }, { "into": "tag", "from": "active", "on": "hit" }, { "into": "dodge", "from": "recovery", "on": "contact" }, { "into": "jump", "from": "recovery", "on": "hit" }] },
+    "move.lang.air": { "kind": "air", "startup": 7, "active": 4, "recovery": 9, "cue": "cue.sim.swing_light",
+      "hits": [{ "box": [-4, -7, 34, 26], "damage": 38, "hitstun": 18, "kb": [1.6, 0.6], "hitstop": 3, "energy": 4 }] },
+    "move.lang.skill1": { "kind": "skill", "startup": 9, "active": 10, "recovery": 15, "cooldown": 330, "groundOnly": true, "special": "lang.wipe", "params": { "sweep": 54 }, "motion": [{ "at": 8, "vx": 6.4 }, { "at": 13, "vx": 5 }], "cue": "cue.sim.dash",
+      "hits": [{ "box": [-8, 0, 34, 26], "damage": 46, "hitstun": 24, "kb": [2, 2.4], "hitstop": 4, "poise": 16, "energy": 6 }],
+      "cancel": [{ "into": "tag", "from": "active", "on": "contact" }, { "into": "ultimate", "from": "active", "on": "contact" }, { "into": "normal", "from": "recovery", "on": "hit" }] },
+    "move.lang.clean": { "kind": "skill", "startup": 1, "active": 119, "recovery": 1, "special": "lang.clean", "hits": [], "cancel": [] },
+    "move.lang.skill2": { "kind": "skill", "startup": 3, "active": 2, "recovery": 6, "cooldown": 280, "special": "lang.absent", "inv": [1, 10], "motion": [{ "at": 1, "vx": -3 }], "cue": "cue.sim.dodge", "hits": [],
+      "cancel": [{ "into": "normal", "from": "recovery", "on": "always" }, { "into": "skill", "from": "recovery", "on": "always" }, { "into": "dodge", "from": "recovery", "on": "always" }, { "into": "jump", "from": "recovery", "on": "always" }] },
+    "move.lang.ultimate": { "kind": "ultimate", "startup": 20, "active": 26, "recovery": 24, "inv": [0, 22], "special": "lang.ultimate", "cue": "cue.sim.ultimate",
+      "hits": [
+        { "at": 0, "len": 5, "box": [-100, 0, 200, 46], "damage": 60, "hitstun": 30, "kb": [0, 2.4], "pull": 0.6, "energy": 0, "chip": 0.2 },
+        { "at": 18, "len": 6, "box": [-100, 0, 200, 56], "damage": 125, "hitstun": 32, "kb": [3.4, 4.8], "hitstop": 9, "poise": 36, "energy": 0, "chip": 0.2 }] },
+    "move.lang.assist": { "kind": "assist", "startup": 9, "active": 9, "recovery": 14, "special": "lang.assist", "motion": [{ "at": 8, "vx": 6 }], "cue": "cue.sim.dash",
+      "hits": [{ "box": [-8, 0, 34, 28], "damage": 60, "hitstun": 32, "kb": [1, 2.4], "hitstop": 4, "poise": 14, "energy": 10 }] }
+  },
+  "objects": {
+    "obj.lang_clean": { "kind": "zone", "colorKey": "c.lang", "w": 76, "h": 12, "life": -1, "ghost": true, "tags": [], "signal": "sig.zone", "maxPerTeam": 2, "status": { "id": "slick", "ticks": 6 } }
+  }
+}

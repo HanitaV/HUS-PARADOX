@@ -1,0 +1,40 @@
+/* Màn chọn bố cục phím và dòng báo bộ phím ở màn chọn đội. Màu theo nhóm việc chỉ để dò nhanh; chữ trên phím mới là thông tin. */
+.layout-pick {
+  --move: #a9d8ef; --hit: #ffd77a; --safe: #a9dfb4; --team: #d9c2f2; --item: #efe6d0;
+  width: calc(var(--u) * 472); padding: calc(var(--u) * 6) calc(var(--u) * 8) calc(var(--u) * 8); gap: calc(var(--u) * 4); max-height: calc(var(--u) * 260);
+}
+.layout-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 6); }
+.layout-card { display: flex; flex-direction: column; gap: calc(var(--u) * 2.5); min-width: 0; padding: calc(var(--u) * 4) calc(var(--u) * 5); }
+.layout-card:focus, .layout-card:focus-visible { background: #2a3046; color: var(--paper); border-color: var(--gold); }
+.layout-name { display: flex; justify-content: space-between; align-items: baseline; }
+.layout-name strong { font: 700 1.25em/1.1 var(--serif); }
+.layout-name em { padding: 0 calc(var(--u) * 3); font-size: 0.8em; font-style: normal; font-weight: 700; color: var(--ink); background: var(--gold); border-radius: calc(var(--u) * 1); }
+.layout-desc { color: var(--paper-2); font-size: 0.9em; line-height: 1.2; }
+.keyboard { display: block; width: 100%; }
+.cap rect, .cap circle { fill: #141824; stroke: #3f4761; stroke-width: 0.7; }
+.cap text { font: 600 5.6px var(--sans); fill: #7d849c; }
+.cap.used rect, .cap.used circle { fill: var(--g, var(--paper)); stroke: none; }
+.cap.used text { fill: var(--ink); font-weight: 700; }
+.layout-pick .g-move { --g: var(--move); }
+.layout-pick .g-hit { --g: var(--hit); }
+.layout-pick .g-safe { --g: var(--safe); }
+.layout-pick .g-team { --g: var(--team); }
+.layout-pick .g-item { --g: var(--item); }
+.cap.lit :is(rect, circle) { stroke: #fff; stroke-width: 2; }
+.cap.lit:not(.used) rect { fill: #4b5371; }
+.layout-list { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 1) calc(var(--u) * 3); font-size: min(calc(var(--u) * 7 * var(--ts)), calc(var(--u) * 8)); line-height: 1.25; }
+.layout-act { display: flex; align-items: center; gap: calc(var(--u) * 2); min-width: 0; white-space: nowrap; border-radius: calc(var(--u) * 1); }
+.layout-act kbd { background: var(--g, var(--paper)); box-shadow: none; margin: 0 calc(var(--u) * 0.5) 0 0; }
+.layout-act.lit { background: var(--paper); color: var(--ink); outline: calc(var(--u) * 1) solid var(--paper); }
+.layout-try { min-height: 1.3em; text-align: center; color: var(--gold); }
+.layout-pad { display: grid; grid-template-columns: calc(var(--u) * 78) 1fr; gap: calc(var(--u) * 6); align-items: center; font-size: min(calc(var(--u) * 7 * var(--ts)), calc(var(--u) * 7.6)); line-height: 1.25; }
+.padart { width: 100%; }
+.padart .shell { fill: #2a3046; stroke: #59617c; }
+.layout-padkeys { display: flex; flex-wrap: wrap; gap: calc(var(--u) * 1.5) calc(var(--u) * 5); margin-top: calc(var(--u) * 2); }
+.has-pad .layout-desc, .has-pad .hint { display: none; }
+
+.duel-keys { font-size: 0.82em; line-height: 1.2; text-align: center; color: var(--paper-2); }
+.layout-act.lit kbd { box-shadow: 0 0 0 calc(var(--u) * 0.6) var(--ink); }
+/* Có tay cầm thì thêm một dải nữa: thu lề để đáy bảng không chạm dòng nhắc hư cấu. */
+.has-pad .layout-pick { gap: calc(var(--u) * 2.5); padding-block: calc(var(--u) * 4); max-height: calc(var(--u) * 252); }
+.has-pad .layout-try { font-size: 0.82em; }

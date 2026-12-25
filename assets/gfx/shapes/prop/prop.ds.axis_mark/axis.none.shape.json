@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "key": "prop/prop.ds.axis_mark/axis.none",
+  "note": "Mặt la bàn trục: chưa có hướng, chỉ có chốt giữa.",
+  "render": "strip",
+  "size": [24,24],
+  "anchor": [12,24],
+  "palette": {"nv":"c.scene.glass:0","m":"c.prop.ds.part:0","d":"c.prop.ds.part:1","l0":"c.scene.ds_light:0","l1":"c.scene.ds_light:1"},
+  "shapes": [
+    {"t":"ellipse","c":"d","x":12,"y":16,"rx":8.4,"ry":8.4},
+    {"t":"ellipse","c":"l0","x":12,"y":16,"rx":8.4,"ry":8.4,"line":1},
+    {"t":"ellipse","c":"nv","x":12,"y":16,"rx":6.6,"ry":6.6},
+    {"t":"ellipse","c":"l1","x":12,"y":16,"rx":2.6,"ry":2.6},
+    {"t":"ellipse","c":"m","x":12,"y":16,"rx":1.4,"ry":1.4},
+    {"t":"rect","c":"l0","x":7,"y":16,"w":2,"h":1},
+    {"t":"rect","c":"l0","x":16,"y":16,"w":2,"h":1},
+    {"t":"rect","c":"l0","x":12,"y":11,"w":1,"h":2},
+    {"t":"rect","c":"l0","x":12,"y":20,"w":1,"h":2}
+  ]
+}
