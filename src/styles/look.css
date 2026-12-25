@@ -430,3 +430,10 @@
   .padart .shell { fill: #e8e3cc; stroke: var(--color-ink); }
   .layout-try { color: var(--color-danger-on-paper); }
 }
+
+/* ===== Bản đồ khu (mở từ Tạm dừng). Nét vẽ nằm ở look-battle.css, cạnh bản đồ góc màn. ===== */
+.zone-map .map-view { display: grid; place-items: center; padding: calc(var(--u) * 5); background: var(--color-ink2); border-radius: calc(var(--u) * 2); }
+.zone-map .map-goal { margin: calc(var(--u) * 3) 0 0; font-weight: 700; }
+.zone-map .map-legend { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 2.5) calc(var(--u) * 6); margin: calc(var(--u) * 4) 0 0; padding: 0; list-style: none; font-size: calc(var(--u) * 7 * var(--ts)); line-height: 1.15; }
+.map-legend li { display: flex; align-items: center; gap: calc(var(--u) * 3); }
+.map-legend svg { flex: none; width: calc(var(--u) * 21); background: var(--color-ink2); border-radius: calc(var(--u) * 1); }

@@ -25,11 +25,16 @@ describe('giọng Hà', () => {
     const voiced = ha.flatMap((n) => (n.stage?.cue ? [[n.id, subs[n.stage.cue.replace(/^cue/, 'sub')] ?? '']] : [])).filter(([, s]) => /giọng|nói|hát|cười|thở/i.test(s as string));
     expect(voiced).toEqual([]);
   });
-  it('vỏ game không có đường nào phát tệp âm hay đọc voiceId: mọi tiếng là máy tổng hợp', () => {
+  it('chỉ bộ phát nhạc nền được giải mã tệp, không đọc voiceId hay phát giọng', () => {
     const files = ['app', 'audio', 'ui', 'render', 'input'].flatMap((d) => readdirSync(`src/${d}`, { recursive: true, encoding: 'utf8' }).map((f) => `src/${d}/${f}`))
       .filter((f) => f.endsWith('.ts') && !f.endsWith('.test.ts'));
     expect(files.length).toBeGreaterThan(20);
-    const bad = files.filter((f) => /voiceId|new Audio\(|<audio|decodeAudioData|speechSynthesis|createMediaElementSource/.test(readFileSync(f, 'utf8')));
+    const bad = files.filter((f) => {
+      const code = readFileSync(f, 'utf8');
+      const checked = f === 'src/audio/music.ts'
+        ? code.replace('this.ctx.decodeAudioData(await response.arrayBuffer())', '') : code;
+      return /voiceId|new Audio\(|<audio|decodeAudioData|speechSynthesis|createMediaElementSource/.test(checked);
+    });
     expect(bad).toEqual([]);
   });
 });

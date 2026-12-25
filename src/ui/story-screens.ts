@@ -34,7 +34,7 @@ function page(app: App, id: string, root: HTMLElement, drawScene: (dt: number) =
   });
 }
 
-const CREDITS = ['credits.fiction', 'credits.sponsor', 'credits.people', 'credits.sound', 'credits.font', 'credits.thanks'];
+const CREDITS = ['credits.fiction', 'credits.sponsor', 'credits.people', 'credits.sound', 'credits.music', 'credits.font', 'credits.thanks'];
 
 export async function showEnding(app: App, route: RouteId, drawScene: (dt: number) => void): Promise<void> {
   const scope = route.toLowerCase();

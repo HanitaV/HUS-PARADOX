@@ -63,7 +63,7 @@ entry → [2] buong_say → [1] muc_tren_tay → [0–1] EXIT (GT cuối)
 
 | Khu · nút | Phòng | Vào | Về khu sau |
 |---|---|---|---|
-| pro.t1 · `t1_di` | `room.pro.t1_di`, `t1_danh`, `t1_do`, `t1_ne` | `pro.t1.01` | thắng `t1_ne` (trước `pro.nghi.01`) |
+| pro.t1 · `t1_di` | `room.pro.t1_di`, `t1_do`, `t1_ne` + rà bảng cài đặt | `pro.t1.34` | sau `pro.caidat.08` |
 | `chieu_nghi` | `room.pro.chieu_nghi` | `pro.nghi.01` | `leave` |
 | `cho_loa` | `room.pro.cho_loa` + cảnh Linh (không phòng) | `pro.quang.01` | trước `pro.son.01` |
 | `giu_vom` | `room.pro.giu_vom` | `pro.son.01` | trước `pro.doi.01` |

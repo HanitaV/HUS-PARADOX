@@ -8,6 +8,9 @@ import type { BtnName } from '../input/bindings';
 import { ActionBar } from './action-bar';
 import { h, place, setKey, svg } from './dom';
 import { iconCanvas } from './icon-canvas';
+import { GLYPH } from '../render/nav-marks';
+import { drawMap } from './minimap';
+import { allyAhead, pointerOf, routeOf, tasksLeft, type Pointer } from './nav';
 import { NhotBoard } from './nhot-board';
 import { unitTag } from './unit-tag';
 
@@ -17,6 +20,10 @@ export const HINT_MS = 9000;
 const BARK_MS = 2800;
 /** Nhãn tinh nhuệ cách đỉnh đầu chừng này, trên dấu báo đòn (render/world.ts vẽ dấu ở 17 trên đầu, cao 16). */
 const ELITE_GAP = 27;
+/** Tên cửa kế tiếp đứng trên biển và mũi tên của nó (render/nav-marks.ts: tâm biển cao 56, biển 11, mũi tên 12). */
+const NAV_LIFT = 82;
+/** Đáy của mọi tấm ở mép trên. */
+const TOP_BAND = 88;
 
 /** Chỉ chạm DOM khi giá trị đổi. */
 function memo<T extends string | number | boolean>(apply: (v: T) => void): (v: T) => void {
@@ -165,6 +172,14 @@ class TeamHud {
       carded: Math.ceil((e?.carded ?? 0) / TICK_HZ), wrapped: !!e?.wrapped, sealed: Math.ceil((e?.sealed ?? 0) / TICK_HZ),
     }));
   }
+  /** Chỗ trống của người thứ hai, kèm nơi tìm: hình người ở đây cũng là hình trên cửa và trên bản đồ. */
+  private readonly vacant = h('div', { cls: 'member vacant', attrs: { hidden: '' } },
+    h('span', { cls: 'mug' }, svg('svg', { viewBox: '-2 -2 16 16', 'aria-hidden': 'true' }, svg('path', { d: GLYPH.ally, 'fill-rule': 'evenodd' }))),
+    h('span', { cls: 'who', key: 'ui.hud.no_mate' }), h('span', { cls: 'where', key: 'ui.hud.no_mate_where' }));
+  readonly setVacant = memo<boolean>((v) => {
+    this.vacant.hidden = !v;
+    if (v) this.list.append(this.vacant); else this.vacant.remove();
+  });
   updateForm(e: EntityView | undefined): void {
     this.updateSheets((e as EntityViewX | undefined)?.sheets);
     this.updateTraits(e as EntityViewX | undefined);
@@ -219,7 +234,7 @@ export class Hud {
   private readonly chances: HTMLElement[] = [];
   private readonly page = new NhotBoard();
 
-  constructor(private readonly names: Catalog, kind: 'story' | 'duel', private readonly room: RoomSpec | null, private readonly seen: ReadonlySet<string> = new Set(), clock?: number, private readonly bar?: { mode: () => Settings['actionBar']; label: (btn: BtnName, player: 0 | 1) => { short: string; full: string }; upgrades: readonly string[]; drafts?: () => number }) {
+  constructor(private readonly names: Catalog, kind: 'story' | 'duel', private readonly room: RoomSpec | null, private readonly seen: ReadonlySet<string> = new Set(), clock?: number, private readonly bar?: { mode: () => Settings['actionBar']; label: (btn: BtnName, player: 0 | 1) => { short: string; full: string }; upgrades: readonly string[]; drafts?: () => number; /** Cài đặt Chỉ đường. */ guide?: () => boolean; /** Nhãn phím mở màn tạm dừng, nơi có bản đồ lớn. */ pauseKey?: () => string }) {
     this.root.classList.add(kind);
     this.goal.append(this.goalText, this.goalBar);
     this.boss.append(this.bossName, h('div', { cls: 'bar' }, this.bossFill), this.page.armor);
@@ -227,11 +242,15 @@ export class Hud {
     this.mid.append(this.timer, this.boss);
     this.left.append(this.barkBox);
     this.right.append(this.corner);
-    this.root.append(this.page.root, this.left, this.mid, this.right, this.prompt, this.preview, this.hintBox);
+    this.root.append(this.page.root, this.left, this.mid, this.right, this.nav, this.navLabel, this.prompt, this.preview, this.hintBox);
     // Phụ đề âm thanh nằm ngoài lớp trận, dưới cột trái: báo cho CSS biết cột ấy đang cao bao nhiêu.
     new ResizeObserver(([e]) => document.documentElement.style.setProperty('--hud-left', `${Math.ceil(e?.contentRect.height ?? 0)}px`)).observe(this.left);
     if (clock !== undefined && room?.theme === 'hamic') this.mid.append(h('div', { cls: 'clock', key: 'ui.loop.clock', params: { n: clock } }));
     this.minimap.hidden = true;
+    this.minimap.append(this.mapBox, this.mapKey);
+    this.relabelMap();
+    this.nav.append(svg('svg', { viewBox: '-1 -1 18 18', 'aria-hidden': 'true' }, svg('path', { d: 'M8 1L15 9H11V15H5V9H1Z' })));
+    this.nav.hidden = this.navLabel.hidden = true;
     this.prompt.hidden = this.preview.hidden = this.boss.hidden = this.goal.hidden = true;
   }
 
@@ -288,30 +307,63 @@ export class Hud {
   private yielded = '';
   private goalSig = '';
 
-  /** Bản đồ khu rộng từ snapshot.zone: ô đang đứng tô vàng, cửa/đồ có dấu vuông nhỏ. */
+  /** Bản đồ khu rộng từ snapshot.zone (minimap.ts), dưới là phím mở bản đồ lớn có chú giải. */
   private readonly minimap = h('div', { cls: 'minimap', aria: 'a11y.minimap', attrs: { role: 'img' } });
+  private readonly mapBox = h('div', { cls: 'map-box' });
+  private readonly mapKey = h('div', { cls: 'map-key' });
+  private relabelMap(): void {
+    const cap = h('kbd');
+    cap.textContent = this.bar?.pauseKey?.() ?? '';
+    this.mapKey.replaceChildren(cap, h('span', { key: 'ui.hud.map_key' }));
+  }
   private mapSig = '';
   private updateMap(s: SimSnapshot): void {
     const z = s.zone;
-    const sig = z ? JSON.stringify([z.at, z.cells.map((c) => [c.seen, c.done, c.locked])]) : '';
+    const sig = z ? JSON.stringify([z.at, this.route, z.cells.map((c) => [c.seen, c.done, c.locked])]) : '';
     if (sig === this.mapSig) return;
     this.mapSig = sig;
     this.minimap.hidden = !z;
-    if (!z) return this.minimap.replaceChildren();
-    const map = svg('svg', { viewBox: `0 0 ${z.cols * 8} ${z.rows * 6}` });
-    map.style.width = `calc(var(--u) * ${Math.min(96, z.cols * 8)})`;
-    for (const c of z.cells) {
-      // Chỉ vẽ ô đã thấy (sim tính cả ô mà mở khóa bản đồ làm lộ ra); vạch nhỏ chỉ lối đi tiếp.
-      if (!c.seen) continue;
-      const [x, y] = [c.cx * 8, c.cy * 6];
-      map.append(svg('rect', { x: x + 0.5, y: y + 0.5, width: 7, height: 5, class: c.i === z.at ? 'at' : '' }));
-      for (const side of c.open) {
-        const [dx, dy] = side === 'l' ? [-0.5, 2.5] : side === 'r' ? [7.5, 2.5] : side === 'u' ? [3.5, -0.5] : [3.5, 5.5];
-        map.append(svg('rect', { x: x + dx, y: y + dy, width: 1, height: 1 }));
-      }
-      if (c.role !== 'path' && c.role !== 'entry' && !c.done) map.append(svg('rect', { x: x + 3, y: y + 2, width: 2, height: 2, class: 'mark' }));
+    this.mapBox.replaceChildren(...(z ? [drawMap(z, this.route)] : []));
+  }
+
+  /** Đường theo ô tới cửa kế tiếp; trống khi tắt Chỉ đường. */
+  private route: number[] = [];
+  private routeSig = '';
+  private updateRoute(s: SimSnapshot): void {
+    const z = s.zone;
+    const on = z?.goal !== undefined && (this.bar?.guide?.() ?? true);
+    const sig = on ? `${z.at}>${z.goal}` : '';
+    if (sig === this.routeSig) return;
+    this.routeSig = sig;
+    this.route = on ? routeOf(z, z.at, z.goal as number) : [];
+  }
+  /** Mũi tên và tên nơi. Tên là phần tử riêng để đứng gọn trong màn dù mũi tên ở sát mép. */
+  private readonly nav = h('div', { cls: 'nav-arrow', attrs: { hidden: '', 'aria-hidden': 'true' } });
+  private readonly navLabel = h('div', { cls: 'nav-label', attrs: { hidden: '' } });
+  private readonly navText = memo<string>((key) => { if (key) setKey(this.navLabel, key); });
+  private readonly navDir = memo<string>((d) => { this.nav.dataset['dir'] = d; this.navLabel.dataset['dir'] = d; });
+  private navSize = { key: '', w: 0 };
+  private updateNav(s: SimSnapshot, prompting: boolean): void {
+    const p: Pointer | null = pointerOf(s, this.route);
+    const name = s.zone?.cells.find((c) => c.i === s.zone?.goal)?.labelKey ?? '';
+    // Cửa trong màn thì biển trên canvas đã có mũi tên trỏ xuống, ở đây chỉ thêm tên.
+    this.nav.hidden = !p || p.dir === 'here';
+    // Đứng gần một vật thì nhãn của vật ấy đã ở đúng chỗ này.
+    this.navLabel.hidden = !p || !name || (prompting && p.dir !== 'l' && p.dir !== 'r');
+    if (!p) return;
+    this.navDir(p.dir);
+    this.navText(name);
+    if (!this.navLabel.hidden) {
+      const key = `${name}|${document.documentElement.dataset['text'] ?? ''}|${innerWidth}|${innerHeight}`;
+      if (this.navSize.key !== key || !this.navSize.w) this.navSize = { key, w: this.navLabel.offsetWidth / (this.root.clientWidth / 480 || 1) };
     }
-    this.minimap.replaceChildren(map);
+    place(this.nav, p.x, p.y);
+    if (p.dir === 'l') place(this.navLabel, p.x + 11, p.y);
+    else if (p.dir === 'r') place(this.navLabel, p.x - 11, p.y);
+    else {
+      const half = this.navSize.w / 2 + 4;
+      place(this.navLabel, Math.max(half, Math.min(480 - half, p.x)), Math.max(TOP_BAND, p.dir === 'here' ? p.y - NAV_LIFT : p.y - 11));
+    }
   }
 
   update(s: SimSnapshot): void {
@@ -345,6 +397,7 @@ export class Hud {
       const e = s.entities.find((x) => x.id === active);
       hud.update(team, e?.state === 'yield');
       hud.updateForm(e);
+      hud.setVacant(i === 0 && team.members.length === 1 && allyAhead(s.zone));
     });
     // Phòng truyện có đấu sĩ đối thủ: góc trên phải là máu của người ấy, dòng mục tiêu dời sang trái.
     const rival = this.root.classList.contains('story') ? s.teams[1] : undefined;
@@ -353,12 +406,14 @@ export class Hud {
     this.yielded = foe && s.entities.some((x) => x.id === foe.entityId && x.state === 'yield') ? foe.defId : '';
     this.setTimer(s.timerTicks === null ? -1 : Math.ceil(s.timerTicks / TICK_HZ));
     this.updateGoal(s);
+    this.updateRoute(s);
     this.updateMap(s);
 
     const touch = s.interacts.find((i) => i.inRange) ?? null;
     const near = touch ?? this.nearest(s);
     this.setPrompt(near?.promptKey ?? '');
     this.setPreview(touch?.id ?? '');
+    this.updateNav(s, near !== null);
     this.setTouch(touch !== null);
     this.setLocked(near?.locked === true);
     if (near) {
@@ -382,12 +437,12 @@ export class Hud {
     // Giữ vật trước một đối thủ: nói rõ còn bao lâu, vì chờ hết giờ là thắng mà không cần đánh.
     const spec = this.room?.rival ? this.room.objective : null;
     const left = o && spec?.type === 'protect' ? Math.ceil(spec.seconds * Math.max(0, 1 - o.progress / Math.max(1, o.goal))) : null;
-    const sig = o ? JSON.stringify([o.labelKey, o.params, o.failed, o.goal, this.yielded, left]) : '';
+    const sig = o ? JSON.stringify([o.labelKey, o.params, o.failed, o.goal, this.yielded, left, s.zone?.goal, s.zone && tasksLeft(s.zone)]) : '';
     if (sig !== this.goalSig) {
       this.goalSig = sig;
       this.goal.hidden = !o || !o.labelKey;
       if (this.yielded) setKey(this.goalText, 'ui.hud.yield', { name: t(this.names.nameKey(this.yielded)) });
-      else if (o?.type === 'none') this.exploreGoal();
+      else if (o?.type === 'none') this.exploreGoal(s);
       else if (o?.labelKey && left !== null) setKey(this.goalText, 'ui.hud.hold_left', { goal: t(o.labelKey, o.params), seconds: left });
       else if (o?.labelKey) setKey(this.goalText, o.labelKey, o.params);
       this.goal.classList.toggle('failed', o?.failed ?? false);
@@ -400,7 +455,12 @@ export class Hud {
     return (this.room?.interacts ?? []).filter((i) => /^look\./.test(i.outcome ?? '')).map((i) => i.id);
   }
   /** Phòng không có mục tiêu: chữ riêng của phòng nếu có, không thì đếm vật đã xem, không thì câu trung tính. */
-  private exploreGoal(): void {
+  private exploreGoal(s: SimSnapshot): void {
+    const place = s.zone?.cells.find((c) => c.i === s.zone?.goal)?.labelKey;
+    if (s.zone && place) {
+      const n = tasksLeft(s.zone);
+      return setKey(this.goalText, n > 1 ? 'ui.hud.nav_goal_left' : 'ui.hud.nav_goal', { place: t(place), n });
+    }
     const own = `obj.${this.room?.id.replace(/^room\./, '') ?? ''}`;
     const list = this.things;
     if (hasKey(own)) setKey(this.goalText, own);
@@ -473,6 +533,7 @@ export class Hud {
   relabel(): void {
     if (this.hintKey) setKey(this.hintBox, this.hintKey);
     if (this.promptKey) this.writePrompt(this.promptKey);
+    this.relabelMap();
     this.page.relabel();
   }
   private hintKey = '';

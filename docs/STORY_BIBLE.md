@@ -103,7 +103,7 @@ pro (mở đầu, ~36 phút bản đầy đủ) ── D1: mang bộ lưu điệ
  └─ C Lớp học       ── D2-C: tấm bảng → C1 tháo làm cầu | C2 giữ phòng cho nhóm ở lại
 ```
 
-- **Mở đầu (`pro`)**: màn dọn kho (bấm *Xóa tên tác giả*) → 23:59, danh sách mất tên Hà, tin 00:03 → hành lang T1, học đánh/né/đỡ đúng lúc → gặp và rủ được Quang, Linh, Sơn (ai cũng có thể từ chối, đường chính không cần ai) → học đổi người/Assist → Thư chỉ ra tiếng cười đến trước → cảnh mép giấy 1995 + gấp giấy → nếp gấp chắn tia quét → trùm thử (Giải tích, chạm trán ngắn) → **cầu dao bật** → D1.
+- **Mở đầu (`pro`)**: vào đánh ngay ở hành lang T1 (thắng hay gục đều tỉnh dậy ở HAMIC) → 23:59, danh sách mất tên Hà → gặp Quang, đánh chung trận thứ hai → hồi tưởng hai mươi phút trước: màn dọn kho (bấm *Xóa tên tác giả*) → rủ Quang hay không → khu T1: học đỡ/né, rà ba ô cài đặt, tin 00:03 ở chiếu nghỉ → rủ được Linh, Sơn, Đạt (ai cũng có thể từ chối, đường chính không cần ai) → Thư chỉ ra tiếng cười đến trước, đọc sổ bàn giao máy → Thư chỉ ra tiếng cười đến trước → cảnh mép giấy 1995 + gấp giấy → nếp gấp chắn tia quét → trùm thử (Giải tích, chạm trán ngắn) → **cầu dao bật** → D1.
 - **D1**: phòng `carry`. Người chơi tự mang bộ lưu điện. Ba ổ cắm ở cuối ba hành lang. Trước khi cắm, sơ đồ cho xem thiết bị nào sẽ tắt, ai đang đợi, dữ liệu nào mất. Nhả nút để quay đầu. Không bốc thăm, không điểm thiện cảm.
   - Cắm A: giữ được máy quét lớp can thứ hai. Mất bộ đệm tách tiếng của đường truyền. Lớp 1993 dừng ở bước ba.
   - Cắm B: giữ được bộ đệm tách tiếng. Mất ảnh quét lớp can thứ hai chưa kịp lưu. Lớp 1993 dừng ở bước ba.
@@ -266,3 +266,20 @@ Người ra đề giao Claude quyết; các điểm dưới đây là luật.
 - **Hàng rào:** trùm không có tiếng nói, không có mặt người, không gợi thầy cô. Nó không nhắc Hà hay 00:03. Nhà Khép vắng mặt từ lúc nó hiện ra tới kết. Hạ xong thì ba sợi rời nhau, không ai "cứu" được gì thêm; sáu kết không đổi.
 - **Không khẳng định ngoài truyện:** không viết rằng trường nào khác cũng gộp ba môn. Đề cương thật của các trường không giống nhau.
 - **Manh mối:** `clue.tcc` "Cái nhãn chung", chứng cứ `ev.common_label` (suy diễn lúc nó hiện ra, xác nhận lúc hạ).
+
+## 20. Mở đầu vào đánh ngay (sửa 25/12/2026 theo phản hồi người chơi thử)
+
+Người chơi thử nói: vào game không biết chơi kiểu gì, truyện đầu game làm chậm trận đầu, không biết kiếm nhân vật thứ hai ở đâu. Thứ tự mới:
+
+1. **`pro.mo`**: chọn mức khó xong là ở trong trận (`room.pro.t1_danh`, hai bản nháp, lần lượt từng con, bảng phím treo trong phòng). Không có câu thoại nào trước đó.
+2. **Thắng hay gục đều tỉnh dậy ở HAMIC.** Thắng: nghe một tiếng "tách" sát tay An rồi tỉnh. Gục: cảnh tua băng và màn tỉnh dậy như mọi lần. An tưởng mình ngủ gật.
+3. **`pro.nua` rút gọn**: 23:59, danh sách thiếu tên Hà, An quyết vào bản dựng lấy tên ra. Xem đồ ở HAMIC là tùy ý.
+4. **`pro.quang.02` tới `pro.quang.46`**: Quang chạy tới cùng đống giấy, đánh chung trận hai (`room.pro.hai_nguoi`). Quang hỏi An đi đâu, An chối "Lỗi hiển thị thôi".
+5. **`pro.mic`, `pro.goddemo`, `pro.chat` thành hồi tưởng** "Hai mươi phút trước", đặt ngay sau câu chối ấy. Người chơi vẫn tự tay bấm *Xóa tên tác giả*.
+6. **`pro.quang.49`**: rủ Quang hay không. Quang chỉ luôn chỗ có Linh và Sơn. Từ chối thì rủ lại được ở sảnh.
+
+**Thứ được dời, không cắt:** ba ô cài đặt sang sau phòng né ở T1; tin 00:03 sang chiếu nghỉ, đúng cầu thang mà nó nhắc; sổ bàn giao máy sang phòng đọc của Thư.
+
+**Rào chống lộ:** trận đầu là lượt chạy cuối cùng An không nhớ, trước mười một vạch chì đã có trên vỏ máy. Không câu nào ở mở đầu được nói ra điều này. Tiếng "tách" chỉ được tả là "sát tay An", không nói ai bấm. An gọi nó là mơ. Cú lật "Điều kiện dừng" vẫn chỉ lộ sau D2.
+
+**Luật nhịp:** mười phút đầu không quá 10 câu chữ liền nhau mà người chơi không được làm gì.

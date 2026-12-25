@@ -21,7 +21,7 @@
         {"id":"exit","role":"exit","outcome":"exit.xong","labelKey":"tut.khu.ra","needFlag":"tut.ghe_quay","lockedKey":"tut.khu.khoa","chunkId":"chunk.gt.tap_ra"},
         {"id":"re","role":"path","from":"ghe","chunkId":"chunk.gt.tap_re","optional":true},
         {"id":"goc","role":"secret","from":"re","chunkId":"chunk.gt.tap_goc","optional":true},
-        {"id":"shop","role":"shop","from":"goc","outcome":"door.shop","labelKey":"zone.tut.khu.shop","chunkId":"chunk.gt.tap_quay","optional":true}
+        {"id":"shop","role":"shop","from":"goc","outcome":"door.shop","opens":"tut.ghe_quay","labelKey":"zone.tut.khu.shop","chunkId":"chunk.gt.tap_quay","optional":true}
       ],
       "enemies": [{"tag":"ground","pool":[{"defId":"enemy.ban_nhap","weight":1}],"perSlot":[1,1]}],
       "loot": [

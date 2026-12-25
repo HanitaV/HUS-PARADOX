@@ -89,6 +89,10 @@ export interface ZoneNode {
   optional?: boolean;
   /** Ép dùng đúng mảnh này (điểm mốc dựng tay). */
   chunkId?: string;
+  /** Dấu riêng trên bản đồ và trên cửa. 'ally': cảnh sau cửa này có người nhập đội (effect `recruit`); tools/check-zones.ts đối chiếu với truyện. */
+  mark?: 'ally';
+  /** Cờ truyện mà cảnh sau cửa này bật, khi nó không phải `hideFlag` của chính cửa: để chỉ đường tới nơi mở một cửa đang khóa. */
+  opens?: string;
   /** Các ô `gap` trước nút này không sinh địch. */
   calm?: boolean;
 }
@@ -156,7 +160,18 @@ export interface ZoneEntry {
 export interface ZoneMapView {
   cols: number;
   rows: number;
-  cells: { i: number; cx: number; cy: number; role: ChunkRole; open: Side[]; seen: boolean; cleared: boolean; nodeId?: string; labelKey?: string; locked?: boolean; /** Cửa đã xong, hoặc đường tắt đã mở. */ done?: boolean }[];
+  cells: { i: number; cx: number; cy: number; role: ChunkRole; open: Side[]; seen: boolean; cleared: boolean; nodeId?: string; labelKey?: string; locked?: boolean; /** Cửa đã xong, hoặc đường tắt đã mở. */ done?: boolean;
+    /** Nút tùy chọn (ZoneNode.optional). */
+    optional?: boolean;
+    /** ZoneNode.mark. */
+    mark?: 'ally';
+    /** Chân cửa hoặc đường tắt của ô, toạ độ thế giới. Vắng = ô không có cửa. */
+    door?: { x: number; y: number };
+    /** Chân ghế nghỉ còn dùng được, toạ độ thế giới. */
+    rest?: { x: number; y: number };
+  }[];
+  /** Ô có cửa cần tới để truyện đi tiếp (chỉ số trong `cells`). Vắng = khu không còn cửa chính nào. */
+  goal?: number;
   /** Ô người chơi đang đứng. */
   at: number;
 }

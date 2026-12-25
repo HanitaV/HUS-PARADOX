@@ -83,18 +83,19 @@ PARADOX coi mọi chỗ trống là lỗi. Ba trùm là ba cách điền trống
 
 ### 2.1 Từ mở game tới phần thưởng sau trùm
 
-**Đã làm, chưa kiểm bằng người chơi.** Đây là phần mở đầu đang có trong `content/story/pro.json`; thoại dưới đây trích nguyên văn. Cột phút là dự kiến, cộng từ mục tiêu của biên kịch, **chưa ai bấm giờ**. Không làm nhiệm vụ phụ. Bản mở đầu giờ dài hơn 15 phút: mục tiêu cộng từ nhiệm vụ chính là 19 phút, thêm nhiệm vụ phụ là 35,5 phút.
+**Đã làm, chưa kiểm bằng người chơi.** Đây là phần mở đầu đang có trong `content/story/pro.json`; thoại dưới đây trích nguyên văn. Cột phút là dự kiến, cộng từ mục tiêu của biên kịch, **chưa ai bấm giờ**. Không làm nhiệm vụ phụ. Bản mở đầu giờ dài hơn 15 phút: mục tiêu cộng từ nhiệm vụ chính là 20,5 phút, thêm nhiệm vụ phụ là 37 phút.
 
 | Phút | Phòng và bố trí | Người chơi làm | Hình và âm báo | Thoại |
 |---|---|---|---|---|
 | 0–1 | Lần đầu: lời ghi hư cấu và bảo trợ, chọn bố cục phím, hỏi có chơi hướng dẫn không. Menu năm mục: Cốt truyện, Đối kháng, Cài đặt, Hướng dẫn, Giới thiệu. Chọn ô lưu trống, *Chơi mới* | Bấm mục đầu | Mục đang chọn có viền; có tiếng khi chuyển | — |
-| 1–2 | Màn dọn kho. Thư mục có hai nút | *Xóa bản thu* bị xám kèm lý do. Nút sáng là *Xóa tên tác giả*, bấm nó | Đèn mic đỏ | **Hà:** Xóa hộ tớ bản thu nhé. / **An:** Xong rồi nhé. |
-| 2–3 | Nhóm chat, 23:59 | Bấm vào dòng trắng trong danh sách | "Đang nhập…" hiện rồi tắt; điện thoại rung | **Quang:** Ơ, Hà ra khỏi nhóm à? / **Tin từ An:** Đừng xuống tầng một. (dấu giờ 00:03) |
-| 3–4 | `room.pro.hamic`: tám vật xem được, một lối ra | Đi lại, xem bảng, lịch trực, máy thu, ấm trà. Ở đây có ba bí mật nhỏ | Đồng hồ tường đứng im; ô số máy thu nhảy 003, 004 | **An** (nhìn lời giải trên bảng): Bài này… chưa ra đáp số. |
-| 4–6 | Khu "Hành lang T1, 23:59" (`zone.pro.t1`), dẫn tới các đoạn dạy: đi, đánh, đỡ, né | Mỗi đoạn dạy một nút | Bản nháp giơ tay trước khi vụt: dấu khiên = bật lại được. Vệt tia quét: dấu chéo = phải né | **PARADOX:** Lời giải chưa ra đáp số. Đã loại. / **An:** Loại rồi thì nằm yên đi chứ! |
-| 6–9 | Ba người đang dở việc | Ôm loa chạy với Quang; chờ mực đủ ba bước với Linh; đứng đỡ dầm với Sơn. Rủ hay không đều được, họ cũng có thể không đi | Loa rơi nếu dính tia; vạch mục tiêu vàng có viền | **Linh:** Cậu đẩy thử rồi, hay cậu đoán? / **An:** …Đoán. |
+| 1–2 | `room.pro.t1_danh`: vào đánh ngay sau khi chọn mức khó, chưa có câu thoại nào. Hai bản nháp, lần lượt từng con | Đi, đánh, né theo bảng phím treo trong phòng. Thắng hay gục đều đi tiếp | Bản nháp giơ tay trước khi vụt. Thắng thì nghe một tiếng "tách" | **An** (tỉnh dậy ở HAMIC): Mơ gì mà mỏi cả tay thế này. |
+| 2–3 | Phòng HAMIC, 23:59. Danh sách nhóm thiếu một dòng. Tám vật xem được, không bắt buộc | Bấm vào dòng trắng, thử khôi phục, ra cửa | "Đang nhập…" hiện rồi tắt; đồng hồ tường đứng im | **Quang:** Ơ, Hà ra khỏi nhóm à? / **An:** Thì vào trong lấy cái tên ra là xong. |
+| 3–4 | Hành lang T1, `room.pro.hai_nguoi`: Quang chạy tới cùng đống giấy | Đánh chung trận thứ hai, tập đổi người và gọi hỗ trợ (hoặc tự đánh một mình) | Bảng phím đổi người treo trong phòng | **Quang:** Tên mà cũng rơi được cơ à? / **An:** Lỗi hiển thị thôi. |
+| 4–6 | Hồi tưởng "Hai mươi phút trước": màn dọn kho, rồi nhóm chat | *Xóa bản thu* bị xám kèm lý do. Nút sáng là *Xóa tên tác giả*, bấm nó. Về lại T1 thì chọn rủ Quang hay không | Đèn mic đỏ | **Hà:** Xóa hộ tớ bản thu nhé. / **An:** Xong rồi nhé. / **Quang:** Linh kẹt ở cửa nối hai dãy, Sơn thì đang chống trần. Đi qua đấy mà rủ thêm. |
+| 6–7 | Khu "Hành lang T1, 23:59" (`zone.pro.t1`), dẫn tới các đoạn dạy đi, đỡ, né, rồi bảng cài đặt; chiếu nghỉ có tin lạ | Mỗi đoạn dạy một nút, rà ba ô đã đánh dấu sẵn | Dấu khiên = bật lại được. Vệt tia quét: dấu chéo = phải né. Ở chiếu nghỉ điện thoại rung | **PARADOX:** Lời giải chưa ra đáp số. Đã loại. / **An:** Loại rồi thì nằm yên đi chứ! / **Tin không tên:** Đừng xuống tầng một. (dấu giờ 00:03) |
+| 7–9 | Ba người đang dở việc | Chở nốt loa với Quang; chờ mực đủ ba bước với Linh; đứng đỡ dầm với Sơn. Rủ hay không đều được, họ cũng có thể không đi | Loa rơi nếu dính tia; vạch mục tiêu vàng có viền | **Linh:** Cậu đẩy thử rồi, hay cậu đoán? / **An:** …Đoán. |
 | 9 | Cánh cửa cứ lùi một nửa | Lấy đà thử, rồi ngắm điểm xa gấp đôi để bước đúng vào cửa. Rủ Đạt hay không đều được | Khoảng cách tới cửa giảm một nửa mỗi bước | **Đạt:** Bước được nửa đường tới chỗ mình ngắm. Thế thì chị đừng ngắm vào cửa. |
-| 10–11 | Phòng đọc của Thư | Kéo vệt tiếng cười cho khớp hình | Hai vệt khớp mà miệng Quang vẫn ngậm | **Thư:** Họ cười xong rồi bạn ấy mới nói. |
+| 10–11 | Phòng đọc của Thư | Kéo vệt tiếng cười cho khớp hình, rồi lật sổ bàn giao máy | Hai vệt khớp mà miệng Quang vẫn ngậm | **Thư:** Họ cười xong rồi bạn ấy mới nói. |
 | 11–13 | Lớp 12/1993, rồi bàn chép bài 9/1995 | Xem lớp, chồng hai lớp giấy, cuối cùng **tự gấp mép giấy** | Vật lạc năm không có bóng, tay đi xuyên qua | **Miên:** Vậy chừa mấy dòng? / **Lộc:** Một thôi. Tớ còn phải chép bài sau. |
 | 13–14 | `room.pro.nep_gap`, hai vệt quét | Nấp sau nếp gấp vừa tạo, băng qua | Tia chạm nếp gấp thì đứt; tín hiệu an toàn hình mái gấp | **Thư:** Họ quên à? (người chơi chọn trả lời hoặc đưa tờ can) |
 | 14–15 | Hai vị khách của Nhà Khép gõ khung cửa | Nhận cuống phiếu, trả lời Trác hoặc không | Cuống in số 12 dù là tờ đầu tiên | **Tùng:** Em mới xé tờ đầu tiên thôi, mà cuộn lại bắt đầu từ số 12. Lạ nhỉ chị? |
@@ -641,10 +642,10 @@ Chuỗi lặp có chủ ý: bậc thứ mười ba không có bóng (mở đầu
 
 | ID | Tên | Việc | Phòng |
 |---|---|---|---|
-| `M-PRO-01` | Dọn kho | Dọn thư mục trước giờ ra mắt, rồi tìm dòng bị thiếu trong danh sách nhóm. | `room.pro.hamic` |
-| `M-PRO-02` | Hành lang tầng hai | Đi qua T1, học đánh, đỡ, bật lại và né. | `room.pro.zone_t1`, `room.pro.t1_di`, `room.pro.t1_danh`, `room.pro.t1_do`, `room.pro.tap_do`, `room.pro.t1_ne`, `room.pro.chieu_nghi` |
-| `M-PRO-03` | Ba người đang dở việc | Gặp Quang, Linh, Sơn. Rủ hay không, và ai đi hay không, đều được. | `room.pro.cho_loa`, `room.pro.giu_vom` |
-| `M-PRO-05` | Tiếng cười đến trước | Xem lại bản thu cùng Thư và đọc bảy vạch cắt. | không có phòng riêng |
+| `M-PRO-01` | Hai mươi phút trước | Đánh trước, tỉnh lại lúc 23:59, gặp Quang, rồi tự tay làm lại việc dọn kho tối nay. | `room.pro.t1_danh`, `room.pro.hamic`, `room.pro.hai_nguoi` |
+| `M-PRO-02` | Hành lang tầng hai | Đi qua đầu hành lang T1, học đỡ đúng lúc và né, rà lại bảng cài đặt. | `room.pro.zone_t1`, `room.pro.t1_di`, `room.pro.t1_do`, `room.pro.tap_do`, `room.pro.t1_ne`, `room.pro.chieu_nghi` |
+| `M-PRO-03` | Ba người đang dở việc | Chở nốt loa cho Quang, gặp Linh và Sơn. Rủ thêm hay không đều được. | `room.pro.cho_loa`, `room.pro.giu_vom` |
+| `M-PRO-05` | Tiếng cười đến trước | Đọc sổ bàn giao máy, xem lại bản thu cùng Thư và đọc bảy vạch cắt. | không có phòng riêng |
 | `M-PRO-06` | Một dòng ở mép giấy | Ngồi lại buổi học 12/1993 và buổi chép bài 9/1995. Tự tay gấp mép giấy. | không có phòng riêng |
 | `M-PRO-07` | Hai vệt sáng | Mang tờ can qua hành lang có tia quét, gặp lại Thư. | `room.pro.nep_gap`, `room.pro.nep_gap_it` |
 | `M-PRO-08` | Còn một nửa nữa | Chạm trán Giải tích trước cánh cửa cuối dãy. | `room.pro.gt` |

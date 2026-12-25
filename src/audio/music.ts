@@ -19,9 +19,32 @@ export interface MusicState {
   page: boolean;
 }
 
-export const sceneForTheme = (theme: string): string | null => MUSIC.themes[theme] ?? (MUSIC.scenes[theme] ? theme : null);
+export const sceneForTheme = (theme: string): string | null => theme === 'menu' ? 'menu' : MUSIC.themes[theme] ?? (MUSIC.scenes[theme] ? theme : null);
+
+// xDeviruchi, 16-bit Fantasy & Adventure (2025).
+const tracks: Record<string, number> = {
+  menu: 2, hamic: 3, t1: 19, luu_tru: 10, duong_truyen: 12, bo_dem: 4,
+  lop_1993: 14, lop_1995: 16, trum_gt: 13, trum_ds: 9,
+  trum_xs: 17, trum_tcc: 17, ket: 22, duel: 9,
+};
+// Loop start and length in 44.1 kHz samples, documentation p.4.
+// Title Theme has no loop markers, so replay the full title.
+const loops: Record<number, [number, number]> = {
+  3: [1018967, 3284690], 4: [0, 3784103], 5: [474525, 2761026],
+  9: [27783, 2790582], 10: [0, 4099410], 12: [0, 3237394],
+  13: [7348, 4740840], 14: [117980, 3143764], 16: [107537, 3672090],
+  17: [610622, 3629774], 19: [28168, 2912023], 21: [1605932, 4083681],
+  22: [235358, 5056818],
+};
+const files = import.meta.glob<string>('/assets/xDeviruchi*2025*/Loopable*/ogg/{02,03,04,05,09,10,12,13,14,16,17,19,21,22} - *.ogg', {
+  eager: true, query: '?url', import: 'default',
+});
 
 interface Playing {
+  track?: number;
+  request?: AbortController;
+  source?: AudioBufferSourceNode;
+  volume?: GainNode;
   id: string;
   loop: number;
   scene: Scene;
@@ -44,7 +67,7 @@ export class Music {
 
   /** Đổi cảnh nhạc. Gọi lại với đúng cảnh đang chơi thì không làm gì; câu 23:59 đổi vòng thì chơi lại từ đầu. */
   set(id: string | null, loop = 0): void {
-    const scene = id ? MUSIC.scenes[id] : undefined;
+    const scene = id ? MUSIC.scenes[id === 'duel' ? 'trum_gt' : id === 'menu' ? 'hamic' : id] : undefined;
     if (id && !scene) {
       console.warn(`audio: unknown music ${id}`);
       return;
@@ -53,6 +76,8 @@ export class Music {
     if (old && scene && old.id === id && (old.loop === loop || !scene.parts.some((p) => p.kind === 'motif'))) return;
     const t = this.ctx.currentTime;
     if (old) {
+      old.request?.abort();
+      old.source?.stop(t + 2.5);
       old.bus.gain.cancelScheduledValues(t);
       old.bus.gain.setTargetAtTime(0, t, 0.3);
       setTimeout(() => old.bus.disconnect(), 2500);
@@ -73,7 +98,55 @@ export class Music {
       return g;
     });
     this.now = { id, loop, scene, bus, parts, start: t + 0.12, cycle: 0, notes: compile(scene, loop, 0), next: 0 };
+    void this.selectTrack(this.now);
     this.pump();
+  }
+
+  private async selectTrack(p: Playing): Promise<void> {
+    const boss = p.id.startsWith('trum_');
+    const combat = ['t1', 'luu_tru', 'duong_truyen', 'bo_dem'].includes(p.id);
+    const track = boss && this.state.phase >= 2 ? (tracks[p.id] === 17 ? 21 : 17)
+      : combat && this.state.tension === 1 ? 5 : tracks[p.id];
+    if (!track || track === p.track) return;
+    const prefix = '/' + String(track).padStart(2, '0') + ' - ';
+    const url = Object.entries(files).find(([path]) => path.includes(prefix))?.[1];
+    if (!url || typeof AudioContext === 'undefined' || !(this.ctx instanceof AudioContext)) return;
+    p.track = track;
+    p.request?.abort();
+    const request = p.request = new AbortController();
+    try {
+      const response = await fetch(url, { signal: request.signal });
+      if (!response.ok) throw Error(String(response.status));
+      const buffer = await this.ctx.decodeAudioData(await response.arrayBuffer());
+      if (request.signal.aborted) return;
+      const t = this.ctx.currentTime;
+      const source = this.ctx.createBufferSource();
+      source.buffer = buffer;
+      source.loop = true;
+      const loop = loops[track];
+      if (loop) {
+        source.loopStart = loop[0] / 44100;
+        source.loopEnd = (loop[0] + loop[1]) / 44100;
+      }
+      const volume = this.ctx.createGain();
+      volume.gain.setValueAtTime(0, t);
+      volume.gain.linearRampToValueAtTime(1, t + 0.25);
+      source.connect(volume).connect(p.bus);
+      source.start(t);
+      p.volume?.gain.setTargetAtTime(0, t, 0.08);
+      p.source?.stop(t + 0.6);
+      p.volume = volume;
+      p.source = source;
+      for (const part of p.parts) part.gain.setTargetAtTime(0, t, 0.08);
+    } catch (error) {
+      if (request.signal.aborted) return;
+      console.warn('audio: failed to load track', track, error);
+      p.source?.stop();
+      p.source = undefined;
+      p.scene.parts.forEach((part, i) => {
+        p.parts[i]!.gain.setValueAtTime(this.level(part) * part.gain, this.ctx.currentTime);
+      });
+    }
   }
 
   setState(s: Partial<MusicState>): void {
@@ -83,6 +156,8 @@ export class Music {
     if (this.state.page !== before.page) this.mixer.setRoom(this.state.page);
     const p = this.now;
     if (!p || (this.state.tension === before.tension && this.state.phase === before.phase && this.state.page === before.page)) return;
+    void this.selectTrack(p);
+    if (p.source) return;
     p.scene.parts.forEach((part, i) => {
       // Căng lên nhanh, nguôi đi chậm.
       const to = this.level(part);
@@ -99,7 +174,7 @@ export class Music {
   /** Gọi đều đặn (~10 lần/giây). */
   pump(): void {
     const p = this.now;
-    if (!p) return;
+    if (!p || p.source) return;
     const t = this.ctx.currentTime;
     const beat = loopSeconds(p.scene);
     // Khựng quá lâu thì nhảy tới hiện tại thay vì dồn cục nốt cũ.

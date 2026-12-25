@@ -564,18 +564,42 @@ export function zoneEntry(w: World): ZoneEntry {
   };
 }
 
+/**
+ * Nút cần tới để truyện đi tiếp: cửa chính đầu tiên còn mở, theo thứ tự trong khu. Mọi cửa chính còn lại đều khóa thì chỉ tới
+ * cửa mở khóa cho nó; cửa khóa ở nơi người chơi chưa tới thì chỉ tới chính nó trước, để họ đọc được vì sao khóa.
+ * Chỉ dùng cho snapshot: không đổi trạng thái, không vào hash.
+ */
+export function goalNode(nodes: readonly ZoneNode[], flags: World['flags'], visited: (id: string) => boolean): ZoneNode | null {
+  const left = nodes.filter((n) => !n.optional && n.outcome && (n.role === 'landmark' || n.role === 'exit') && doorState(n, flags) !== 'done');
+  const open = left.find((n) => doorState(n, flags) === 'open');
+  const shut = left[0];
+  if (open || !shut) return open ?? null;
+  if (!visited(shut.id)) return shut;
+  const tried = new Set<string>();
+  for (let n: ZoneNode | undefined = shut; n && !tried.has(n.id);) {
+    if (doorState(n, flags) === 'open') return n;
+    tried.add(n.id);
+    const need: string | undefined = n.needFlag;
+    n = nodes.find((v) => need !== undefined && (v.hideFlag === need || v.opens === need));
+  }
+  return shut;
+}
+
 export function zoneView(w: World): ZoneMapView | null {
   const z = w.zone;
   const st = w.s.room.zone;
   if (!z || !st) return null;
+  const goal = goalNode(z.spec.nodes, w.flags, (id) => st.seen.includes(z.layout.nodeCell[id] as number));
   return {
-    cols: z.layout.cols, rows: z.layout.rows, at: st.cur,
+    cols: z.layout.cols, rows: z.layout.rows, at: st.cur, ...(goal ? { goal: z.layout.nodeCell[goal.id] as number } : {}),
     cells: z.layout.cells.map((c) => {
       const n = c.nodeId ? z.node[c.nodeId] : undefined;
+      const seat = restOpen(w, z, c.i) ? restSlot(c) : null;
       const s = n ? (n.role === 'shortcut' ? (st.shortcuts.includes(n.id) ? 'done' : 'open') : doorState(n, w.flags)) : 'open';
       return {
         i: c.i, cx: c.cx, cy: c.cy, role: c.role, open: [...c.links], seen: st.seen.includes(c.i) || z.reveal.includes(c.role), cleared: st.cleared.includes(c.i),
         ...(n ? { nodeId: n.id } : {}), ...(n?.labelKey ? { labelKey: n.labelKey } : {}), ...(s === 'locked' ? { locked: true } : {}), ...(s === 'done' ? { done: true } : {}),
+        ...(n?.optional ? { optional: true } : {}), ...(n?.mark ? { mark: n.mark } : {}), ...(n && (n.outcome || n.role === 'shortcut') ? { door: doorSlot(c) } : {}), ...(seat ? { rest: seat } : {}),
       };
     }),
   };

@@ -119,7 +119,7 @@ const TABLE = new Map<string, Scenery>([
   ...at('radio', 'ix.b.may_thu', 'may', 'ix.pro.xem_may_thu', 'ix.pro.sap_may_thu'),
   ...at('tape', 'ix.b.may_giay'), ...at('headphones', 'ix.b.may_tai_nghe'), ...at('mic', 'ix.pro.xem_mic'),
   ...at('chair', 'ngoi', 'ix.pro.xem_ghe', 'ix.pro.sap_ghe'),
-  ...at('sign', 'ix.pro.bien_di', 'ix.pro.bien_nhay', 'ix.pro.bien_danh', 'ix.pro.bien_do', 'ix.pro.bien_do_dung_luc', 'ix.pro.bien_ne', 'ix.pro.bien_tag', 'ix.pro.bien_assist'),
+  ...at('sign', 'ix.pro.bien_di', 'ix.pro.bien_nhay', 'ix.pro.bien_danh', 'ix.pro.bien_do', 'ix.pro.bien_do_dung_luc', 'ix.pro.bien_ne', 'ix.pro.bien_ne_don', 'ix.pro.bien_tag', 'ix.pro.bien_assist'),
   ...at('phone', 'ix.b1.hau_dien_thoai'), ...at('fan', 'tran'), ...at('fan_floor', 'ix.b1.hau_quat', 'quat'),
   ...at('bolt', 'ix.b.day_chon'), ...at('screen', 'ix.b2.bong_tuong'), ...at('tag', 'ix.b2.bong_nhan'),
   ...at('crate', 'ix.b1.hau_hop', 'ix.pro.sap_phan', 'ix.pro.vac_nguon'),

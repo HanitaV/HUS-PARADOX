@@ -35,6 +35,8 @@ export interface Settings {
   ultCut: UltCut;
   /** Ô Né sáng lên khi sắp trúng đòn. */
   dodgeHint: boolean;
+  /** Khu rộng: mũi tên và đường trên bản đồ tới cửa kế tiếp của truyện. */
+  guide: boolean;
   /** Đọc lúc vào phòng (SimConfig.mathHelp). */
   mathHelp: (typeof MATH_HELPS)[number];
   locale: (typeof LOCALES)[number];
@@ -72,7 +74,7 @@ export function defaultSettings(): Settings {
   const calm = prefersReducedMotion();
   return {
     volume: 0.7, musicVolume: 0.6, sfxVolume: 1, mono: false, softSound: false, shake: !calm, reduceFlash: calm, light: 'full', textSpeed: 'normal', textScale: 'normal',
-    captions: true, unitTags: true, actionBar: 'full', ultCut: 'full', dodgeHint: true, mathHelp: 'off', locale: 'vi', pads: ['auto', 'auto'], keys: defaultKeys(),
+    captions: true, unitTags: true, actionBar: 'full', ultCut: 'full', dodgeHint: true, guide: true, mathHelp: 'off', locale: 'vi', pads: ['auto', 'auto'], keys: defaultKeys(),
   };
 }
 
@@ -155,6 +157,7 @@ function readSettings(): Settings {
       actionBar: oneOf(ACTION_BARS, raw.actionBar, d.actionBar),
       ultCut: oneOf(ULT_CUTS, raw.ultCut, d.ultCut),
       dodgeHint: typeof raw.dodgeHint === 'boolean' ? raw.dodgeHint : d.dodgeHint,
+      guide: typeof raw.guide === 'boolean' ? raw.guide : d.guide,
       mathHelp: oneOf(MATH_HELPS, raw.mathHelp, d.mathHelp),
       locale: oneOf(LOCALES, raw.locale, d.locale),
       pads: [oneOf(PAD_MODES, pads[0], 'auto'), oneOf(PAD_MODES, pads[1], 'auto')],

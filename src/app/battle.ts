@@ -4,6 +4,7 @@ import { t } from '../i18n';
 import { simAudio } from '../audio/sim-audio';
 import { CanvasWorldRenderer } from '../render/world';
 import { describeInteracts } from '../render/interacts';
+import { codeLabel } from '../input/labels';
 import { h } from '../ui/dom';
 import { barLabel } from '../ui/action-bar';
 import { CutIn } from '../ui/cutin';
@@ -90,7 +91,8 @@ export function runBattle(app: App, o: BattleOptions): Promise<BattleEnd> {
     live = state;
     app.solo = solo;
     app.input.setPlayers(!solo);
-    if (o.room) app.audio.setTheme(o.room.boss?.tier === 'summit' ? 'tcc' : o.room.theme, (o.clock ?? 1) - 1);
+    if (o.config.mode === 'duel') app.audio.setMusic('duel');
+    else if (o.room) app.audio.setTheme(o.room.boss?.tier === 'summit' ? 'tcc' : o.room.theme, (o.clock ?? 1) - 1);
     /** Nhạc: còn địch thì căng, người trên sân yếu máu thì tối lại. */
     const feedMusic = (s: SimSnapshot) => {
       const me = s.teams[0]?.members[s.teams[0].active];
@@ -104,12 +106,12 @@ export function runBattle(app: App, o: BattleOptions): Promise<BattleEnd> {
 
     const seen = o.seen ?? new Set<string>();
     const renderer = new CanvasWorldRenderer(app.view.ctx, app.palette, () => ({
-      shake: app.settings.shake, reduceFlash: app.settings.reduceFlash, debug: app.debug,
+      shake: app.settings.shake, reduceFlash: app.settings.reduceFlash, debug: app.debug, guide: app.settings.guide,
     }), describeInteracts(o.room, seen));
     /** Nâng cấp của lượt: đầu phòng lấy từ config, nhặt thêm thì nối vào (snapshot không có danh sách này). */
     const upgrades = [...(o.config.teams[0]?.upgrades ?? [])];
     const hud = new Hud(app.catalog, o.config.mode, o.room, seen, o.clock, {
-      upgrades, mode: () => app.settings.actionBar, ...(o.drafts ? { drafts: o.drafts } : {}),
+      upgrades, mode: () => app.settings.actionBar, guide: () => app.settings.guide, pauseKey: () => (app.input.lastDevice === 'pad' ? t('ui.pad.start') : codeLabel('Escape')), ...(o.drafts ? { drafts: o.drafts } : {}),
       label: (btn, player) => barLabel(app.input.bindings, app.input, btn, solo ? 0 : player, solo),
     });
     let device = app.input.lastDevice;
@@ -179,7 +181,7 @@ export function runBattle(app: App, o: BattleOptions): Promise<BattleEnd> {
       state.paused = true;
       const act = await o.pause(why, {
         members: curr.teams.flatMap((x) => (x.control === 'p1' || (x.control === 'p2' && !solo) ? x.members.map((m) => m.defId) : [])).filter((id, i, all) => all.indexOf(id) === i),
-        tools: (curr.tools?.slots ?? []).flatMap((x) => (x.id ? [x.id] : [])), upgrades,
+        tools: (curr.tools?.slots ?? []).flatMap((x) => (x.id ? [x.id] : [])), upgrades, ...(curr.zone ? { zone: curr.zone } : {}),
       });
       state.paused = false;
       acc = 0;

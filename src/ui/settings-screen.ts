@@ -52,7 +52,7 @@ export function openSettings(app: App): Promise<void> {
       else { el.prepend(deco('chev')); el.append(deco('chev next')); }
       return h('div', { cls: 'row' }, h('span', { key: `settings.${id}`, params, attrs: { 'aria-hidden': 'true' } }), el);
     };
-    const toggle = (id: 'shake' | 'reduceFlash' | 'captions' | 'unitTags' | 'dodgeHint' | 'mono' | 'softSound') =>
+    const toggle = (id: 'shake' | 'reduceFlash' | 'captions' | 'unitTags' | 'dodgeHint' | 'guide' | 'mono' | 'softSound') =>
       row(id, s[id] ? 'settings.on' : 'settings.off', () => { s[id] = !s[id]; change(id); });
     const cycle = <T extends string>(list: readonly T[], v: T): T => list[(list.indexOf(v) + 1) % list.length] as T;
 
@@ -82,7 +82,7 @@ export function openSettings(app: App): Promise<void> {
         row('textSpeed', `settings.speed.${s.textSpeed}`, () => { s.textSpeed = cycle(TEXT_SPEEDS, s.textSpeed); change('textSpeed'); }),
         row('textScale', `settings.scale.${s.textScale}`, () => { s.textScale = cycle(TEXT_SCALES, s.textScale); change('textScale'); }),
         row('actionBar', `settings.bar.${s.actionBar}`, () => { s.actionBar = cycle(ACTION_BARS, s.actionBar); change('actionBar'); }),
-        toggle('dodgeHint'),
+        toggle('dodgeHint'), toggle('guide'),
         row('ultCut', `settings.cut.${s.ultCut}`, () => { s.ultCut = cycle(ULT_CUTS, s.ultCut); change('ultCut'); }),
         row('mathHelp', `settings.mathHelp.${s.mathHelp}`, () => { s.mathHelp = cycle(MATH_HELPS, s.mathHelp); change('mathHelp'); }),
         row('locale', `settings.locale.${s.locale}`, () => { s.locale = cycle(LOCALES, s.locale); change('locale'); }),

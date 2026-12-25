@@ -88,7 +88,6 @@
       "objective": {
         "type": "reach"
       },
-      "companions": "none",
       "noKillWin": true,
       "interacts": [
         {
@@ -131,17 +130,73 @@
           "enemies": [
             {
               "defId": "enemy.ban_nhap",
-              "count": 2,
-              "side": "both"
+              "count": 1,
+              "side": "left"
             }
           ]
         }
       ],
       "interacts": [
         {
+          "id": "ix.pro.bien_di",
+          "at": 0.12,
+          "promptKey": "ix.pro.bien_di"
+        },
+        {
           "id": "ix.pro.bien_danh",
-          "at": 0.25,
+          "at": 0.38,
           "promptKey": "ix.pro.bien_danh"
+        },
+        {
+          "id": "ix.pro.bien_ne_don",
+          "at": 0.64,
+          "promptKey": "ix.pro.bien_ne_don"
+        }
+      ]
+    },
+    {
+      "id": "room.pro.hai_nguoi",
+      "titleKey": "room.pro.hai_nguoi.title",
+      "template": "hall",
+      "theme": "t1",
+      "screens": 1,
+      "objective": {
+        "type": "defeat"
+      },
+      "waves": [
+        {
+          "at": "start",
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 2,
+              "side": "both"
+            }
+          ]
+        },
+        {
+          "at": {
+            "afterWave": 0
+          },
+          "enemies": [
+            {
+              "defId": "enemy.ban_nhap",
+              "count": 1,
+              "side": "right"
+            }
+          ]
+        }
+      ],
+      "interacts": [
+        {
+          "id": "ix.pro.bien_tag",
+          "at": 0.25,
+          "promptKey": "ix.pro.bien_tag"
+        },
+        {
+          "id": "ix.pro.bien_assist",
+          "at": 0.65,
+          "promptKey": "ix.pro.bien_assist"
         }
       ]
     },
@@ -154,7 +209,6 @@
       "objective": {
         "type": "defeat"
       },
-      "companions": "none",
       "waves": [
         {
           "at": "start",
@@ -199,7 +253,6 @@
       "objective": {
         "type": "reach"
       },
-      "companions": "none",
       "noKillWin": true,
       "waves": [
         {
@@ -516,7 +569,6 @@
       "objective": {
         "type": "defeat"
       },
-      "companions": "none",
       "waves": [
         {
           "at": "start",

@@ -48,6 +48,8 @@ export function validateZones(d: Defs): string[] {
       if (n.chunkId && !d.chunks[n.chunkId]) err.push(`${z.id}: node ${n.id}: unknown chunk ${n.chunkId}`);
       if (n.outcome && !/^(door|exit|leave)\./.test(n.outcome)) err.push(`${z.id}: node ${n.id}: outcome must be door.*, exit.* or leave.*`);
       if (n.outcome && !n.labelKey) err.push(`${z.id}: node ${n.id}: door needs labelKey`);
+      if (n.mark !== undefined && (n.mark !== 'ally' || !n.outcome)) err.push(`${z.id}: node ${n.id}: mark must be 'ally' on a node with an outcome`);
+      if (n.opens !== undefined && !z.nodes.some((v) => v.needFlag === n.opens)) err.push(`${z.id}: node ${n.id}: opens ${n.opens} unlocks no door here`);
       if (n.needFlag && !n.lockedKey) err.push(`${z.id}: node ${n.id}: needFlag needs lockedKey`);
       if (['landmark', 'exit', 'shop'].includes(n.role) && !n.outcome) err.push(`${z.id}: node ${n.id}: role ${n.role} needs an outcome`);
     }

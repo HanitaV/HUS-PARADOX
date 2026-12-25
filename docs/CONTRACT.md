@@ -109,6 +109,15 @@ Nội dung JSON mà nhiều bên cùng đọc (schema tối thiểu, chủ đư�
 - Biểu trưng đơn vị: `src/ui/unit-emblem.ts`, tự vẽ, không chữ, không phỏng theo logo thật. Chỉ HAMIC dùng logo CLB cung cấp.
 - Hoạt cảnh khoảnh khắc (gặp trùm, hạ trùm, đồ mới, khu mới, D1/D2, gục…; thiết kế: `docs/design/hoat_canh_khoanh_khac.md`): cũng là việc của app (`src/app/moments.ts`), số liệu ở `content/art/moments.json`. Trong lúc chiếu không gọi `sim.step`; bật, tắt hay rút ngắn đều cho cùng hash. Dùng chung cài đặt `ultCut` (nhãn "Cắt cảnh, hoạt cảnh"). `Profile.moments` ghi khoảnh khắc đã thấy để lần sau chiếu bản ngắn hoặc thôi; hồ sơ cũ thiếu trường thì coi như chưa thấy gì.
 
+### 4.3. Chỉ đường trong khu rộng
+
+- `ZoneMapView.goal?`: ô có cửa chính cần tới tiếp (cửa chính đầu tiên còn mở theo thứ tự nút; nếu mọi cửa chính còn lại đều khóa: tới cửa khóa cho biết lý do, rồi tới cửa mở khóa nó). Vắng = hết cửa chính. Tính bằng `goalNode` lúc dựng snapshot, không đổi trạng thái, không vào hash.
+- `ZoneMapView.cells[]` thêm trường tùy chọn: `optional`, `mark`, `door` và `rest` (chân cửa, chân ghế, tọa độ thế giới). Bản đồ có đủ mọi ô; ô `seen: false` chỉ được vẽ thành dấu hỏi khi kề một ô đã thấy qua `open`.
+- `ZoneNode.mark?: 'ally'`: cảnh sau cửa có effect `recruit`. `check:zones` báo lỗi khi dấu và truyện lệch nhau, cả hai chiều: đổi chỗ tuyển người trong truyện thì sửa dấu ở `content/zones`.
+- `ZoneNode.opens?`: cờ mà cảnh sau cửa bật để mở một cửa khác, khi cờ ấy không phải `hideFlag` của cửa này.
+- Hình dấu dùng chung cho bản đồ và biển trên cửa: `GLYPH` trong `src/render/nav-marks.ts`. Mỗi loại một hình bao; khóa và đã xong là dấu nhỏ ở góc.
+- Cài đặt `guide: boolean` (mặc định bật): mũi tên, tên nơi, đường tô trên bản đồ. Tắt thì vẫn còn bản đồ, biển và dòng mục tiêu.
+
 ## 5. Tính tất định của sim
 
 - Fixed timestep 60 Hz. Sim là hàm thuần của `(config, chuỗi input)`. Cấm `Math.random`, `Date`, `performance`, thứ tự duyệt phụ thuộc môi trường, hàm siêu việt (`Math.sin/cos/atan2/pow/sqrt` không qua bảng tra hoặc cài đặt riêng). RNG riêng có seed.

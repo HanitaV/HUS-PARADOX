@@ -14,6 +14,7 @@ const SECTIONS: readonly (readonly [title: string, lines: readonly string[]])[] 
   ['ui.about.org.title', ['ui.about.org.intro', 'ui.about.org.expert', 'ui.about.org.ops']],
   ['ui.about.contact.title', ['ui.about.contact.mail', 'ui.about.contact.social', 'ui.about.contact.page']],
   ['ui.about.game.title', ['ui.about.game.what', 'ui.about.game.sponsor', 'ui.about.game.color', 'ui.about.game.logo', 'ui.about.game.fiction']],
+  ['ui.about.music.title', ['ui.about.music.credit', 'ui.about.music.sfx']],
   ['ui.about.team.title', ['ui.about.team.people', 'ui.about.team.tools', 'ui.about.team.thanks']],
 ];
 

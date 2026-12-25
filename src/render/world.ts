@@ -1,6 +1,7 @@
 import { EntityFlag, type EntityView, type Rect, type SimEvent, type SimSnapshot } from '../contract/sim';
 import { drawActor, poseOf } from './actors';
 import { drawInteractIcon, type InteractInfo } from './interacts';
+import { drawNavSign, signsOf } from './nav-marks';
 import { variantOf } from './props';
 import { drawScenery } from './scenery';
 import { Backgrounds } from './backgrounds';
@@ -22,7 +23,7 @@ export interface WorldRenderer {
   resize(): void;
   destroy(): void;
 }
-export interface RenderOptions { shake: boolean; reduceFlash: boolean; debug: boolean }
+export interface RenderOptions { shake: boolean; reduceFlash: boolean; debug: boolean; /** Tô nổi cửa kế tiếp của truyện trong khu rộng. */ guide?: boolean }
 
 type Ctx = CanvasRenderingContext2D;
 interface Fx { kind: 'spark' | 'block' | 'ring' | 'burst'; x: number; y: number; age: number; life: number; color: string }
@@ -291,6 +292,7 @@ export class CanvasWorldRenderer implements WorldRenderer {
     const { ctx, palette } = this;
     const color = palette.signal('sig.objective');
     for (const it of s.interacts) {
+      if (s.zone && /^zone\.(door|shortcut|rest)\./.test(it.id)) continue; // có biển riêng, vẽ ngay dưới
       const { kind, seen, scenery } = this.about(it.id);
       const lift = iconLift(scenery && 'person' in scenery ? this.personTop(scenery.person) : 0);
       const bob = opt.reduceFlash || seen ? 0 : Math.sin(s.tick * 0.08) * 1.5;
@@ -299,6 +301,7 @@ export class CanvasWorldRenderer implements WorldRenderer {
       drawInteractIcon(ctx, kind, it.x, it.y - lift + bob, seen ? palette.paper : color, palette.ink, seen, it.holdProgress, it.x < s.room.w * 0.1);
       ctx.restore();
     }
+    for (const m of signsOf(s, opt.guide !== false)) drawNavSign(ctx, m, palette, opt.reduceFlash ? 0 : Math.sin(s.tick * 0.08) * 1.5);
     // Vật phải nhấc đang nằm dưới đất.
     const me = s.entities.find((e) => e.kind === 'fighter' && e.id === s.teams[0]?.members[s.teams[0].active]?.entityId);
     if (s.objective?.type !== 'carry' || !me || me.flags & EntityFlag.Carrying) return;

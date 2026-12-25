@@ -34,17 +34,45 @@
 
 .corner:not(:has(> :not([hidden]))) { display: none; }
 .battle .goal { max-width: calc(var(--u) * 190); width: fit-content; padding: calc(var(--u) * 1.6) calc(var(--u) * 5); font-weight: 700; }
-.corner:has(.minimap:not([hidden])) .goal { max-width: calc(var(--u) * 150); }
+.corner:has(.minimap:not([hidden])) .goal { max-width: calc(var(--u) * 132); }
 .hud:has(.bossbar:not([hidden])) .corner .goal { max-width: calc(var(--u) * 126); }
 .hud.rival .goal { translate: none; max-width: calc(var(--u) * 196); text-align: left; border: var(--edge); }
 .rival .hud-hint { top: calc(var(--u) * 45); }
 .goalbar { background: var(--color-bar-track); outline: calc(var(--u) * 0.4) solid var(--color-panel-border); }
 .goalbar i { background: var(--color-accent); }
-.battle .minimap { padding: calc(var(--u) * 2.5); }
-.minimap svg { display: block; }
-.minimap rect { fill: #6f8f83; }
-.minimap rect.at { fill: var(--color-accent); stroke: var(--color-paper); stroke-width: 1; }
-.minimap .mark { fill: var(--color-paper); }
+/* Bản đồ khu (minimap.ts): góc màn và màn "Bản đồ khu" dùng chung nét. Mỗi loại ô một hình; màu chỉ thêm vào. */
+.battle .minimap { flex: none; padding: calc(var(--u) * 2); }
+.minimap svg { display: block; margin: 0 auto; }
+:is(.minimap, .zone-map) svg {
+  rect { fill: #35605c; stroke: #8fb0a4; stroke-width: 1; }
+  rect.at { fill: #ffc58a; stroke: #fff5dc; stroke-width: 1.6; }
+  rect.unknown { fill: #102f32; stroke: #8fa79d; stroke-dasharray: 2 1.4; }
+  rect.unknown.way { stroke: #ffc58a; }
+  .link { fill: none; stroke: #8fb0a4; stroke-width: 2; }
+  .link.way { stroke: #ffc58a; stroke-width: 3; }
+  .glyph { fill: #fff5dc; }
+  .glyph.dim { opacity: 0.55; }
+  .glyph.dark { fill: #102f32; opacity: 1; }
+  .glyph.ask { fill: #c0cdbb; }
+  .glyph.ask.way { fill: #ffc58a; }
+  .badge { fill: #102f32; stroke: #fff5dc; stroke-width: 0.5; }
+  .goal-tip { fill: #ffc58a; stroke: #102f32; stroke-width: 0.6; }
+}
+.map-key { display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 2); margin-top: calc(var(--u) * 1.5); font-size: min(calc(var(--u) * 6 * var(--ts)), calc(var(--u) * 6.8)); line-height: 1.2; white-space: nowrap; }
+
+/* Mũi tên tới cửa kế tiếp và tên nơi ấy. */
+.nav-arrow { position: absolute; translate: -50% -50%; width: calc(var(--u) * 18); height: calc(var(--u) * 18); pointer-events: none; }
+.nav-arrow svg { display: block; width: 100%; height: 100%; }
+.nav-arrow path { fill: var(--color-accent); stroke: var(--color-ink2); stroke-width: 2; paint-order: stroke; }
+.nav-arrow[data-dir="r"] svg { rotate: 90deg; }
+.nav-arrow[data-dir="d"] svg { rotate: 180deg; }
+.nav-arrow[data-dir="l"] svg { rotate: -90deg; }
+html:not(.calm) .nav-arrow svg { animation: nav-nudge 900ms ease-in-out infinite; }
+@keyframes nav-nudge { 50% { scale: 1.16; } }
+.nav-label { position: absolute; translate: -50% -100%; width: max-content; max-width: calc(var(--u) * 130); padding: calc(var(--u) * 1) calc(var(--u) * 4); font: 700 calc(var(--u) * 7 * var(--ts)) / 1.25 var(--font-ui); text-align: center; color: var(--color-ink); background: var(--color-accent); box-shadow: 0 0 0 calc(var(--u) * 1) var(--color-ink2); border-radius: calc(var(--u) * 1); pointer-events: none; }
+.nav-label[data-dir="l"] { translate: 0 -50%; }
+.nav-label[data-dir="r"] { translate: -100% -50%; }
+.in-page :is(.nav-arrow, .nav-label) { visibility: hidden; }
 .battle .timer { padding: 0 calc(var(--u) * 7); font: var(--type-timer-weight) calc(var(--u) * var(--type-timer) * var(--ts)) / var(--type-timer-line) var(--font-display); }
 .battle .timer.late { color: var(--color-ink); background: var(--color-accent); border-color: var(--color-ink); }
 .battle .clock { padding: 0 calc(var(--u) * 5); font: 700 calc(var(--u) * 7 * var(--ts)) / 1.4 var(--font-ui); }
@@ -98,6 +126,12 @@
 .deck .member:not(.active) .mug { top: calc(var(--u) * 0.5); }
 .deck.t1 .mug { left: auto; right: 0; scale: -1 1; }
 .mug canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+/* Chỗ trống của người thứ hai. */
+.deck .member.vacant { padding-top: 0; }
+.deck .vacant .mug { display: grid; background: none; outline: calc(var(--u) * 0.7) dashed var(--color-text-muted); outline-offset: calc(var(--u) * -0.7); }
+.deck .vacant .mug path { fill: var(--color-accent); }
+.deck .vacant :is(.who, .where) { display: block; white-space: nowrap; font-size: min(calc(var(--u) * 5.8 * var(--ts)), calc(var(--u) * 6.2)); line-height: 1; }
+.deck .vacant .where { color: var(--color-accent); }
 .deck .ko .mug { filter: grayscale(1) brightness(0.7); }
 /* Đối kháng hẹp: người dự bị chỉ còn chữ, mặt đã có ở ô Đổi. */
 .duel .deck .member:not(.active) { padding-inline: 0; }
@@ -220,6 +254,10 @@
 .drafts { position: relative; display: grid; align-content: end; justify-items: end; min-width: calc(var(--u) * 16); height: calc(var(--u) * 16); font: 800 min(calc(var(--u) * var(--type-hud) * var(--ts)), calc(var(--u) * 7.4)) / 1 var(--font-ui); color: var(--color-text); }
 .drafts > :last-child { position: relative; padding: calc(var(--u) * 0.4) calc(var(--u) * 1); background: var(--color-slot-label); border-radius: calc(var(--u) * 1); }
 .drafts .sheet-icon { position: absolute; top: 0; left: 50%; translate: -50%; width: calc(var(--u) * 16); height: calc(var(--u) * 16); }
+
+/* Khu rộng: bản đồ chiếm góc phải trên, lời nhắc và người dạy dạt sang trái. */
+.hud:has(.minimap:not([hidden])) .hud-hint { max-width: calc(var(--u) * 225); }
+.battle:has(.minimap:not([hidden])) .coach { left: calc(var(--u) * 7); translate: none; max-width: calc(var(--u) * 345); }
 
 /* Ô đang được dạy ở màn hướng dẫn: khung dày màu nhấn, cách ô một khe mực và có viền mực ngoài nên thấy được cả trên dải lẫn trên nền sáng. */
 .battle[data-focus] .act { outline-style: solid; outline-color: var(--color-accent) !important; outline-offset: calc(var(--u) * 1) !important; outline-width: calc(var(--u) * 1.8) !important; }

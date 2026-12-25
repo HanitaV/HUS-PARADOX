@@ -1,9 +1,11 @@
 import type { App } from '../app/app';
+import type { ZoneMapView } from '../contract/zone';
 import { button, h } from './dom';
 import { openKeyTable } from './key-table';
 import type { Layer } from './layers';
 import { openLoadout, type Loadout } from './loadout';
 import { openSettings } from './settings-screen';
+import { openZoneMap } from './zone-map';
 
 const HELP = ['ui.help.move', 'ui.help.attack', 'ui.help.skill', 'ui.help.defend', 'ui.help.team', 'ui.help.tool', 'ui.help.flask', 'ui.help.ultimate'];
 
@@ -19,6 +21,7 @@ export function openPause(app: App, o: { restart?: boolean; copy?: () => Promise
       button('ui.pause.resume', () => done('resume')),
       o.restart ? button('ui.pause.restart', () => done('restart')) : null,
       o.load ? button('ui.pause.loadout', () => void openLoadout(app, o.load as Loadout), { attrs: { 'data-id': 'loadout' } }) : null,
+      o.load?.zone ? button('ui.map.title', () => void openZoneMap(app, o.load?.zone as ZoneMapView), { attrs: { 'data-id': 'zone-map' } }) : null,
       ...(o.extra ?? []).map((x) => button(x.key, () => void x.open(), { attrs: { 'data-id': x.id } })),
       button('ui.keys.title', () => void openKeyTable(app), { attrs: { 'data-id': 'keys' } }),
       o.copy ? button('ui.pause.copy', () => void o.copy?.()) : null,

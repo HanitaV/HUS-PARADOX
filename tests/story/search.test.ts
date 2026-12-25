@@ -94,7 +94,7 @@ describe('sets of states against states one by one', () => {
       const small = trimDoors(db, scope === 'pro' ? 1 : 2);
       for (const deaths of [false, true]) {
         // One or two doors per zone: small enough to finish, so both sets are proven equal. pro with losses is not. b1 with losses takes about 60_000 states since its hints after a second loss.
-        const c = compareScope(small, scope, { deaths, start, limit: scope !== 'pro' ? 90_000 : deaths ? 4_000 : 25_000 });
+        const c = compareScope(small, scope, { deaths, start, limit: scope !== 'pro' ? 90_000 : deaths ? 4_000 : 150_000 });
         expect(c.differences).toEqual([]);
         if (scope !== 'pro' || !deaths) expect(c.complete).toBe(true);
         // All doors: as far as the budget goes, every state must be in the set.

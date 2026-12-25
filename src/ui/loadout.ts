@@ -1,11 +1,12 @@
 import type { App } from '../app/app';
+import type { ZoneMapView } from '../contract/zone';
 import { resonance } from '../app/market';
 import { bySubject } from './action-bar';
 import { button, h } from './dom';
 import type { Layer } from './layers';
 import { unitTag } from './unit-tag';
 
-export interface Loadout { members: readonly string[]; tools: readonly string[]; upgrades: readonly string[] }
+export interface Loadout { members: readonly string[]; tools: readonly string[]; upgrades: readonly string[]; /** Bản đồ lúc tạm dừng, khi đang ở khu rộng. */ zone?: ZoneMapView }
 /** ly, hoa, sinh: ba tờ nháp còn lại của Đạt, cùng phím chiêu một. Ô chiêu không phải nút bấm riêng (nối đòn, đòn trên không) thì khỏi liệt kê hết: chỉ giữ thứ người chơi chủ động dùng. */
 const SLOTS = ['attack', 'skill1', 'swap', 'ly', 'hoa', 'sinh', 'skill2', 'recall', 'ultimate', 'assist', 'passive'] as const;
 /** Chiêu bấm lại cùng phím với chiêu chính: nhãn phím lấy theo chiêu đó. */
